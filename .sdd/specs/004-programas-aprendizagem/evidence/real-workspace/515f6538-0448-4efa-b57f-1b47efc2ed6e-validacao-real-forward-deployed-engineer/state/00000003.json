@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "revision": 3,
+  "projectId": "515f6538-0448-4efa-b57f-1b47efc2ed6e",
+  "writtenAt": "2026-12-02T20:54:06.735Z",
+  "searches": [],
+  "references": [],
+  "materials": [],
+  "attempts": [],
+  "collections": [],
+  "learningProgram": {
+    "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+    "createdAt": "2026-12-02T20:54:06.723Z"
+  },
+  "researchRuns": [
+    {
+      "id": "c1800519-2813-4781-81a3-6c53dbf4c88b",
+      "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "status": "running",
+      "createdAt": "2026-12-02T20:54:06.723Z",
+      "queries": [],
+      "referenceIds": [],
+      "limitations": [],
+      "progress": [],
+      "startedAt": "2026-12-02T20:54:06.734Z"
+    }
+  ]
+}

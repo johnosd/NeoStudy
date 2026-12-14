@@ -1,0 +1,15 @@
+{
+  "main": {
+    "id": "be57a0ac-343b-4044-be66-f7d9b09cc1cb",
+    "name": "Forward Deployed Engineer",
+    "directory": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer",
+    "root": "J:\\NeoStudy"
+  },
+  "purpose": "Validação real T024: main é o projeto com materiais; duplicate comprova identidade distinta sem coleta.",
+  "duplicate": {
+    "id": "5f956c47-a19f-4708-8dc6-338c50e045a7",
+    "name": "Forward Deployed Engineer",
+    "directory": "J:\\NeoStudy\\5f956c47-a19f-4708-8dc6-338c50e045a7-forward-deployed-engineer",
+    "root": "J:\\NeoStudy"
+  }
+}

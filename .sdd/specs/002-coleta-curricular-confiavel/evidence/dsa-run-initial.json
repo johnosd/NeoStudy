@@ -1,0 +1,213 @@
+{
+  "id": "8b0d4709-6934-463f-a06a-92db173234eb",
+  "referenceId": "dsa",
+  "referenceName": "Formação Forward Deployed Engineer 4.0",
+  "startedAt": "2026-12-02T17:44:15.139Z",
+  "limits": {
+    "maxPages": 12,
+    "maxDepth": 3,
+    "allowedHosts": [
+      "www.datascienceacademy.com.br",
+      "blog.dsacademy.com.br"
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "sourceUrl": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "parentUrl": null,
+      "title": "Formação Forward Deployed Engineer 4.0",
+      "accessStatus": "obtained",
+      "modules": [],
+      "evaluation": "insufficient",
+      "materialId": "b6793cfe-3f34-481d-8061-f58c01954512",
+      "originalPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\b6793cfe-3f34-481d-8061-f58c01954512-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-0-0.html",
+      "materialIds": [
+        "b6793cfe-3f34-481d-8061-f58c01954512"
+      ]
+    },
+    {
+      "url": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "sourceUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "parentUrl": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "title": "Trilha de Aprendizagem da Formação Forward Deployed Engineer 4.0 - Data Science Academy",
+      "accessStatus": "obtained",
+      "modules": [],
+      "evaluation": "insufficient",
+      "materialId": "016e744c-641b-496b-8e1f-2465feac900e",
+      "originalPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\016e744c-641b-496b-8e1f-2465feac900e-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-1-0.html",
+      "materialIds": [
+        "016e744c-641b-496b-8e1f-2465feac900e"
+      ]
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag",
+      "sourceUrl": "https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "title": "Inteligência Aumentada com RAG, GraphRAG e Agentic RAG",
+      "accessStatus": "obtained",
+      "modules": [],
+      "evaluation": "insufficient",
+      "materialId": "0793f0e9-8517-4bdc-bda5-e0843ffd5c59",
+      "originalPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\0793f0e9-8517-4bdc-bda5-e0843ffd5c59-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-2-0.html",
+      "materialIds": [
+        "0793f0e9-8517-4bdc-bda5-e0843ffd5c59"
+      ]
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia",
+      "sourceUrl": "https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "title": "Construção e Deploy de Agentes de IA",
+      "accessStatus": "obtained",
+      "modules": [],
+      "evaluation": "insufficient",
+      "materialId": "46895c5a-1b10-457e-aa60-13963cec4870",
+      "originalPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\46895c5a-1b10-457e-aa60-13963cec4870-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-3-0.html",
+      "materialIds": [
+        "46895c5a-1b10-457e-aa60-13963cec4870"
+      ]
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade",
+      "sourceUrl": "https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "title": "Arquitetura de Sistemas com Agentes de IA: Design Patterns, Context Engineering e Engenharia de Confiabilidade",
+      "accessStatus": "obtained",
+      "modules": [],
+      "evaluation": "insufficient",
+      "materialId": "b83804b6-e9c6-4977-a728-e452b705bc05",
+      "originalPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\b83804b6-e9c6-4977-a728-e452b705bc05-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-4-0.html",
+      "materialIds": [
+        "b83804b6-e9c6-4977-a728-e452b705bc05"
+      ]
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia",
+      "sourceUrl": "https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "title": "Integração de Sistemas, Model Serving, Design e Deploy de APIs Para Aplicações de IA",
+      "accessStatus": "obtained",
+      "modules": [],
+      "evaluation": "insufficient",
+      "materialId": "19fdab7f-3354-40ce-8bfc-9b4a329af3c6",
+      "originalPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\19fdab7f-3354-40ce-8bfc-9b4a329af3c6-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-5-0.html",
+      "materialIds": [
+        "19fdab7f-3354-40ce-8bfc-9b4a329af3c6"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "url": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "parentUrl": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "text": "saiba mais...",
+      "kind": "outline",
+      "status": "visited"
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "text": "Inteligência Aumentada com RAG, GraphRAG e Agentic RAG",
+      "kind": "component",
+      "status": "visited"
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "text": "Construção e Deploy de Agentes de IA",
+      "kind": "component",
+      "status": "visited"
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "text": "Arquitetura de Sistemas com Agentes de IA (Design Patterns, Context Engineering e Confiabilidade)",
+      "kind": "component",
+      "status": "visited"
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia",
+      "parentUrl": "https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/",
+      "text": "Integração de Sistemas, Model Serving, Design e Deploy de APIs Para Aplicações de IA",
+      "kind": "component",
+      "status": "visited"
+    }
+  ],
+  "gaps": [
+    {
+      "url": "https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag",
+      "reason": "Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag",
+      "reason": "Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia",
+      "reason": "Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia",
+      "reason": "Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade",
+      "reason": "Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade",
+      "reason": "Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia",
+      "reason": "Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    },
+    {
+      "url": "https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia",
+      "reason": "Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout.",
+      "nextAction": "Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura."
+    }
+  ],
+  "courses": [
+    {
+      "title": "Inteligência Aumentada com RAG, GraphRAG e Agentic RAG",
+      "url": "https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag",
+      "status": "insufficient",
+      "modules": []
+    },
+    {
+      "title": "Construção e Deploy de Agentes de IA",
+      "url": "https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia",
+      "status": "insufficient",
+      "modules": []
+    },
+    {
+      "title": "Arquitetura de Sistemas com Agentes de IA: Design Patterns, Context Engineering e Engenharia de Confiabilidade",
+      "url": "https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade",
+      "status": "insufficient",
+      "modules": []
+    },
+    {
+      "title": "Integração de Sistemas, Model Serving, Design e Deploy de APIs Para Aplicações de IA",
+      "url": "https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia",
+      "status": "insufficient",
+      "modules": []
+    }
+  ],
+  "expectedCourses": 4,
+  "verifiedCourses": 0,
+  "status": "insufficient",
+  "markdown": "# Conteúdo programático — Formação Forward Deployed Engineer 4.0\n\nAvaliação curricular: **insuficiente**.\nExecução: 8b0d4709-6934-463f-a06a-92db173234eb · 2026-12-02T17:44:15.139Z\n\nCursos verificados: 0 / 4.\nArquivo preservado não comprova, por si só, conteúdo programático.\n\n## Inteligência Aumentada com RAG, GraphRAG e Agentic RAG\n\nFonte: https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag\n\nSituação: insuficiente.\n\n## Construção e Deploy de Agentes de IA\n\nFonte: https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia\n\nSituação: insuficiente.\n\n## Arquitetura de Sistemas com Agentes de IA: Design Patterns, Context Engineering e Engenharia de Confiabilidade\n\nFonte: https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade\n\nSituação: insuficiente.\n\n## Integração de Sistemas, Model Serving, Design e Deploy de APIs Para Aplicações de IA\n\nFonte: https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia\n\nSituação: insuficiente.\n\n## Lacunas e próximas ações\n\n- Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado. Fonte: https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout. Fonte: https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado. Fonte: https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout. Fonte: https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado. Fonte: https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout. Fonte: https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Conteúdo programático não identificado; arquivo pode conter somente descrição comercial ou layout não suportado. Fonte: https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n- Título de ementa encontrado sem módulos extraíveis; verificar renderização ou layout. Fonte: https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia Próximo passo: Revisar a fonte e obter a parte faltante; incorporar o arquivo ou repetir a captura.\n\n## Fontes e relações\n\n- outline: https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/ ← https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4 · visited\n- component: https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag ← https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/ · visited\n- component: https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia ← https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/ · visited\n- component: https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade ← https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/ · visited\n- component: https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia ← https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/ · visited\n\n## Originais preservados\n\n- [Formação Forward Deployed Engineer 4.0](<J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\b6793cfe-3f34-481d-8061-f58c01954512-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-0-0.html>) — https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4 · acesso: obtained\n- [Trilha de Aprendizagem da Formação Forward Deployed Engineer 4.0 - Data Science Academy](<J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\016e744c-641b-496b-8e1f-2465feac900e-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-1-0.html>) — https://blog.dsacademy.com.br/trilha-de-aprendizagem-da-formacao-forward-deployed-engineer-4-0/ · acesso: obtained\n- [Inteligência Aumentada com RAG, GraphRAG e Agentic RAG](<J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\0793f0e9-8517-4bdc-bda5-e0843ffd5c59-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-2-0.html>) — https://www.datascienceacademy.com.br/course/inteligencia-aumentada-com-rag-graphrag-e-agentic-rag · acesso: obtained\n- [Construção e Deploy de Agentes de IA](<J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\46895c5a-1b10-457e-aa60-13963cec4870-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-3-0.html>) — https://www.datascienceacademy.com.br/course/construcao-e-deploy-de-agentes-de-ia · acesso: obtained\n- [Arquitetura de Sistemas com Agentes de IA: Design Patterns, Context Engineering e Engenharia de Confiabilidade](<J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\b83804b6-e9c6-4977-a728-e452b705bc05-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-4-0.html>) — https://www.datascienceacademy.com.br/course/arquitetura-de-sistemas-com-agentes-de-ia-design-patterns-context-engineering-e-engenharia-de-confiabilidade · acesso: obtained\n- [Integração de Sistemas, Model Serving, Design e Deploy de APIs Para Aplicações de IA](<J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\19fdab7f-3354-40ce-8bfc-9b4a329af3c6-curriculum-8b0d4709-6934-463f-a06a-92db173234eb-5-0.html>) — https://www.datascienceacademy.com.br/course/integracao-de-sistemas-model-serving-design-e-deploy-de-apis-para-aplicacoes-de-ia · acesso: obtained\n",
+  "declaredCourseCount": 4,
+  "finishedAt": "2026-12-02T17:45:26.412Z",
+  "derivedMaterialId": "aededb1a-4c75-4594-8636-ba8aecc64e75",
+  "markdownPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\aededb1a-4c75-4594-8636-ba8aecc64e75-curriculo-dsa-8b0d4709-6934-463f-a06a-92db173234eb.md"
+}

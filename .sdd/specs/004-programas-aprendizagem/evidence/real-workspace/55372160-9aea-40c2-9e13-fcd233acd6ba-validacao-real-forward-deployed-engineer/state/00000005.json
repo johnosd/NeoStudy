@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "revision": 5,
+  "projectId": "55372160-9aea-40c2-9e13-fcd233acd6ba",
+  "writtenAt": "2026-12-02T20:51:26.445Z",
+  "searches": [],
+  "references": [],
+  "materials": [],
+  "attempts": [],
+  "collections": [],
+  "learningProgram": {
+    "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+    "createdAt": "2026-12-02T20:51:09.326Z"
+  },
+  "researchRuns": [
+    {
+      "id": "9b8c8150-9a78-4271-a231-5d2282e9aced",
+      "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "status": "failed",
+      "createdAt": "2026-12-02T20:51:09.326Z",
+      "queries": [],
+      "referenceIds": [],
+      "limitations": [],
+      "progress": [
+        {
+          "at": "2026-12-02T20:51:09.345Z",
+          "message": "Iniciando pesquisa de referências na web."
+        }
+      ],
+      "startedAt": "2026-12-02T20:51:09.338Z",
+      "finishedAt": "2026-12-02T20:51:26.442Z",
+      "error": {
+        "code": "RESEARCH_PROCESS",
+        "message": "Não foi possível concluir a pesquisa. Os dados existentes foram preservados; tente novamente."
+      },
+      "evidence": {
+        "id": "805a9018-b9d8-4ad2-a6ad-bcb29f99fdb7",
+        "relativePath": "data/pesquisas/805a9018-b9d8-4ad2-a6ad-bcb29f99fdb7-pesquisa.json",
+        "sha256": "0253ee2a84d9cf53d478801a4ae2957db4fc8b32403aa12f4d4a329d838e8f7e",
+        "byteLength": 3183,
+        "obtainedAt": "2026-12-02T20:51:26.444Z",
+        "mediaType": "application/json"
+      }
+    }
+  ]
+}

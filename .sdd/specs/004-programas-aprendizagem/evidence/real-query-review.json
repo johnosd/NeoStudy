@@ -1,0 +1,43 @@
+{
+  "projectId": "515f6538-0448-4efa-b57f-1b47efc2ed6e",
+  "observedQueries": [
+    "\"forward deployed engineer\" AI course training academy bootcamp",
+    "\"forward deployed engineering\" AI training course certification customer deployment",
+    "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft",
+    "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+  ],
+  "sourceUrlsVerified": 7,
+  "programs": [
+    {
+      "name": "Post Graduate Program in Forward Deployed Engineering & Applied AI Solutions",
+      "url": "https://fde.academy/"
+    },
+    {
+      "name": "Frontier Deployed Engineer Residency",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy"
+    },
+    {
+      "name": "Forward Deployed Engineer Bootcamp",
+      "url": "https://emergera.ai/fde-bootcamp"
+    },
+    {
+      "name": "AI Forward Deployed Engineer Bootcamp",
+      "url": "https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14"
+    },
+    {
+      "name": "Certified Forward Deployed Engineer",
+      "url": "https://www.gsdcouncil.org/certification-program/forward-deployed-engineer-certificate-program"
+    },
+    {
+      "name": "Generative AI Engineering with Databricks",
+      "url": "https://partner-academy.databricks.com/learn/courses/1980/generative-ai-engineering-with-databricks"
+    },
+    {
+      "name": "AI Engineering: Building and Deploying AI Applications Series",
+      "url": "https://www.coursera.org/series/ai-engineering-building-deploying-ai-applications"
+    }
+  ],
+  "engine": "codex-cli 0.173.0 with connected ChatGPT",
+  "originalEvidenceHash": "634c86f2f551a4b985d1051d920a8805e4f488c9642ad0a09ea09dfa477b736b",
+  "mode": "offline validation of preserved real transcript; no new inference; tracking parameters ignored, resource IDs retained"
+}

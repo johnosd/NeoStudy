@@ -1,0 +1,145 @@
+{
+  "projectId": "515f6538-0448-4efa-b57f-1b47efc2ed6e",
+  "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+  "status": "completed",
+  "label": "Referências encontradas",
+  "stage": "Em criação",
+  "createdAt": "2026-12-02T20:54:06.723Z",
+  "updatedAt": "2026-12-02T20:54:48.189Z",
+  "runId": "c1800519-2813-4781-81a3-6c53dbf4c88b",
+  "runs": [
+    {
+      "id": "c1800519-2813-4781-81a3-6c53dbf4c88b",
+      "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "status": "completed",
+      "createdAt": "2026-12-02T20:54:06.723Z",
+      "queries": [
+        "\"forward deployed engineer\" AI course training academy bootcamp ...",
+        "\"forward deployed engineer\" AI course training academy bootcamp",
+        "\"forward deployed engineering\" AI training course certification customer deployment",
+        "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft",
+        "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+      ],
+      "referenceIds": [
+        "research-2ea1f687448da8f5f292edb0",
+        "research-bfc4355d370530a85bd88314",
+        "research-496efc7bac557e63ac207066",
+        "research-4704112dfea965992a6f7b94",
+        "research-446f6f25613d871b3b73da7d",
+        "research-0ec426b1543fc3454bf836af",
+        "research-ff69a15428bdf97c6dbf3c55"
+      ],
+      "limitations": [
+        "A pesquisa consultou páginas públicas dos provedores. A qualidade do ensino, o reconhecimento das credenciais e os resultados profissionais não foram verificados de forma independente.",
+        "A Emergera e a Krish Naik anunciam turmas iniciadas em outubro de 2026. A pesquisa não confirmou datas de novas turmas. A residência da Anthropic exige indicação pela organização do participante.",
+        "Para o bootcamp da Krish Naik, a página de inscrição informa cinco meses, enquanto o roteiro público do mesmo provedor descreve seis. A duração apresentada abaixo segue a página de inscrição.",
+        "Pesquisa inicial de referências. Originais e conteúdos programáticos ainda precisam de coleta e avaliação; resultados não comprovam reputação."
+      ],
+      "progress": [
+        {
+          "at": "2026-12-02T20:54:06.741Z",
+          "message": "Iniciando pesquisa de referências na web."
+        },
+        {
+          "at": "2026-12-02T20:54:18.103Z",
+          "message": "Consulta: \"forward deployed engineer\" AI course training academy bootcamp ..."
+        },
+        {
+          "at": "2026-12-02T20:54:23.142Z",
+          "message": "Consulta: Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+        }
+      ],
+      "startedAt": "2026-12-02T20:54:06.734Z",
+      "evidence": {
+        "id": "334f2ab7-d450-4296-85cd-eeacb3fd48e2",
+        "relativePath": "data/pesquisas/334f2ab7-d450-4296-85cd-eeacb3fd48e2-pesquisa.json",
+        "sha256": "634c86f2f551a4b985d1051d920a8805e4f488c9642ad0a09ea09dfa477b736b",
+        "byteLength": 19900,
+        "obtainedAt": "2026-12-02T20:54:48.188Z",
+        "mediaType": "application/json"
+      },
+      "finishedAt": "2026-12-02T20:54:48.189Z"
+    }
+  ],
+  "latest": {
+    "id": "c1800519-2813-4781-81a3-6c53dbf4c88b",
+    "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+    "status": "completed",
+    "createdAt": "2026-12-02T20:54:06.723Z",
+    "queries": [
+      "\"forward deployed engineer\" AI course training academy bootcamp ...",
+      "\"forward deployed engineer\" AI course training academy bootcamp",
+      "\"forward deployed engineering\" AI training course certification customer deployment",
+      "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft",
+      "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+    ],
+    "referenceIds": [
+      "research-2ea1f687448da8f5f292edb0",
+      "research-bfc4355d370530a85bd88314",
+      "research-496efc7bac557e63ac207066",
+      "research-4704112dfea965992a6f7b94",
+      "research-446f6f25613d871b3b73da7d",
+      "research-0ec426b1543fc3454bf836af",
+      "research-ff69a15428bdf97c6dbf3c55"
+    ],
+    "limitations": [
+      "A pesquisa consultou páginas públicas dos provedores. A qualidade do ensino, o reconhecimento das credenciais e os resultados profissionais não foram verificados de forma independente.",
+      "A Emergera e a Krish Naik anunciam turmas iniciadas em outubro de 2026. A pesquisa não confirmou datas de novas turmas. A residência da Anthropic exige indicação pela organização do participante.",
+      "Para o bootcamp da Krish Naik, a página de inscrição informa cinco meses, enquanto o roteiro público do mesmo provedor descreve seis. A duração apresentada abaixo segue a página de inscrição.",
+      "Pesquisa inicial de referências. Originais e conteúdos programáticos ainda precisam de coleta e avaliação; resultados não comprovam reputação."
+    ],
+    "progress": [
+      {
+        "at": "2026-12-02T20:54:06.741Z",
+        "message": "Iniciando pesquisa de referências na web."
+      },
+      {
+        "at": "2026-12-02T20:54:18.103Z",
+        "message": "Consulta: \"forward deployed engineer\" AI course training academy bootcamp ..."
+      },
+      {
+        "at": "2026-12-02T20:54:23.142Z",
+        "message": "Consulta: Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+      }
+    ],
+    "startedAt": "2026-12-02T20:54:06.734Z",
+    "evidence": {
+      "id": "334f2ab7-d450-4296-85cd-eeacb3fd48e2",
+      "relativePath": "data/pesquisas/334f2ab7-d450-4296-85cd-eeacb3fd48e2-pesquisa.json",
+      "sha256": "634c86f2f551a4b985d1051d920a8805e4f488c9642ad0a09ea09dfa477b736b",
+      "byteLength": 19900,
+      "obtainedAt": "2026-12-02T20:54:48.188Z",
+      "mediaType": "application/json"
+    },
+    "finishedAt": "2026-12-02T20:54:48.189Z"
+  },
+  "legacySearches": [
+    {
+      "id": "25144c1f-3deb-4427-93cc-1ab8a5f87a08",
+      "createdAt": "2026-12-02T20:54:48.188Z",
+      "topic": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "queries": [
+        "\"forward deployed engineer\" AI course training academy bootcamp ...",
+        "\"forward deployed engineer\" AI course training academy bootcamp",
+        "\"forward deployed engineering\" AI training course certification customer deployment",
+        "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft",
+        "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+      ],
+      "limitations": [
+        "A pesquisa consultou páginas públicas dos provedores. A qualidade do ensino, o reconhecimento das credenciais e os resultados profissionais não foram verificados de forma independente.",
+        "A Emergera e a Krish Naik anunciam turmas iniciadas em outubro de 2026. A pesquisa não confirmou datas de novas turmas. A residência da Anthropic exige indicação pela organização do participante.",
+        "Para o bootcamp da Krish Naik, a página de inscrição informa cinco meses, enquanto o roteiro público do mesmo provedor descreve seis. A duração apresentada abaixo segue a página de inscrição.",
+        "Pesquisa inicial de referências. Originais e conteúdos programáticos ainda precisam de coleta e avaliação; resultados não comprovam reputação."
+      ],
+      "referenceIds": [
+        "research-2ea1f687448da8f5f292edb0",
+        "research-bfc4355d370530a85bd88314",
+        "research-496efc7bac557e63ac207066",
+        "research-4704112dfea965992a6f7b94",
+        "research-446f6f25613d871b3b73da7d",
+        "research-0ec426b1543fc3454bf836af",
+        "research-ff69a15428bdf97c6dbf3c55"
+      ]
+    }
+  ]
+}

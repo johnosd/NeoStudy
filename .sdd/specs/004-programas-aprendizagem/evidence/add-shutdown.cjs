@@ -1,0 +1,12 @@
+const fs=require('node:fs');let p='lib/aprendizagem/search-codex.cjs',s=fs.readFileSync(p,'utf8');
+s=s.replace("const binary=executable||findExecutable();\n return async", "const binary=executable||findExecutable();\n const children=new Set();let closing=false;\n const search=async");
+s=s.replace("const temp=await fs.mkdtemp", "if(closing)throw error('RESEARCH_INTERRUPTED','Pesquisa interrompida ao encerrar o painel.');\n  const temp=await fs.mkdtemp");
+s=s.replace("child=spawn(binary,args,{cwd:temp,env,windowsHide:true,shell:false,stdio:['pipe','pipe','pipe']});","child=spawn(binary,args,{cwd:temp,env,windowsHide:true,shell:false,stdio:['pipe','pipe','pipe']});children.add(child);");
+s=s.replace("if(timedOut)throw", "if(closing)throw error('RESEARCH_INTERRUPTED','Pesquisa interrompida ao encerrar o painel.');\n   if(timedOut)throw");
+s=s.replace("clearTimeout(timer);\n   const resolved", "clearTimeout(timer);if(child)children.delete(child);\n   const resolved");
+s=s.replace("\n };\n}\nmodule.exports=", "\n };\n search.close=()=>{closing=true;for(const child of children)child.kill();};\n return search;\n}\nmodule.exports=");
+fs.writeFileSync(p,s);
+p='lib/aprendizagem/service.cjs';s=fs.readFileSync(p,'utf8');
+s=s.replace("run.status='failed';run.finishedAt", "run.status=e.code==='RESEARCH_INTERRUPTED'?'interrupted':'failed';run.finishedAt");
+s=s.replace("message:e.code==='SEARCH_NOT_PROVEN'?e.message:", "message:e.code==='RESEARCH_INTERRUPTED'?'A pesquisa foi interrompida ao encerrar o painel. Você pode iniciar uma nova tentativa.':e.code==='SEARCH_NOT_PROVEN'?e.message:");
+fs.writeFileSync(p,s);

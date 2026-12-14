@@ -1,0 +1,630 @@
+Applied Forward Deployed Engineering with AI | IIT Patna
+Invite Your Colleague and Save AED 400
+Invite Now
+Professional Certificate Program in Applied Forward Deployed Engineering with AI
+Own the Full Forward Deployed Engineering Lifecycle
+Get Your Brochure
+First Name
+Last Name
+Email
+Country/Region
+Phone
+Job Title
+Total Work Experience
+City
+By clicking the button below, you agree to receive communications via Email/Call/WhatsApp/SMS from IIT Patna & Emeritus about this programme and other relevant programs. Privacy Policy
+DOWNLOAD BROCHURE
+Programme Start
+DURATION
+5 Months
+Weekly Commitment: 8–10 Hours
+PROGRAMME FEE
+Applicable Taxes will be charged at checkout
+Flexible Payment Options Available
+Eligibility
+Any graduate or diploma holder with a minimum of 3 years of work experience.
+Additional Info
+Early Enrolment Benefit: Invalid liquid data
+Enrol before Invalid liquid data to get INR Invalid liquid data enrolment benefit.
+Take the first step towards growth, today.
+Invalid liquid data
+Claim Now
+A Domain Expert-Led Curriculum with Masterclasses by iHUB, IIT Patna Faculty
+What is Forward Deployed Engineering (FDE)?
+Forward Deployed Engineering (FDE) bridges technology and business by solving real-world challenges through practical engineering solutions.
+A Forward Deployed Engineer:
+- Understands Business Challenges: Works closely with clients to identify their needs and translate them into technical solutions.
+- Bridges Engineering and Business: Brings engineering closer to end users and real-world business problems.
+- Builds AI-Powered Solutions: Helps organisations turn AI capabilities into reliable, production-ready solutions.
+- Combines Multiple Engineering Skills: Brings together the capabilities of a Software Engineer, Solution Architect and Platform Engineer.
+- Drives Practical Business Value: Takes solutions from concept to deployment, ensuring they work effectively within existing business environments.
+What Is Applied Forward Deployed Engineering with AI by i-Hub, IIT Patna?
+The Professional Certificate Programme in Applied Forward Deployed Engineering with AI is a 5-month certification programme by i-Hub, IIT Patna, starting on March 17, 2027, with a programme fee of ₹95,000 + GST. It is designed to equip professionals with the technical skills and practical experience needed to develop and implement AI solutions for enterprise applications.
+The programme features live sessions with domain experts and select live masterclasses by IIT faculty, complemented by hands-on projects and an industry-aligned curriculum.
+The curriculum covers advanced AI engineering concepts and tools, enabling learners to:
+Engineer beyond standard RAG using Text-to-SQL, knowledge graphs, semantic layers and enterprise workflows
+Build connected enterprise agents using tool calling, LangGraph, MCP and event-driven workflows
+Work with real-world codebases, legacy systems, enterprise data and business applications
+Take AI solutions from prototype to production through evaluation, security, deployment, observability and incident response
+Measure solution quality, adoption and ROI to support informed deployment decisions
+Apply practical Forward Deployed Engineering skills through two capstone projects covering the complete FDE lifecycle
+Why Forward Deployed Engineering is a Career to Watch
+1807%
+Forward Deployed Engineer job postings rose 1,807% year-on-year in June 2026, as companies seek engineers who can work closely with customers and deliver solutions in real environments
+Source: Indeed data reported by The Indian Express, October 2026
+40%
+of Indian enterprises are operationalising AI across business functions compared with 28% globally.
+Source: Deloitte's 2026 State of AI in the Enterprise
+47%
+of organisations had multiple GenAI use cases live in production, reinforcing the need for engineers who can move beyond demonstrations and make AI work reliably within business operations
+Source: EY India's 2025 C-suite Survey
+What Sets This Forward Deployed Engineer Course Apart?
+126+ Live Learning Hours
+Learn from domain experts and iHUB IIT faculty.
+20+ Hands-on Projects
+Build across real-world AI and FDE scenarios.
+Masterclasses by i-Hub, IIT Patna Faculty
+Learn key concepts through select live masterclasses led by IIT faculty.
+20+ Advanced AI Tools
+Use LangGraph, MCP, tool calling and more.
+End-to-End FDE Capstone
+Apply the complete FDE lifecycle across two capstones
+Master the FDE Playbook
+Go from discovery to deployment and impact.
+Enterprise-Ready RAG
+Build secure, high-performance RAG systems.
+Prototype to Production
+Evaluate, deploy and operate AI solutions.
+Real-World Client Environments
+Work with enterprise code, data and systems.
+Enterprise AI Integrations
+Connect AI to APIs, CRMs, databases and ticketing systems.
+3 IBM Certifications
+Earn credentials in AI, responsible AI and product ownership.
+Certificate from i-Hub, IIT Patna
+Receive an i-Hub, IIT Patna certificate upon successful completion.
+Note:
+The entire programme curriculum will be taught by Domain Experts and will also include a select live exclusive masterclasses by iHUB IIT Patna Lead faculty.
+All programme highlights stated in this section and across the programme are subject to change at the discretion of iHUB IIT Patna and Emeritus.
+Overall, 50% attendance required for live sessions to achieve programme completion. Live sessions include both domain expert sessions and lead faculty masterclasses.
+Domain expert is the programme leader responsible for conducting weekly live sessions.
+The immersion will only be conducted with a minimum number of learners signing up.
+Schedule for faculty masterclass will be shared post programme orientation.
+Who should apply for this Forward Deployed Engineering Certification?
+The programme is designed for technology professionals who aspire to build expertise in applied AI engineering, enterprise implementation, and end-to-end client solution delivery.
+Software Engineers and Developers
+Software engineers, backend developers, full-stack developers, application developers, web developers, software developers, and API developers who want to transition their software engineering expertise into AI solution engineering for enterprise clients.
+AI and Data Professionals
+AI/ML engineers, machine learning engineers, data engineers, data scientists, NLP engineers, and AI developers aspiring to extend their AI and data expertise into end-to-end enterprise AI engineering and delivery.
+Cloud and Infrastructure Professionals
+Cloud engineers, DevOps engineers, platform engineers, MLOps engineers, site reliability engineers, cloud architects, infrastructure engineers, and DevSecOps engineers who wish to apply their infrastructure, deployment, and reliability expertise to building production-ready enterprise AI solutions.
+Technology Architects and Consultants
+Solution architects, technical architects, enterprise architects, technology consultants, technical consultants, solutions engineers, pre-sales engineers, and systems architects keen to transform their solution-design and consulting expertise into end-to-end AI client engagements, from discovery to deployment.
+What Will You Learn From This Forward Deployed Engineering Course?
+The End-to-End FDE Lifecycle
+Scope, build, deploy, measure and hand over AI solutions.
+Engineering Enterprise AI
+Apply LLMs, RAG, agents and integrations to real business workflows.
+Working with Client Systems
+Navigate existing codebases, data, legacy systems and applications.
+Taking AI from Prototype to Production
+Build reliable, secure and cost-efficient AI systems.
+Measuring Business Impact
+Track quality, adoption, ROI and rollout readiness.
+How this Programme Compares to other Forward Deployed Engineer Courses?
+Programme Features
+Professional Certificate Program in Applied Forward Deployed Engineering with AI
+Other Forward Deployed Engineer Programmes
+FDE Experience
+End-to-end FDE engagement — from client discovery to production & handover
+FDE concepts without deep end-to-end engagement experience
+Client Environment
+Work with existing codebases, enterprise data & business systems
+AI solutions built with limited exposure to complex client environments
+Enterprise AI
+Go beyond RAG — Text-to-SQL, Knowledge Graphs, Semantic Layers & enterprise workflows
+Primarily focused on LLMs, RAG & standard AI applications
+Agentic AI
+Build enterprise agents with Tool Calling, LangGraph, MCP & event-driven workflows
+Agentic AI without deep enterprise workflow integration
+Production Engineering
+Take AI from prototype to production — Evals, Security, Deployment, Observability & Incident Response
+Prototype & deployment focused, with limited production engineering depth
+AI Security
+Secure AI systems against prompt injection, PII leakage & enterprise security risks
+Limited focus on AI-specific security risks
+Business Impact
+Connect AI to measurable ROI, adoption, A/B testing & rollout
+Use-case focused, with limited emphasis on measurable business impact
+Hands-on Experience
+20+ hands-on projects across the FDE journey
+Fewer opportunities for progressive, hands-on FDE application
+Live Learning
+126+ live learning hours with domain experts + IIT faculty masterclasses
+Lower live-learning intensity compared with this programme; Recorded lectures with limited live learning
+Your Journey to Becoming a Forward Deployed Engineer
+Learn how FDEs navigate real client environments, solve complex engineering challenges and turn business requirements into reliable, production-ready AI solutions.
+01 | Discover the Business Problem
+Learn to understand client needs, map business processes, identify stakeholders and assess use cases before deciding what to build
+02 | Understand the Existing Environment
+Explore legacy systems, codebases, data flows and dependencies to understand the technical environment in which the solution must work.
+03 | Translate Requirements into an AI Solution
+Define the solution architecture, scope of work, success metrics and technical approach, identifying where AI agents, RAG and integrations can add value.
+04 | Engineer the AI Solution
+Build practical AI applications using Python, LLMs, APIs and modern frameworks. Apply RAG, AI agents and automated workflows to address real business problems.
+05 | Prepare AI for Production
+Test and evaluate AI systems, address security and reliability concerns, and learn deployment, monitoring and cost-management practices
+06 | Integrate AI into Enterprise Workflows
+Connect AI solutions with existing business systems, manage access and permissions, and incorporate human oversight where needed.
+07 | Measure Business Impact
+Track performance, adoption and ROI against defined success metrics to assess the value of AI solutions and inform rollout decisions.
+08 | Own the Engagement Through Handover
+Bring the engagement together from discovery and solution design to deployment, impact reporting and handover, keeping client needs and business outcomes in focus
+Programme Modules
+1
+Pillar 1: Forward Deployed Engineering Foundations
+Module 1: FDE Role, AI Application Architecture & LLM Fundamentals
+FDE day-to-day role, mindset and deliverables;
+FDE vs. SWE, Solutions Engineer and Consultant;
+Components: model, API, application, data and infrastructure;
+Role of prompts, RAG, tools, agents and workflows;
+How LLMs generate text;
+Tokens, context windows, temperature and sampling;
+LLM capabilities and limitations;
+GPT, Claude, Gemini, Llama, Qwen;
+Open-weight vs. proprietary models;
+Model selection: capability, cost, latency, context and deployment;
+API pricing and token economics;
+Cost, latency and model-selection trade-offs;
+Problem discovery → use-case qualification → data assessment → solution design → PoC → evaluation → integration → deployment → monitoring → scale;
+FDE responsibilities at each stage;
+Hallucination, poor retrieval, data quality and prompt sensitivity;
+Model, tool/API and integration failures; Diagnosing the source of AI failures
+Learning Outcome: Understand FDE role, AI application architecture, evaluate model trade-offs and diagnose common AI system failures.
+Module 2: LLM APIs & Prompt Engineering
+Python refresher for AI work: functions, lists, dictionaries and JSON;
+Virtual environments, pip and dependency management;
+HTTP APIs: requests, responses, status codes and authentication;
+Secure API key and secret management;
+Calling OpenAI, Claude and Gemini APIs;
+Request/response structure and model parameters;
+Streaming responses; Handling errors, retries, timeouts and rate limits;
+System, user and developer instructions;
+Zero-shot, few-shot and role-based prompting;
+Prompt structure and context management;
+Prompt evaluation and iteration;
+Structured JSON output;
+Schema-based responses with Pydantic;
+Validation and handling malformed outputs;
+Designing outputs for downstream applications
+Learning Outcome: Integrate LLM APIs, develop prompts and generate validated structured outputs.
+Module 3: Building AI Services with FastAPI & Docker
+What a web service is;
+REST endpoints and HTTP methods (GET, POST);
+Git basics (clone, commit, push);
+What a container is and why it's used;
+Building REST APIs with FastAPI;
+Environment config and secrets;
+Logging; Unit tests with pytest;
+Writing Dockerfiles;
+Async calls for faster LLM requests;
+Git branching and pull requests;
+Using Cursor and Claude Code safely with code review
+Learning Outcome: Develop and containerise AI services using FastAPI, with testing, version control and secure configuration.
+Module 4: Agents, Tool Calling & MCP
+What an agent is and how it differs from a chatbot;
+What a "tool" is (a function the model can call);
+What MCP is and why it exists;
+Function and tool calling;
+How an agent loop works;
+Fixed workflows vs. autonomous agents;
+LangGraph basics;
+Building MCP servers and clients;
+When a simple workflow beats an agent
+Learning Outcome: Apply tool calling and agent workflows and determine when agents or deterministic workflows are appropriate.
+2
+Pillar 2: Client Discovery & Systems Analysis
+Module 5: Client Discovery & Choosing the Right Use Case
+How enterprises are organised (business, IT, compliance, leadership);
+What a business process is; Asking good discovery questions;
+Running discovery calls; Mapping the current process;
+Identifying decision-makers, users and blockers;
+Scoring use cases on value, feasibility, data availability and risk;
+Dropping weak use cases early
+Learning Outcome: Qualify enterprise AI use cases through structured discovery, process mapping and feasibility assessment.
+Module 6: Working with Enterprise Data: SQL & Data Quality
+Relational databases, tables, primary and foreign keys;
+SQL SELECT, WHERE, ORDER BY, GROUP BY;
+Pandas DataFrames;
+SQL joins and aggregations;
+Finding where the client's data lives;
+Data profiling with pandas;
+Common issues (duplicates, nulls, mismatched IDs);
+SQL window functions;
+Requesting data access;
+Assessing whether data is ready for AI
+Learning Outcome: Query, profile and assess enterprise data for AI readiness.
+Module 7: Understanding Legacy Codebases with AI Coding Agents
+How a typical application is structured (frontend, backend, database);
+Reading project files (README, dependency files, config);
+Running an existing project locally;
+Navigating an undocumented codebase with Claude Code and Cursor;
+Tracing services, dependencies and data flows;
+Writing tests before changing legacy code;
+Drawing an architecture and preparing an integration diagram
+Learning Outcome: Navigate legacy codebases, trace dependencies and data flows, and document application architecture.
+Module 8: Scoping, SOWs & Success Metrics
+What a statement of work contains;
+Outputs vs. outcomes;
+What a baseline is and why it matters;
+Defining a v0 scope;
+Choosing measurable success metrics (time per case, accuracy, cost per
+request);
+Measuring the baseline before building;
+Estimating effort and flagging risks;
+Writing the SOW; Getting client sign-off
+Learning Outcome: Define engagement scope, establish measurable success criteria and prepare an SOW for client sign-off.
+3
+Pillar 3: Building Enterprise AI Systems
+Module 9: RAG over Enterprise Documents
+What embeddings are (text as numbers, similarity search);
+What a vector database is;
+The simple RAG pipeline (retrieve, add to prompt, answer);
+Parsing PDFs, scanned documents and tables;
+Chunking strategies; Choosing embedding models;
+Vector databases (pgvector, Qdrant);
+Citations;
+Hybrid search (BM25 plus vectors);
+Reranking;
+Metadata filters;
+Permission-aware retrieval (users only see documents they are allowed to);
+Keeping the index up to date
+Learning Outcome: Apply RAG techniques for enterprise document retrieval, including chunking, filtering, reranking and citations.
+Module 10: Text-to-SQL, Knowledge Graphs & Semantic Layers
+Structured vs. unstructured data;
+Entities and relationships (ER diagrams);
+What a knowledge graph is (nodes and edges);
+Modelling business entities (customer, loan, case);
+Knowledge graphs with Neo4j;
+Simple text-to-SQL;
+Query validation and guardrails for text-to-SQL;
+Agents that query structured data;
+Keeping the semantic layer in sync with source tables;
+ETL/ELT fundamentals
+Learning Outcome: Work with knowledge graphs, semantic layers and text-to-SQL for structured enterprise data.
+Module 11: Agentic Workflows & Enterprise System Integration
+What CRM, ticketing and enterprise systems do;
+How enterprise applications expose REST APIs;
+API requests, resources and common operations;
+Authentication vs. authorisation;
+API keys, tokens and secrets;
+Multi-step workflows combining LLMs, RAG, SQL, APIs and actions;
+Workflow state, sequencing and decision points;
+Tool calling and action execution;
+Deterministic workflows vs. agent-driven workflows;
+Enterprise integrations;
+OAuth 2.0, SSO and service accounts;
+Permissions and least-privilege access;
+Secure handling of credentials and tokens;
+Human approval and escalation steps;
+Approval before high-impact actions;
+Designing effective HITL checkpoints;
+Audit trails and accountability;
+Event-Driven Agentic Workflows;
+Webhooks and event-driven triggers;
+Events vs. scheduled/polling workflows;
+Triggering workflows from CRM, ticketing and internal systems;
+Reliability & Failure Handling
+Learning Outcome: Design multi-step workflows integrating enterprise systems, APIs, permissions and human approvals.
+Module 12: Mini-Capstone: Build & Demo v0
+Combine Weeks 1-11 into a working v0 for the chosen use case;
+Live demo to a panel of industry practitioners playing the client's business
+head, IT head and compliance lead;
+Defend architecture choices and trade-offs;
+Log panel feedback as the backlog for production hardening
+Learning Outcome: Deliver and demonstrate a working v0 while evaluating architecture trade-offs
+4
+Pillar 4: Production AI: Evals, Security & Operations
+Module 13: Evals for LLM & Agent Systems
+Why testing LLM output differs from normal testing (outputs vary run to run);
+What an eval is; Simple pass/fail checks;
+Building test datasets from real cases;
+Prompt regression testing;
+Metrics for retrieval (recall, precision) and answers (faithfulness, correctness);
+Agent metrics (tool-call accuracy);
+LLM-as-judge and its limits;
+Eval tools (Ragas, DeepEval);
+Turning bugs and client feedback into test cases
+Learning Outcome: Evaluate LLM and agent systems using structured test datasets and relevant quality metrics.
+Module 14: LLM Security: Prompt Injection, PII & Guardrails
+Security fundamentals (authentication, authorisation, least privilege);
+What PII is;
+How LLM apps get attacked;
+Direct and indirect prompt injection;
+Data leakage through prompts and tools;
+PII detection and masking (Presidio);
+Guardrail frameworks;
+Access-control design (RBAC) and audit logging;
+Red-teaming LLM apps;
+DPDP Act, RBI requirements and data residency rules;
+Passing a client security review
+Learning Outcome: Identify LLM security risks and understand controls for access, PII, prompt injection and auditability.
+Module 15: LLM Deployment, Infrastructure & Data Residency
+Why some clients can't use hosted APIs;
+What "open-weight" means;
+Model size, parameters and GPU memory;
+Public cloud vs. private cloud vs. on-prem;
+Serving open-weight models (Llama, Qwen) with vLLM;
+GPU sizing;
+Deploying in private cloud environments;
+Quantisation and its accuracy/speed trade-offs;
+Air-gapped setups;
+Technical controls that keep data inside the required region
+Learning Outcome: Understand deployment options and infrastructure requirements for private and data-residency-sensitive LLM applications.
+Module 16: LLM Security: Prompt Injection, PII & Guardrails
+Security fundamentals (authentication, authorisation, least privilege);
+What PII is;
+How LLM apps get attacked;
+Direct and indirect prompt injection;
+Data leakage through prompts and tools;
+PII detection and masking (Presidio);
+Guardrail frameworks;
+Access-control design (RBAC) and audit logging;
+Red-teaming LLM apps;
+DPDP Act, RBI requirements and data residency rules;
+Passing a client security review
+Learning Outcome: Understand observability, CI/CD, cost monitoring and incident response for AI systems.
+Module 17: Observability, CI/CD, Cost & Incident Response
+Logs vs. metrics vs. traces; What CI/CD means (build, test, deploy);
+How tokens turn into cost;
+Tracing LLM calls (Langfuse, OpenTelemetry);
+CI/CD pipeline with the eval suite as a release gate;
+Calculating cost per request;
+Monitoring quality drift;
+Model routing (small vs. large models) and caching;
+One cost model covering hosted vs. self-hosted;
+Incident runbooks;
+Debugging a production failure
+Learning Outcome: Design appropriate human oversight and adoption approaches for AI-enabled business processes.
+5
+Pillar 5: From Pilot to Production Rollout
+Module 18: Human-in-the-Loop Design & User Adoption
+What human-in-the-loop means;
+Levels of automation (assist, augment, automate);
+Redesigning the client's process around the AI system;
+Deciding what the AI does alone vs. what humans review;
+Training end users;
+UI patterns that build user trust (confidence scores, citations, easy overrides);
+Tracking usage and adoption; Handling pushback from teams
+Learning Outcome: Measure AI pilot impact, quantify ROI and support data-driven go/no-go decisions.
+Module 19: Measuring Impact: A/B Tests & ROI
+Statistics refresher (averages, spread, sample size);
+What an A/B test is;
+What ROI means;
+Comparing results against the Week 8 baseline;
+A/B tests and phased rollouts;
+Tracking quality and error rates;
+Converting results into cost and time savings;
+Writing a pilot results report; Presenting to leadership;
+Go/no-go decisions
+Learning Outcome: Manage rollout, versioning, documentation and handover to the client team.
+Module 20: Scaling Rollout & Handing Over to the Client Team
+Dev, staging and production environments;
+What versioning and releases mean;
+Rolling out to more teams and locations;
+Versioning and change control for prompts and models;
+Assembling the handover pack (architecture docs, operations guide, incident runbooks from FDE-404);
+Transferring ownership to the client's engineers;
+Training the client's tech team;
+Knowing when the FDE's job is done; Spotting the next use case
+Learning Outcome: Complete discovery, scope the engagement and deliver a working v0 for a new enterprise use case.
+6
+Pillar 6: Capstone: End-to-End FDE Engagement
+Module 21: Capstone I: Discover, Scope & Build v0
+A new client in a different industry (simulated or an industry partner): discovery, data and systems assessment, SOW with baseline metrics, working v0
+Capstone II: Harden, Deploy & Hand Over
+Evals and security review, production deployment, impact report, rollout plan and handover package.
+Learning Outcome: Harden and deploy the solution, assess its impact and prepare it for client rollout and handover.
+Note:
+All programme curriculum - topics, modules, submodules, tools — stated here is subject to change as per the discretion of iHUB IIT Patna or Emeritus.
+The entire programme curriculum will be taught by Domain Experts and will also include a few live exclusive masterclasses by iHUB IIT Patna Lead faculty.
+Forward Deployed Engineering Skills for Real-World AI Solutions
+Develop the technical depth and client-facing skills to engineer, deploy and optimise AI solutions in real enterprise environments.
+Skill 1
+AI Engineering and Application Development
+Python programming, APIs and authentication
+LLM APIs, prompt engineering and structured outputs with Pydantic
+FastAPI, REST APIs, asynchronous calls and secrets management
+Git, software testing and Docker
+AI agents, tool calling, agent loops, LangGraph and MCP
+Skill 2
+Client Discovery and Solution Scoping
+Client discovery and stakeholder identification
+Business process mapping and use-case qualification
+Statements of Work (SOWs) and scope definition
+Baselines, success metrics and effort estimation
+Risk assessment and solution feasibility
+Skill 3
+Data Engineering and Analysis
+SQL, Pandas, joins and aggregations
+Data profiling and data quality assessment
+ETL/ELT pipelines and data transformation
+Semantic layers and data modelling
+Text-to-SQL and query validation
+Skill 4
+Codebase Analysis and System Architecture
+Codebase navigation and dependency analysis
+AI coding agents and data-flow tracing
+Software testing and architecture mapping
+System integration and architecture trade-offs
+Solution demonstrations, feedback and iteration
+Skill 5
+RAG and Enterprise Knowledge Systems
+Embeddings and vector databases
+Document parsing, chunking and retrieval
+Hybrid search, reranking and metadata filtering
+Knowledge graphs and Neo4j
+Enterprise knowledge retrieval and grounding
+Skill 6
+Enterprise Integration and Workflow Automation
+Enterprise APIs and tool calling
+Authentication, authorisation, OAuth and SSO
+Human-in-the-loop (HITL) workflows
+Webhooks and event-driven architectures
+Integrating AI solutions with enterprise systems
+Skill 7
+AI Evaluation and Quality Assurance
+Evaluation datasets and LLM evaluation
+Retrieval, answer and agent performance metrics
+RAG evaluation with Ragas
+AI evaluation with DeepEval
+A/B testing, statistical analysis and baseline comparisons
+Skill 8
+AI Security, Governance and Compliance
+Prompt-injection defence and red-teaming
+Personally identifiable information (PII) protection
+Guardrails and role-based access control (RBAC)
+Audit logging and compliance requirements
+Secure enterprise AI implementation
+Skill 9
+AI Deployment and Infrastructure
+Open-weight models and GPU sizing
+vLLM and model quantisation
+Private model deployment and data residency
+Environment configuration and release management
+Versioning and controlled rollouts
+Skill 10
+Production Monitoring and Optimisation
+Logs, metrics and distributed tracing
+Langfuse and OpenTelemetry
+CI/CD pipelines and incident response
+AI cost analysis and model routing
+Caching and production performance optimisation
+Skill 11
+Business Adoption and Value Realisation
+Human-in-the-loop design and automation levels
+Business process redesign and user training
+Trust mechanisms and adoption tracking
+ROI analysis and impact measurement
+Pilot reporting and success evaluation
+Skill 12
+Production Handover and Client Enablement
+Release planning and deployment documentation
+Client-team training and knowledge transfer
+Operational handover and transition planning
+Environment and version documentation
+Rollout readiness and ongoing support planning
+More than 20 tools covered
+Development
+LLMs & AI
+Data
+Enterprise integration
+Notes:
+Programme learning hours and tools are subject to change; updated details will be shared closer to the start date. The list of tools covered is not comprehensive.
+Final details will be shared closer to the start date. All product and organisation names are trademarks or registered trademarks of their respective holders, and their use does not imply any affiliation with or endorsement by them.
+Participants will work with modern tools and frameworks used in AI engineering and agent development.
+Build AI Solutions Through Hands-On Projects
+Analyse a client brief, organisation and systems map to identify potential AI opportunities and sketch a high-level AI solution.
+Build a customer-query classifier that uses an LLM and returns validated structured JSON.
+Turn the Week 2 classifier into a tested, containerised REST API ready for deployment.
+Build an agent that retrieves customer information through an MCP-based tool and responds to a user request.
+Conduct a simulated client discovery, map the current process and select a high-value, feasible AI use case.
+Profile loan and ticket databases and produce a data-readiness assessment for the selected AI use case.
+Reverse-engineer a legacy customer-service application and document its architecture, dependencies and data flows.
+Create a client-ready SOW defining scope, baseline metrics, success criteria, deliverables, assumptions and risks.
+Build a permission-aware RAG assistant over enterprise credit policies and SOPs with source citations.
+Build a natural-language query layer that converts business questions into validated SQL over the loan database.
+Build an end-to-end case-resolution workflow that retrieves information, updates enterprise systems and routes high-risk actions for human approval.
+Combine the previous components into a working AI solution and defend the architecture and trade-offs before a client panel.
+Create an evaluation suite for the v0, measure retrieval/answer/ tool performance and fix the highest-impact failures.
+Red-team the v0 for prompt injection, PII leakage and unsafe tool use, then implement appropriate controls.
+Redeploy the v0 using a self-hosted open-weight model and compare deployment, performance and cost trade-offs.
+Build a production pipeline with evaluation gates, observability and cost tracking, then troubleshoot a simulated production incident.
+Redesign the AI workflow with appropriate human approvals, user controls and adoption tracking for a pilot launch.
+Compare pilot performance against the baseline, quantify business impact and present an evidence-based ROI assessment.
+Compare pilot performance against the baseline, quantify business impact and present an evidence-based ROI assessment.
+Execute a complete FDE engagement for a new client: discovery, data assessment, SOW and working v0.
+Harden, evaluate, secure and deploy the solution, quantify its impact and defend the complete engagement before an industry panel.
+Live Masterclasses Led by iHUB IIT Patna Faculty
+Dr. Anup Kumar Keshri
+Associate Professor, iHub IIT Patna
+Prof. Anup Kumar Keshri is an Associate Professor in the Department of Metallurgical and Materials Engineering at IIT Patna and leads research in advanced materials and surfac...
+More Info
+Prof. Dr Sai Kiran Oruganti
+CEO, iHub IIT Patna
+Prof. Dr Sai Kiran Oruganti is the CEO of iHub, IIT Patna, and Founding Professor of Translational Research at the Lincoln Innovation Hub. Specialising in interface wave-based...
+More Info
+Certification and Passing Criteria
+To earn the Professional Certificate in Applied Forward Deployed Engineering with AI from iHUB, IIT Patna, participants must meet both of the following requirements:
+Complete all graded mini-projects (graded assignments) and achieve a minimum overall score of 50%.
+Achieve a minimum score of 50% on the capstone project.
+Read more
+Note: All certificate images are for illustrative purposes only and may be subject to change at the discretion of iHUB IIT Patna.
+Earn Industry Credentials from IBM, a Leader in AI Innovation
+Participants who successfully complete the programme will receive three IBM completion certificates. They will be certified in the following topics
+Building AI Agents with RAG and LangChain
+RAG Framework, Prompt Engineering and LangChain
+Responsible and Ethical Generative AI
+Limitations and Ethical Issues of Generative AI, Social and Economic Impact and Responsible Generative AI, Course Quiz, Final Project, and Wrap-Up
+Product Owner: Managing Communications & Stakeholders
+Foundations of Collaboration, Advanced Techniques in Collaboration and Product Development , Managing Product Deliverables Through Effective Collaboration, Final Project and Assessment
+Read more
+Note: All certificate images are for illustrative purposes only and may be subject to change at the discretion of IBM.
+Emeritus Career Services Benefits
+Fifteen recorded sessions and resources in the following categories
+(Please note: These sessions are not live):
+15 recorded sessions and resources in the above categories
+Guidance on Job Search Navigation: Learn to maximize your chances of hiring by navigating the job search process efficiently - with expert insights.
+LinkedIn Profile Optimization: Become visible to recruiters in your target company by analyzing the gaps in your profile and optimizing the right elements that employers want to see.
+Career Preparation Modules: Explore dedicated preparation modules and resources that can help you present your core skillset to recruiters in a much more polished format.
+Resume builder tool: Access smart resume and cover letter creation automation that intelligently brings together your newly acquired skills over the course duration and your career journey so far to craft a seamless, job-ready proposition for recruiter evaluation.
+Notes:
+iHUB IIT Patna or Emeritus do NOT promise or guarantee a job or progression in your current job. Career Services are only offered as a service that empowers you to manage your career proactively.
+The Career Services mentioned here are offered by Emeritus. iHUB IIT Patna is NOT involved in any way and makes no commitments regarding the Career Services mentioned here.
+This service is available only for Indian residents enrolled into selected Emeritus programmes.
+System Requirements to Pursue the Programme
+Laptop/desktop with Windows 10/11 (64-bit) or Ubuntu 20.04+ or macOS 12 or above, minimum 8 GB RAM (16 GB recommended)
+4-core Intel i5/i7 or AMD equivalent or Apple Silicon (M1/M2/M3 or above),
+120 GB free SSD storage for windows/linux or 30GB free disk space for MacOS
+Ability to install Python, Docker, and VM
+Stable internet connection
+Note: Learners must have a personal system meeting minimum hardware and virtualisation requirements to run hands-on labs. Company-issued, restricted, or low-spec devices (e.g., 8 GB RAM) may not support all lab activities.
+About Vishlesan i-Hub, IIT Patna
+Vishlesan i-Hub at IIT Patna is part of a national mission to advance AI in speech, video and text analytics, with applications across sectors such as healthcare, education and security. Backed by iHub IIT Patna strong academic foundation and cutting-edge research, the hub benefits from an ecosystem of industry collaborations, incubators and innovation initiatives. By bridging academia and industry, Vishlesan i-Hub aims to translate research and technological innovation into real-world impact.
+FAQs on Applied Forward Deployed Engineering with AI
+1
+What is Forward Deployed Engineering (FDE), and why is it important?
+Forward Deployed Engineering (FDE) is an approach to solving real-world business problems through technology. Forward Deployed Engineers work closely with clients to understand business challenges, design and build AI solutions, integrate them into existing systems, and ensure they deliver measurable outcomes. As organisations move from AI experimentation to enterprise-wide implementation, FDEs play an important role in taking AI solutions from prototypes to production.
+2
+What will I learn in the Applied Forward Deployed Engineering with AI programme?
+The programme covers the end-to-end FDE lifecycle, from client discovery and solution scoping to AI application development, enterprise integration and production deployment. Participants learn to work with Python, LLM APIs, RAG, AI agents, FastAPI, Docker, MCP, SQL, knowledge graphs and enterprise workflows. The curriculum also covers AI evaluation, security, observability, cost optimisation and business impact measurement.
+3
+Who should enrol in this Forward Deployed Engineer course?
+This programme is suited to aspiring and working technology professionals who want to build expertise in applied AI engineering and enterprise AI deployment. It is relevant for software developers, engineers, technical professionals and individuals looking to work on AI applications, agentic systems and real-world enterprise solutions.
+4
+What are the eligibility criteria for the IIT Patna FDE certification programme?
+Applicants must be graduates (10+2+3) from a recognised university in any discipline or diploma holders with a minimum of three years of work experience as of the programme start date. Working knowledge of programming concepts is required.
+5
+Do I need programming knowledge to enrol in this AI engineering course?
+Yes. Working knowledge of programming concepts is a prerequisite for this programme. Familiarity with programming fundamentals will help participants engage with the technical aspects of AI application development, system integration and deployment.
+6
+What is the duration and learning format of the Applied Forward Deployed Engineering programme?
+The programme is five months long and delivered online through live sessions with domain experts and select live masterclasses led by iHUB, IIT Patna faculty. The learning experience combines technical instruction with practical application through projects and capstones covering the FDE lifecycle.
+7
+What tools and technologies will I learn in this AI engineering certification course?
+Participants will work with 15+ industry-relevant tools and technologies, including Python, LLM APIs, FastAPI, Docker, SQL, RAG frameworks, LangGraph and MCP. The curriculum also explores AI agents, tool calling, knowledge graphs, Text-to-SQL, semantic layers and enterprise integrations.
+8
+Will I work on practical projects during the Forward Deployed Engineering course?
+Yes. The programme includes two capstone projects covering the complete FDE lifecycle. Participants apply their learning to business problem discovery, solution scoping, AI engineering, enterprise integration, evaluation, deployment and business impact measurement.
+9
+Will I receive a certificate after completing the IIT Patna FDE programme?
+Yes. Participants who successfully meet the programme completion requirements receive a verified Professional Certificate in Applied Forward Deployed Engineering with AI, awarded by iHUB, IIT Patna.
+10
+What career opportunities can I explore after completing a Forward Deployed Engineering certification?
+The programme develops practical capabilities relevant to emerging roles such as Forward Deployed Engineer, Applied AI Engineer, AI Solutions Engineer and AI Application Developer. Participants gain exposure to building, integrating and deploying production-ready AI applications, helping them prepare for opportunities at the intersection of AI engineering and enterprise technology.
+Early registrations are encouraged. Seats fill up quickly!
+Flexible payment options available.
+Starts On
+START APPLICATION NOW
+Erulearning Solutions Private Limited (a company incorporated in India) is a subsidiary of Eruditus Learning Solutions Pte Ltd (a company incorporated in Singapore), and operates under the brand name of 'Eruditus' and 'Emeritus'.
+Download Brochure

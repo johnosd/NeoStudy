@@ -1,0 +1,296 @@
+{
+  "provider": "codex-cli",
+  "capturedAt": "2026-12-02T20:54:48.177Z",
+  "events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a23889-3e30-7313-a5b4-97569870f474"
+    },
+    {
+      "type": "turn.started"
+    },
+    {
+      "type": "item.completed",
+      "item": {
+        "id": "item_0",
+        "type": "agent_message",
+        "text": "Vou pesquisar formações específicas para Forward Deployed Engineers e conferir nas páginas dos provedores o foco em IA e implantação para clientes."
+      }
+    },
+    {
+      "type": "item.started",
+      "item": {
+        "id": "exec-e92bc010-344e-4522-8c6a-1c8d83ec18e2",
+        "type": "web_search",
+        "query": "",
+        "action": {
+          "type": "other"
+        }
+      }
+    },
+    {
+      "type": "item.completed",
+      "item": {
+        "id": "exec-e92bc010-344e-4522-8c6a-1c8d83ec18e2",
+        "type": "web_search",
+        "query": "\"forward deployed engineer\" AI course training academy bootcamp ...",
+        "action": {
+          "type": "search",
+          "queries": [
+            "\"forward deployed engineer\" AI course training academy bootcamp",
+            "\"forward deployed engineering\" AI training course certification customer deployment",
+            "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft"
+          ]
+        },
+        "results": [
+          {
+            "type": "text_result",
+            "domain": "www.kiplinger.com",
+            "ref_id": "turn0news12",
+            "snippet": "AI agents are autonomous software tools that can carry out complex, multistep tasks across computers, files, apps and the web, distinguishing them from chatbots that",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/P8djzaynqYRvdgBhMSUjnHwPFkvwmLQyTUbv39LXtdPfbFIhlfy1tYcTsT9j11DYCAa5-iFKmIeKNIeypFbswm_pTzM7ofxCuLCagW1lcVZnJQsmzArxzvstfOGaVTZj",
+            "title": "The Promise and Challenges of AI Agents for Businesses",
+            "url": "https://www.kiplinger.com/business/promise-and-challenges-ai-agents-for-businesses"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.deeplearning.ai",
+            "ref_id": "turn0search0",
+            "title": "DeepLearning.AI",
+            "url": "https://www.deeplearning.ai/courses"
+          },
+          {
+            "type": "text_result",
+            "domain": "emergera.ai",
+            "ref_id": "turn0search1",
+            "title": "Forward Deployed Engineer (FDE) Bootcamp: live 4-week program | Emergera",
+            "url": "https://emergera.ai/fde-bootcamp"
+          },
+          {
+            "type": "text_result",
+            "domain": "partner-academy.databricks.com",
+            "ref_id": "turn0search2",
+            "title": "Generative AI Engineering with Databricks - Databricks Learning",
+            "url": "https://partner-academy.databricks.com/learn/courses/1980/generative-ai-engineering-with-databricks"
+          },
+          {
+            "type": "text_result",
+            "domain": "fde.academy",
+            "ref_id": "turn0search3",
+            "title": "Become an AI Forward Deployed Engineer | 8-Month FDE Program",
+            "url": "https://fde.academy/"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.youtube.com",
+            "ref_id": "turn0youtube13",
+            "title": "Introducing FDE Academy | Building Engineers for Real-World AI - YouTube",
+            "url": "https://www.youtube.com/watch?v=cPfeii9OqMQ"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.gsdcouncil.org",
+            "ref_id": "turn0search4",
+            "title": "GSDC",
+            "url": "https://www.gsdcouncil.org/certification-program/forward-deployed-engineer-certificate-program"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.databricks.com",
+            "ref_id": "turn0search14",
+            "title": "Databricks Certified Generative AI Engineer Associate - Exam Guide - Mar26",
+            "url": "https://www.databricks.com/sites/default/files/2026-03/Databricks-Certified-Generative-AI-Engineer-Associate-Exam-Guide-Mar26.pdf#page=2"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.coursera.org",
+            "ref_id": "turn0search5",
+            "title": "AI Engineering: Role-Tailored Learning for LLM App Developers | Coursera",
+            "url": "https://www.coursera.org/series/ai-engineering-building-deploying-ai-applications"
+          },
+          {
+            "type": "text_result",
+            "domain": "gsdcdata.gsdcouncil.org",
+            "ref_id": "turn0search15",
+            "title": "GLOBAL SKILL DEVELOPMENT COUNCIL",
+            "url": "https://gsdcdata.gsdcouncil.org/gsdc/pdf/FDE-AI-Agent-Frameworks-and-Tools-Guide%20%281%29.pdf#page=14"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.youtube.com",
+            "ref_id": "turn0youtube18",
+            "title": "AI Forward Deployed Engineer(FDE) Bootcamp - YouTube",
+            "url": "https://www.youtube.com/watch?v=ngdTklpkMRM"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.techradar.com",
+            "ref_id": "turn0news28",
+            "snippet": "Amazon Web Services (AWS) plans to invest $1 billion in deploying engineers directly into customer workplaces to accelerate the adoption of artificial intelligence. Its new",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/L6SkjKfV2zUXwc5IAjcYU4Ej1sdYM0nOq4F-zHNSALW3dyzFDCN5EzjOi1iO8gg_HpRnnsPImA26eFczBPWrFnztjYcPjwMFsMNpNBSJSHFVikHJv8UlgRwS71GYxWsl",
+            "title": "Amazon is spending billions on deploying engineers into customers looking to get started with AI",
+            "url": "https://www.techradar.com/pro/amazon-is-spending-billions-on-deploying-engineers-into-customers-looking-to-get-started-with-ai"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.itpro.com",
+            "ref_id": "turn0news29",
+            "snippet": "As AI reshapes jobs, employers increasingly encourage staff to earn AI certifications. SK Broadband, for example, is training employees to become “AI natives,” while Pearson",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/cT9kdjfY6f5MyiPCTWrOMFQ_hxaTM3U1Pau4kCJQcBfGtUVlYXICo_MK2P2pbIioEv5xwMSS2qLAICsqvYsg8KrYGCw2Ma3EWrDhN2FPf0XhFDha1nD4XBRhELu3d5LJ",
+            "title": "How AI certification can help employees climb the career ladder",
+            "url": "https://www.itpro.com/business/careers-and-training/how-ai-certification-can-help-employees-to-climb-the-career-ladder"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.itpro.com",
+            "ref_id": "turn0news30",
+            "snippet": "Anthropic plans to invest $100 million in the Claude Frontier Academy, aiming to train more than 10,000 “frontier deployed engineers” (FDEs) by the end of",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/1M49-mKJI44AbDgmLBBfYa7ewZ3UT1Mke9kKQOsFcdYx2eXpVnoE0SvIfPgfTE70F2vt4BVYeduiefFa5F6IEEaMj9q8ZrT3E4t5ARdVnyDSR0ayzvYvDzGJt2SBH_Os",
+            "title": "Anthropic is investing $100 million to train AI engineers",
+            "url": "https://www.itpro.com/business/careers-and-training/anthropic-is-investing-usd100-million-to-train-ai-engineers-and-you-can-nominate-your-top-devs-to-learn-claude-skills"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.techradar.com",
+            "ref_id": "turn0news31",
+            "snippet": "OpenAI has partnered with four major consulting firms—Accenture, Boston Consulting Group (BCG), Capgemini, and McKinsey & Company—to accelerate enterprise adoption of its agentic AI systems.",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/3XeQh9XjGWeMchfguDT8eMs65Y4UYt8Qt7M3DzXZk_ZOF4A4qKLD1uLuVbAg170OMkHDix8JWo3MAhOt049hhq7z_wo91an7NkphHdJ-p0SLvz9HjT7FA83ftws-8I-5",
+            "title": "OpenAI signs up the world's biggest consultancy firms to help roll out ChatGPT to enterprises",
+            "url": "https://www.techradar.com/pro/openai-signs-up-the-worlds-biggest-consultancy-firms-to-help-roll-out-chatgpt-to-enterprises"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.techradar.com",
+            "ref_id": "turn0news32",
+            "snippet": "Microsoft is investing $2.5 billion in its new Microsoft Frontier Company, a division designed to help businesses develop, deploy, and optimize AI strategies. The initiative",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/ixtTBVaWac-2vJ5wWaZ4oXKZx_-1uWMOEPvI2F_FSH2ecbRKSkWYVSRabxaTSuhiaiQ1o4O-leCGHboA3f1JitVoL9NqPeL60InH8VXyYdqWPPmv_cWBaLO7ca23YcaA",
+            "title": "Microsoft is spending $2.5bn on deploying AI engineers to its customers",
+            "url": "https://www.techradar.com/pro/microsoft-is-spending-usd2-5bn-on-deploying-ai-engineers-to-its-customers"
+          },
+          {
+            "type": "text_result",
+            "domain": "time.com",
+            "ref_id": "turn0news38",
+            "snippet": "As generative AI spreads through workplaces, workers can prepare by learning how the technology works and experimenting with practical uses. Event planner Jana Soldicic took",
+            "title": "How to Make AI Work for You, at Work",
+            "url": "https://time.com/6302984/ai-jobs-career/"
+          }
+        ]
+      }
+    },
+    {
+      "type": "item.started",
+      "item": {
+        "id": "exec-6cdea4ed-6c7d-4247-bee0-df3a797d7b95",
+        "type": "web_search",
+        "query": "",
+        "action": {
+          "type": "other"
+        }
+      }
+    },
+    {
+      "type": "item.completed",
+      "item": {
+        "id": "exec-6cdea4ed-6c7d-4247-bee0-df3a797d7b95",
+        "type": "web_search",
+        "query": "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in",
+        "action": {
+          "type": "search",
+          "query": "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+        },
+        "results": [
+          {
+            "type": "text_result",
+            "domain": "www.anthropic.com",
+            "ref_id": "turn1search0",
+            "title": "Claude Frontier Academy: $100M to train 10,000 engineers \\ Anthropic",
+            "url": "https://www.anthropic.com/news/claude-frontier-academy?trk=public_post_comment-text"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.krishnaik.in",
+            "ref_id": "turn1search1",
+            "title": "AI Forward Deployed Engineer Bootcamp | Live Course | Krish",
+            "url": "https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.krishnaik.in",
+            "ref_id": "turn1search2",
+            "title": "AI Forward Deployed Engineer Roadmap · Krish Naik",
+            "url": "https://www.krishnaik.in/ai-tutorials/roadmap/ai-forward-deployed-engineer"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.krishnaik.in",
+            "ref_id": "turn1search3",
+            "title": "Live Classes | Krish Naik",
+            "url": "https://www.krishnaik.in/liveclasses"
+          },
+          {
+            "type": "text_result",
+            "domain": "emergera.ai",
+            "ref_id": "turn1view0",
+            "snippet": "Total lines: 272",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/ADpTvD4erzEDWTlkgKwSpbzcYAU7GZLa4m1tH91ahrBGSTXtAYwajjSLg2VU1QZSz_igoptnKMgzwZq38pki4-_jm5c0Jjx5M-0PMsEFVEM",
+            "title": "Forward Deployed Engineer (FDE) Bootcamp: live 4-week program | Emergera",
+            "url": "https://emergera.ai/fde-bootcamp"
+          },
+          {
+            "type": "text_result",
+            "domain": "fde.academy",
+            "ref_id": "turn1view1",
+            "snippet": "Total lines: 1349",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/iJwD15TaVmV7gCh4RD-2-nIWW3jjHgmktD5Dh20LgBsgpvmGbf2jEr3-P-ecsF1AeJRrVH9NFuttAChnc1WtD_WJsg0Hq3IR0VlAkt8Gi476BXX7n4EY_ZHWAM8uxDJwLgdYGMk68Z4JZzKNt8hsrn4hsK2FwTtnYKA94-Q3jtg",
+            "title": "Become an AI Forward Deployed Engineer | 8-Month FDE Program",
+            "url": "https://fde.academy/"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.gsdcouncil.org",
+            "ref_id": "turn1view2",
+            "snippet": "Total lines: 33",
+            "title": "GSDC",
+            "url": "https://www.gsdcouncil.org/certification-program/forward-deployed-engineer-certificate-program"
+          },
+          {
+            "type": "text_result",
+            "domain": "partner-academy.databricks.com",
+            "ref_id": "turn1view3",
+            "snippet": "Total lines: 0",
+            "title": "Loading",
+            "url": "https://partner-academy.databricks.com/learn/courses/1980/generative-ai-engineering-with-databricks"
+          },
+          {
+            "type": "text_result",
+            "domain": "www.coursera.org",
+            "ref_id": "turn1view4",
+            "snippet": "Total lines: 432",
+            "thumbnail_url": "https://images.openai.com/static-rsc-1/YBqb1k4Hk3hroOl2lAYb9tY2_AIxD-wPv827U8UsEkXURGqiYRQwhlKfzt4BwSXWAPCpKGsej9Kk_KQB1e403f7iwoKrvYf38nXMVEmULRfeRVDvDb-B_qyiW7Xhmag9",
+            "title": "AI Engineering: Role-Tailored Learning for LLM App Developers | Coursera",
+            "url": "https://www.coursera.org/series/ai-engineering-building-deploying-ai-applications"
+          }
+        ]
+      }
+    },
+    {
+      "type": "item.completed",
+      "item": {
+        "id": "item_3",
+        "type": "agent_message",
+        "text": "{\n  \"queries\": [\n    \"\\\"forward deployed engineer\\\" AI course training academy bootcamp\",\n    \"\\\"forward deployed engineering\\\" AI training course certification customer deployment\",\n    \"AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft\",\n    \"Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in\"\n  ],\n  \"limitations\": [\n    \"A pesquisa consultou páginas públicas dos provedores. A qualidade do ensino, o reconhecimento das credenciais e os resultados profissionais não foram verificados de forma independente.\",\n    \"A Emergera e a Krish Naik anunciam turmas iniciadas em outubro de 2026. A pesquisa não confirmou datas de novas turmas. A residência da Anthropic exige indicação pela organização do participante.\",\n    \"Para o bootcamp da Krish Naik, a página de inscrição informa cinco meses, enquanto o roteiro público do mesmo provedor descreve seis. A duração apresentada abaixo segue a página de inscrição.\"\n  ],\n  \"programs\": [\n    {\n      \"name\": \"Post Graduate Program in Forward Deployed Engineering & Applied AI Solutions\",\n      \"provider\": \"FDE Academy (Futurense)\",\n      \"url\": \"https://fde.academy/\",\n      \"language\": \"Inglês\",\n      \"relationship\": \"direct\",\n      \"relevance\": \"Formação de 32 semanas que combina engenharia de IA aplicada com descoberta de necessidades, definição de escopo, comunicação com partes interessadas e transferência da solução. Inclui LLMs, RAG, agentes, avaliação e implantação em produção. A página anuncia uma turma com início em 14 de dezembro de 2026.\"\n    },\n    {\n      \"name\": \"Frontier Deployed Engineer Residency\",\n      \"provider\": \"Anthropic — Claude Frontier Academy\",\n      \"url\": \"https://www.anthropic.com/news/claude-frontier-academy\",\n      \"language\": null,\n      \"relationship\": \"direct\",\n      \"relevance\": \"A etapa presencial simula uma implantação empresarial, da escolha do caso de uso à revisão de segurança e à transferência da solução. Após avaliação, os participantes aprovados passam a uma residência de 12 semanas, na qual lideram um projeto real com Claude na própria organização.\"\n    },\n    {\n      \"name\": \"Forward Deployed Engineer Bootcamp\",\n      \"provider\": \"Emergera\",\n      \"url\": \"https://emergera.ai/fde-bootcamp\",\n      \"language\": \"Inglês\",\n      \"relationship\": \"direct\",\n      \"relevance\": \"Bootcamp intermediário de quatro semanas e 32 horas ao vivo. Percorre o trabalho com o cliente da descoberta à entrega em produção, incluindo integração com APIs, bancos de dados e identidade corporativa, prototipagem, RAG e requisitos de segurança, confiabilidade e custo.\"\n    },\n    {\n      \"name\": \"AI Forward Deployed Engineer Bootcamp\",\n      \"provider\": \"Krish Naik\",\n      \"url\": \"https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14\",\n      \"language\": null,\n      \"relationship\": \"direct\",\n      \"relevance\": \"Bootcamp anunciado como formação de cinco meses, com dois projetos finais que simulam entregas para clientes. Combina implantação na AWS, integração com sistemas legados e observabilidade com descoberta técnica, definição do escopo, apresentação de retorno sobre investimento, testes de aceitação e transferência operacional.\"\n    },\n    {\n      \"name\": \"Certified Forward Deployed Engineer\",\n      \"provider\": \"Global Skill Development Council (GSDC)\",\n      \"url\": \"https://www.gsdcouncil.org/certification-program/forward-deployed-engineer-certificate-program\",\n      \"language\": null,\n      \"relationship\": \"direct\",\n      \"relevance\": \"Programa de 90 dias com instrução ao vivo, atividades práticas e exame. Combina Python, APIs, RAG e agentes com descoberta do problema e relacionamento com o cliente. O projeto final percorre as etapas de prova de conceito, produto mínimo viável e produção.\"\n    },\n    {\n      \"name\": \"Generative AI Engineering with Databricks\",\n      \"provider\": \"Databricks Academy\",\n      \"url\": \"https://partner-academy.databricks.com/learn/courses/1980/generative-ai-engineering-with-databricks\",\n      \"language\": \"Inglês\",\n      \"relationship\": \"adjacent\",\n      \"relevance\": \"Treinamento com instrutor em quatro módulos de quatro horas. Os laboratórios cobrem criação de agentes com RAG, avaliação, implantação e monitoramento em produção no Databricks. Complementa a formação em FDE na operação de soluções de IA para clientes que usam a plataforma.\"\n    },\n    {\n      \"name\": \"AI Engineering: Building and Deploying AI Applications Series\",\n      \"provider\": \"Coursera, com conteúdo de DeepLearning.AI, IBM, Vanderbilt University e outros\",\n      \"url\": \"https://www.coursera.org/series/ai-engineering-building-deploying-ai-applications\",\n      \"language\": null,\n      \"relationship\": \"adjacent\",\n      \"relevance\": \"Trilha autodirigida de 29 cursos para desenvolvedores e profissionais de dados. Cobre aplicações com LLMs, RAG, sistemas multiagentes, avaliação e implantação. Serve para aprofundar a engenharia de aplicações de IA que sustenta a entrega técnica a clientes.\"\n    }\n  ]\n}"
+      }
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 78779,
+        "cached_input_tokens": 45824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1379,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "topic": "Forward Deployed Engineer",
+  "queries": [
+    "\"forward deployed engineer\" course curriculum syllabus",
+    "\"forward deployed\" engineer training program syllabus pdf",
+    "\"forward deployed engineer\" course university",
+    "\"forward deployed engineer\" \"curso\" programa",
+    "\"forward deployed engineer\" training university syllabus program"
+  ],
+  "limitations": [
+    "Pesquisa por mecanismos de busca e páginas públicas em 2026-12-02; sem promessa de cobertura exaustiva.",
+    "Qualidade de ensino, empregabilidade e acreditações não foram comparadas independentemente.",
+    "Infinity Labs encontrado, mas a consulta direta pela ferramenta web falhou; referência não priorizada.",
+    "Versões públicas e currículos podem mudar; matrícula ou materiais pagos não estão incluídos."
+  ],
+  "references": [
+    {
+      "id": "iiitb",
+      "name": "Executive Post Graduate Programme in Forward Deployed AI Engineering",
+      "provider": "IIIT Bangalore",
+      "language": "en",
+      "url": "https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering",
+      "relevance": "Programa publicado no domínio institucional; cobre engenharia de produção, IA, descoberta e entrega.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "documented",
+        "explanation": "Programa confirmado no domínio da instituição universitária. Isso não é um ranking comparativo de qualidade.",
+        "evidence": [
+          {
+            "url": "https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering",
+            "description": "Página oficial institucional que apresenta o programa."
+          }
+        ]
+      },
+      "links": [
+        "https://www.iiitb.ac.in/includefiles/userfiles/images/pdf/IIIT_Bangalore_%20FDE_Program_Brochure_Oct_26.pdf"
+      ]
+    },
+    {
+      "id": "gsdc",
+      "name": "Certified Forward Deployed Engineer (CFDE)",
+      "provider": "Global Skill Development Council",
+      "language": "en",
+      "url": "https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "relevance": "PDF público com currículo de 13 módulos; priorizado por relação direta e transparência do syllabus.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "data-school",
+      "name": "Forward Deployed Engineer",
+      "provider": "The Data School",
+      "language": "en",
+      "url": "https://www.thedataschool.online/forward-deployed-engineer",
+      "relevance": "Página apresenta 11 módulos e 66 tópicos; priorizada pela disponibilidade de detalhamento.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "dsa",
+      "name": "Formação Forward Deployed Engineer 4.0",
+      "provider": "Data Science Academy",
+      "language": "pt",
+      "url": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "relevance": "Formação diretamente relacionada, em português; detalhamento de cada curso pode exigir navegação adicional.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "alura",
+      "name": "Forward Deployed Engineer: da descoberta à entrega de valor",
+      "provider": "Alura",
+      "language": "pt",
+      "url": "https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor",
+      "relevance": "Curso em português focado em discovery, PoC, testes e handoff; escopo menor que uma formação completa.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "platzi",
+      "name": "Curso de Introducción al Rol de Forward Deployed Engineer",
+      "provider": "Platzi",
+      "language": "es",
+      "url": "https://platzi.com/cursos/intro-fde/",
+      "relevance": "Introdução em espanhol ao papel e às habilidades; escopo introdutório explicitado.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "datacamp",
+      "name": "Forward Deployed Engineer",
+      "provider": "DataCamp",
+      "language": "es",
+      "url": "https://www.datacamp.com/es/tracks/forward-deployed-engineer",
+      "relevance": "Trilha diretamente relacionada; a lista de cursos pode exigir navegação adicional para tópicos de cada componente.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "aiu",
+      "name": "Certified Forward Deployed Engineer Associate",
+      "provider": "Artificial Intelligence Uni / AIU.ac",
+      "language": "en",
+      "url": "https://aiu.ac/training/cfde-associate/",
+      "relevance": "Syllabus público com módulos e capstone; não foi verificada acreditação acadêmica independente.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "iit-patna",
+      "name": "Professional Certificate Program in Applied Forward Deployed Engineering with AI",
+      "provider": "iHUB IIT Patna / Emeritus",
+      "language": "en",
+      "url": "https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai",
+      "relevance": "Página do parceiro apresenta currículo e formulário para brochure; não enviar dados pessoais.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "fdengineer",
+      "name": "Forward Deployed Engineer course program",
+      "provider": "fdengineer.org",
+      "language": "en",
+      "url": "https://fdengineer.org/program/",
+      "relevance": "Programa público de 27 seções; autoria e reputação independente não verificadas.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "coderhouse",
+      "name": "Curso de Forward Deployed Engineer",
+      "provider": "Coderhouse",
+      "language": "es",
+      "url": "https://www.coderhouse.com/cursos/forward-deployed-engineer",
+      "relevance": "Curso diretamente relacionado em espanhol; verificar acesso ao programa anunciado.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": true,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    },
+    {
+      "id": "infinity",
+      "name": "Forward Deployed Engineer Syllabus",
+      "provider": "Infinity Labs R&D",
+      "language": "en",
+      "url": "https://infinitylabs.co.il/en/training-programs-en/forward-deployed-engineer/syllabus/?lang=en",
+      "relevance": "Encontrado por pesquisa; a tentativa de consulta direta pela ferramenta web falhou.",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "prioritized": false,
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "links": []
+    }
+  ]
+}

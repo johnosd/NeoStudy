@@ -1,0 +1,2 @@
+# Handoff
+SDD004 em modo contínuo, Node nativo; usuários querem criar e retomar projetos a partir de texto. Ler spec/plan/tasks e constitution. Contratos001–003 preservados. Dados legados não migrados. Usuário autorizou Codex local conectado; adaptador integrado e comprovado com quatro consultas e sete URLs. Pesquisa da conversa não é backend do painel. Diferenciar programa de aprendizagem (projeto) dos cursos de referência (references). Upload/ementa existentes permanecem. Evidências simuladas e reais separadas.

@@ -1,0 +1,11 @@
+{
+  "allowedHosts": [
+    "www.datascienceacademy.com.br",
+    "blog.dsacademy.com.br"
+  ],
+  "maxPages": 12,
+  "maxDepth": 3,
+  "maxExpansions": 100,
+  "timeoutMs": 45000,
+  "playwrightModule": "J:/NeoStudy/123456789asd-Foward-Engineer/scripts/linkedin/node_modules/playwright"
+}

@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-02T21:04:48.344Z",
+  "isolatedWorkflow": {
+    "initialFailureRecovery": true,
+    "newCollectionDiscovery": true,
+    "emptyCollectionRecovery": true,
+    "upload": true,
+    "reload": true,
+    "registration": true,
+    "manualPendingPreserved": true,
+    "bytesEqual": true,
+    "guide": true,
+    "empty": true
+  },
+  "realReadOnly": {
+    "programs": 20,
+    "accessPending": 3,
+    "dsaSyllabus": true,
+    "iiitbDocument": true,
+    "pdfDownload": true,
+    "desktop": true,
+    "mobile": true,
+    "noGlobalOverflow": true
+  },
+  "pageErrors": []
+}

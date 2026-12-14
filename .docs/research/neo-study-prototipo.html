@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neo Study | Creative Learning Studio</title>
+<style>
+:root{
+  --canvas:#f7f6f2;--paper:#fffefa;--white:#fff;--ink:#25242a;--muted:#77747e;
+  --line:#e8e4dd;--soft:#f0eee9;--violet:#7058d9;--violet-2:#eee9ff;
+  --teal:#4c9185;--teal-2:#e7f1ee;--amber:#bd8742;--amber-2:#f6eee1;
+  --coral:#c97666;--coral-2:#f7eae6;--green:#39836b;--green-2:#e7f2ed;
+  --shadow:0 14px 40px rgba(38,34,28,.06);--radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(112,88,217,.25);outline-offset:2px}
+.app{min-height:100vh}
+.topbar{height:68px;background:rgba(255,254,250,.92);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:750;font-size:18px;letter-spacing:-.7px}
+.brand-mark{width:30px;height:30px;border-radius:10px;background:var(--ink);color:white;display:grid;place-items:center;font-family:Georgia,serif;font-size:18px;position:relative}
+.brand-mark:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#a995ff;right:4px;top:4px}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:.2px;margin-top:1px}
+.top-actions{display:flex;align-items:center;gap:12px}
+.search-top{width:min(280px,28vw);height:37px;border:1px solid var(--line);border-radius:11px;background:#faf9f6;display:flex;align-items:center;padding:0 12px;color:var(--muted);gap:8px}
+.search-top input{border:0;background:transparent;outline:0;width:100%;font-size:12px;color:var(--ink)}
+.icon-btn{width:36px;height:36px;border:1px solid var(--line);background:var(--white);border-radius:11px;color:var(--muted);display:grid;place-items:center}
+.avatar{width:34px;height:34px;border-radius:50%;background:#e9e3ff;color:#5b45b6;display:grid;place-items:center;font-weight:700;font-size:12px}
+.layout{display:grid;grid-template-columns:224px minmax(0,1fr);min-height:calc(100vh - 68px)}
+.sidebar{background:#fbfaf7;border-right:1px solid var(--line);padding:24px 15px;display:flex;flex-direction:column;gap:24px}
+.side-label{font-size:10px;text-transform:uppercase;letter-spacing:1.3px;color:#a19ca3;padding:0 11px 7px;font-weight:700}
+.nav{display:grid;gap:4px}
+.nav button{border:0;background:transparent;color:#6c6870;text-align:left;padding:11px 12px;border-radius:11px;display:flex;align-items:center;gap:11px;font-size:13px;transition:.18s}
+.nav button:hover{background:#f1eee9;color:var(--ink)}
+.nav button.active{background:var(--ink);color:white}
+.nav .nav-icon{width:20px;text-align:center;font-size:16px}
+.side-bottom{margin-top:auto;padding:15px;border:1px solid #e7e0d6;background:#f5f1e9;border-radius:14px}
+.side-bottom strong{font-size:12px}
+.side-bottom p{margin:6px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
+.main{min-width:0;padding:32px clamp(20px,4vw,58px) 70px;max-width:1600px;width:100%;margin:0 auto}
+.screen{display:none;animation:fade .25s ease}
+.screen.active{display:block}
+@keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(30px,4vw,46px);letter-spacing:-2px;line-height:1.05;margin:12px 0}
+h2{font-size:26px;letter-spacing:-1px;margin:0 0 8px}
+h3{font-size:16px;letter-spacing:-.35px;margin:0 0 8px}
+.lead{font-size:15px;line-height:1.65;color:var(--muted);max-width:680px}
+.muted{color:var(--muted)}
+.small{font-size:11px;color:var(--muted)}
+.kicker{font-size:11px;color:var(--muted);font-weight:650;letter-spacing:.2px}
+.btn{border:1px solid var(--line);background:var(--white);color:var(--ink);padding:10px 15px;border-radius:10px;font-size:12px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.18s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 5px 14px rgba(40,30,20,.07)}
+.btn.primary{background:var(--violet);border-color:var(--violet);color:white}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:white}
+.btn.ghost{border-color:transparent;background:transparent;color:var(--muted)}
+.btn.soft{background:var(--violet-2);border-color:var(--violet-2);color:#5d49bd}
+.btn.small-btn{padding:7px 10px;font-size:11px}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.row{display:flex;align-items:center;gap:12px}
+.between{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.stack{display:grid;gap:14px}
+.divider{height:1px;background:var(--line);margin:18px 0}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:100px;font-size:10px;font-weight:700;background:var(--soft);color:#77717a}
+.pill.violet{background:var(--violet-2);color:#604bc3}
+.pill.teal{background:var(--teal-2);color:#39786e}
+.pill.amber{background:var(--amber-2);color:#9b6a2e}
+.pill.green{background:var(--green-2);color:var(--green)}
+.pill.coral{background:var(--coral-2);color:#a75e50}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius)}
+.panel-pad{padding:22px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:34px 0 16px}
+.section-head h2{font-size:20px;margin:0}
+.hero{min-height:280px;border-radius:24px;background:#e9e5dc;overflow:hidden;position:relative;padding:40px;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;right:5%;top:-130px;width:430px;height:430px;border-radius:50%;border:1px solid rgba(65,55,44,.12)}
+.hero:after{content:"";position:absolute;right:13%;top:25px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#c8b9ff,#8b77dc 55%,#5f4bb2);opacity:.9;filter:blur(.2px)}
+.hero-orbit{position:absolute;right:6%;bottom:-110px;width:330px;height:220px;border:1px solid rgba(70,55,40,.2);border-radius:50%;transform:rotate(-25deg);z-index:1}
+.hero-content{position:relative;z-index:2;max-width:580px}
+.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(37px,5vw,58px);letter-spacing:-2px;max-width:540px}
+.hero .lead{color:#625e62;max-width:500px}
+.hero .btn.dark{background:var(--ink)}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.project{padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:16px;min-height:174px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s;cursor:pointer}
+.project:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.project-art{height:55px;border-radius:11px;margin-bottom:15px;display:flex;align-items:center;justify-content:space-between;padding:12px;overflow:hidden}
+.project-art span{font-family:Georgia,serif;font-size:25px}
+.art-violet{background:#eee9ff;color:#715bd0}.art-teal{background:#e5efeb;color:#4c9185}.art-amber{background:#f3eadb;color:#b9853e}
+.project h3{font-size:14px;margin:0 0 5px}
+.project-foot{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.project-foot .small{font-size:10px}
+.progress{height:4px;background:#eae7e1;border-radius:9px;overflow:hidden}
+.progress span{height:100%;display:block;background:var(--violet);border-radius:9px}
+.list-row{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid #efede8}
+.list-row:last-child{border:0}
+.file-icon{width:38px;height:42px;border-radius:9px;background:#f0eee9;display:grid;place-items:center;font-size:17px;flex-shrink:0}
+.list-main{min-width:0;flex:1}
+.list-main strong{font-size:12px;display:block;margin-bottom:4px}
+.list-main span{font-size:10px;color:var(--muted)}
+.create-wrap{max-width:900px;margin:30px auto}
+.create-heading{text-align:center;margin:45px 0 28px}
+.create-heading h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(38px,5vw,60px);letter-spacing:-2px}
+.create-heading .lead{margin:0 auto}
+.prompt-box{background:var(--paper);border:1px solid #ded8ce;border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.prompt-box textarea{width:100%;min-height:118px;resize:vertical;border:0;outline:0;background:transparent;font-size:19px;line-height:1.5;color:var(--ink)}
+.prompt-box textarea::placeholder{color:#aaa5a0}
+.prompt-tools{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px}
+.choice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.choice{padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(255,254,250,.7);text-align:left;transition:.2s}
+.choice:hover,.choice.selected{border-color:var(--violet);background:#f3f0ff}
+.choice .choice-symbol{font-size:21px;display:block;margin-bottom:12px}
+.choice strong{font-size:12px;display:block;margin-bottom:5px}
+.choice span:last-child{font-size:10px;line-height:1.5;color:var(--muted)}
+.workspace-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.course-topline{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;margin-bottom:22px}
+.stepbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:20px 0 28px}
+.step{display:flex;align-items:center;gap:7px;color:#a09ba1;font-size:10px;font-weight:650}
+.step .dot{width:22px;height:22px;border-radius:50%;background:#ebe8e1;display:grid;place-items:center;font-size:10px}
+.step.done{color:var(--green)}.step.done .dot{background:var(--green-2)}
+.step.current{color:var(--violet)}.step.current .dot{background:var(--violet);color:white}
+.step-line{height:1px;width:24px;background:var(--line)}
+.brief-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,.7fr);gap:20px;align-items:start}
+.chat-panel{padding:25px;min-height:500px;display:flex;flex-direction:column}
+.chat-head{display:flex;gap:11px;align-items:center;margin-bottom:25px}
+.neo-avatar{width:35px;height:35px;background:var(--ink);color:white;border-radius:12px;display:grid;place-items:center;font-family:Georgia,serif;font-size:18px}
+.message{max-width:88%;padding:15px 17px;border-radius:15px;background:#f1eee8;line-height:1.65;font-size:13px;margin-bottom:13px}
+.message.user{margin-left:auto;background:var(--violet-2);border-bottom-right-radius:5px}
+.message.ai{border-bottom-left-radius:5px}
+.chat-choices{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 20px}
+.chip{padding:8px 11px;border:1px solid var(--line);border-radius:100px;background:white;font-size:11px;color:#5d5961}
+.chip:hover,.chip.selected{border-color:var(--violet);background:var(--violet-2);color:#5b46ba}
+.chat-input{margin-top:auto;display:flex;gap:9px;padding:9px;border:1px solid var(--line);border-radius:13px;background:white}
+.chat-input input{flex:1;min-width:0;border:0;outline:0;padding:5px 8px}
+.summary-panel{padding:20px;position:sticky;top:90px}
+.summary-item{padding:13px 0;border-bottom:1px solid var(--line)}
+.summary-item:last-child{border:0}
+.summary-item label{font-size:10px;color:var(--muted);display:block;margin-bottom:5px}
+.summary-item strong{font-size:12px;font-weight:650}
+.research-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:18px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin:17px 0}
+.filter{border:1px solid var(--line);border-radius:100px;padding:7px 11px;background:white;color:var(--muted);font-size:10px}
+.filter.active{background:var(--ink);color:white;border-color:var(--ink)}
+.source-row{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.source-row:last-child{border:0}
+.source-row.selected .file-icon{background:var(--teal-2);color:var(--teal)}
+.source-row strong{font-size:12px;display:block;margin-bottom:4px}
+.source-row small{font-size:10px;color:var(--muted)}
+.source-row .source-actions{margin-left:auto;display:flex;gap:6px}
+.tiny-action{border:0;background:transparent;color:#8a858d;padding:5px;font-size:14px}
+.tiny-action:hover{color:var(--violet)}
+.source-preview{padding:24px;min-height:400px}
+.preview-paper{background:#faf8f2;border:1px solid #ece7dc;padding:24px;border-radius:10px;min-height:230px;margin-top:18px;font-family:Georgia,serif;line-height:1.8;color:#55514e}
+.preview-paper h3{font-family:Inter,sans-serif}
+.gap-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.topic-map{padding:24px;min-height:410px;position:relative;overflow:hidden}
+.map-center{width:150px;height:100px;border-radius:20px;background:var(--ink);color:white;display:grid;place-items:center;text-align:center;padding:12px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2}
+.map-center strong{font-family:Georgia,serif;font-size:18px;font-weight:500}
+.topic{position:absolute;padding:12px 15px;border-radius:13px;background:white;border:1px solid var(--line);box-shadow:0 5px 16px rgba(40,30,20,.04);font-size:11px;font-weight:650;z-index:3;cursor:pointer;max-width:155px}
+.topic small{display:block;font-size:9px;color:var(--muted);font-weight:500;margin-top:4px}
+.topic:hover,.topic.active{border-color:var(--violet);box-shadow:0 0 0 3px var(--violet-2)}
+.topic.t1{left:8%;top:12%}.topic.t2{right:8%;top:12%}.topic.t3{left:5%;bottom:13%}.topic.t4{right:5%;bottom:13%}.topic.t5{left:39%;top:5%}
+.connector{position:absolute;height:1px;background:#d9d3c9;transform-origin:left center;z-index:1}
+.gap-detail{padding:23px}
+.coverage{height:7px;background:#eeeae4;border-radius:10px;overflow:hidden;margin:10px 0 16px}
+.coverage span{display:block;height:100%;border-radius:10px;background:var(--teal)}
+.recommendation{padding:14px 0;border-bottom:1px solid var(--line)}
+.recommendation:last-child{border:0}
+.recommendation strong{font-size:12px}
+.recommendation p{font-size:11px;color:var(--muted);line-height:1.5;margin:5px 0 8px}
+.arch-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.arch-canvas{background:#f2f0eb;border:1px solid var(--line);border-radius:20px;padding:24px;min-height:520px;overflow:auto}
+.arch-course{max-width:850px;margin:0 auto}
+.arch-title{text-align:center;margin:4px 0 24px}
+.arch-title .course-node{display:inline-block;padding:13px 22px;background:var(--ink);color:white;border-radius:12px;font-family:Georgia,serif;font-size:19px}
+.module{background:var(--paper);border:1px solid var(--line);border-radius:15px;margin:13px 0;overflow:hidden;box-shadow:0 3px 10px rgba(40,30,20,.025)}
+.module-head{padding:14px 16px;display:flex;align-items:center;gap:11px;cursor:pointer}
+.module-index{width:29px;height:29px;border-radius:9px;background:var(--amber-2);color:#9b6a2e;display:grid;place-items:center;font-size:11px;font-weight:750}
+.module-title{flex:1}
+.module-title strong{font-size:12px;display:block}
+.module-title small{font-size:10px;color:var(--muted)}
+.module-content{padding:0 16px 15px 56px;display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.chapter{background:#faf9f6;border:1px solid #ece8e1;border-radius:10px;padding:12px;display:flex;align-items:center;gap:8px;cursor:grab}
+.chapter:active{cursor:grabbing}
+.chapter strong{font-size:11px;font-weight:600;flex:1}
+.chapter small{font-size:9px;color:var(--muted)}
+.chapter.selected{border-color:var(--violet);background:#f4f1ff}
+.chapter .grip{color:#b1abb2}
+.arch-bottom{display:flex;justify-content:center;margin-top:17px}
+.inspector{position:fixed;right:0;top:0;height:100vh;width:min(390px,92vw);background:var(--paper);border-left:1px solid var(--line);box-shadow:-20px 0 60px rgba(20,20,20,.12);z-index:50;padding:26px;transform:translateX(105%);transition:.25s;overflow:auto}
+.inspector.open{transform:translateX(0)}
+.inspector-backdrop{position:fixed;inset:0;background:rgba(30,25,25,.18);z-index:49;display:none}
+.inspector-backdrop.open{display:block}
+.field{display:grid;gap:6px;margin:15px 0}
+.field label{font-size:10px;color:var(--muted);font-weight:700}
+.field input,.field textarea,.field select{border:1px solid var(--line);background:white;border-radius:9px;padding:10px 11px;color:var(--ink);width:100%}
+.field textarea{min-height:85px;resize:vertical}
+.approval-layout{display:grid;grid-template-columns:1fr 290px;gap:20px}
+.review-doc{padding:32px}
+.review-doc h1{font-family:Georgia,serif;font-weight:500;font-size:36px}
+.review-module{padding:16px 0;border-bottom:1px solid var(--line)}
+.review-module strong{font-size:13px}
+.review-module p{font-size:11px;color:var(--muted);margin:6px 0 0}
+.review-side{padding:22px;height:max-content}
+.check-row{display:flex;gap:10px;align-items:start;margin:15px 0;font-size:11px;line-height:1.5;color:#5f5a62}
+.check-row input{accent-color:var(--violet);margin-top:2px}
+.studio-shell{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.studio-top{padding:16px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.studio-tabs{display:flex;gap:4px;padding:9px 22px;border-bottom:1px solid var(--line);background:#fcfbf8;overflow:auto}
+.studio-tab{border:0;background:transparent;padding:10px 13px;border-radius:8px;font-size:11px;color:var(--muted);white-space:nowrap}
+.studio-tab.active{background:var(--violet-2);color:#5e49bd;font-weight:700}
+.studio-body{display:grid;grid-template-columns:minmax(0,1fr) 230px;min-height:590px}
+.editor{padding:clamp(24px,5vw,62px);max-width:900px;margin:0 auto;width:100%}
+.editor-meta{font-size:10px;color:var(--muted);margin-bottom:20px}
+.editor h1{font-family:Georgia,serif;font-weight:500;font-size:39px;letter-spacing:-1px}
+.objective{background:#f2f0eb;border-left:3px solid var(--teal);padding:15px 18px;margin:25px 0;border-radius:0 10px 10px 0}
+.objective strong{font-size:11px;display:block;margin-bottom:5px}
+.objective p{font-size:12px;line-height:1.6;color:#65616a;margin:0}
+.editor-copy{font-family:Georgia,serif;font-size:16px;line-height:1.85;color:#48444a}
+.editor-copy h2{font-family:Inter,sans-serif;font-size:21px;margin:30px 0 10px}
+.editor-copy p{margin-bottom:17px}
+.editor-side{border-left:1px solid var(--line);padding:19px;background:#fcfbf8}
+.editor-side h3{font-size:12px}
+.editor-side button{width:100%;text-align:left;margin:4px 0;padding:9px;border:1px solid var(--line);background:white;border-radius:8px;font-size:10px;color:#5d5862}
+.editor-side button:hover{border-color:var(--violet)}
+.practice-layout{display:grid;grid-template-columns:1fr .8fr;gap:16px;padding:24px}
+.code-box{background:#24242b;color:#e9e5f1;border-radius:12px;padding:18px;font-family:ui-monospace,monospace;font-size:12px;line-height:1.8;min-height:240px;white-space:pre-wrap}
+.task-box{padding:22px}
+.task-box p{font-size:12px;color:var(--muted);line-height:1.6}
+.storyboard{padding:25px}
+.scene-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.scene{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:white}
+.scene-art{height:115px;background:#e8e4dc;display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;color:#7d7469}
+.scene:nth-child(2) .scene-art{background:#e8e5f5;color:#7563b8}
+.scene:nth-child(3) .scene-art{background:#e1ede8;color:#4e8778}
+.scene p{padding:12px;font-size:10px;color:var(--muted);line-height:1.5;margin:0}
+.publish-layout{display:grid;grid-template-columns:1fr 310px;gap:20px;align-items:start}
+.course-preview{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.course-cover{height:210px;background:#e9e4dc;position:relative;display:flex;align-items:end;padding:28px;overflow:hidden}
+.course-cover:before{content:"";position:absolute;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#c6b9ff,#7662c7);right:12%;top:-70px}
+.course-cover:after{content:"";position:absolute;width:170px;height:170px;border:1px solid rgba(50,40,30,.2);border-radius:50%;right:5%;bottom:-95px}
+.course-cover h1{position:relative;z-index:2;font-family:Georgia,serif;font-weight:500;font-size:35px;max-width:420px}
+.course-preview-body{padding:28px}
+.course-preview-body p{font-size:12px;line-height:1.7;color:var(--muted);max-width:680px}
+.preview-chapter{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:11px}
+.publish-controls{padding:22px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:12px 17px;border-radius:11px;font-size:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{position:fixed;inset:0;background:rgba(30,25,25,.35);z-index:60;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-backdrop.open{display:flex}
+.modal{background:var(--paper);border-radius:18px;padding:26px;max-width:440px;width:100%;box-shadow:var(--shadow)}
+.modal h2{font-family:Georgia,serif;font-weight:500}
+.mobile-menu{display:none}
+@media(max-width:1000px){
+ .layout{grid-template-columns:72px minmax(0,1fr)}
+ .sidebar{padding:20px 9px}.side-label,.nav-label,.side-bottom{display:none}
+ .nav button{justify-content:center;padding:12px 7px}.nav .nav-icon{font-size:18px}
+ .brief-grid,.research-layout,.gap-layout,.approval-layout,.publish-layout{grid-template-columns:1fr}
+ .summary-panel{position:static}
+ .project-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:680px){
+ .topbar{padding:0 14px;height:60px}.brand{font-size:16px}.search-top{display:none}
+ .layout{display:block}.sidebar{position:fixed;bottom:0;left:0;right:0;height:62px;z-index:30;border-right:0;border-top:1px solid var(--line);padding:5px 8px;background:rgba(255,254,250,.96);backdrop-filter:blur(12px)}
+ .nav{display:flex;justify-content:space-around;gap:2px}.nav button{flex:1;flex-direction:column;gap:2px;padding:5px 2px;font-size:9px;border-radius:8px}.nav .nav-icon{font-size:16px}
+ .main{padding:22px 15px 90px}
+ .hero{padding:26px;min-height:300px}.hero:after{right:-75px;top:120px;width:190px;height:190px;opacity:.55}
+ .hero-content{max-width:100%}.hero h1{font-size:39px}
+ .project-grid,.choice-grid{grid-template-columns:1fr}
+ .section-head{align-items:start;flex-direction:column}
+ .workspace-head,.arch-head{align-items:flex-start;flex-direction:column}
+ .brief-grid{grid-template-columns:1fr}.chat-panel{padding:17px;min-height:520px}
+ .step-line{width:10px}.step{font-size:9px}
+ .topic-map{min-height:440px}.topic.t1{left:2%;top:12%}.topic.t2{right:2%;top:12%}.topic.t3{left:1%;bottom:10%}.topic.t4{right:1%;bottom:10%}.topic.t5{left:32%;top:2%}
+ .module-content{grid-template-columns:1fr;padding-left:15px}
+ .studio-body{grid-template-columns:1fr}.editor-side{border-left:0;border-top:1px solid var(--line)}
+ .studio-top{align-items:flex-start;flex-direction:column}
+ .practice-layout{grid-template-columns:1fr;padding:14px}
+ .scene-row{grid-template-columns:1fr}
+ .course-cover{height:180px}.course-cover h1{font-size:29px}
+ .inspector{padding:20px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">N</div><div>neo study<small>CREATIVE LEARNING STUDIO</small></div></div>
+    <div class="top-actions">
+      <div class="search-top">⌕ <input id="globalSearch" placeholder="Buscar cursos e referências..." /></div>
+      <button class="icon-btn" title="Notificações" onclick="toast('Você está em dia.')">♧</button>
+      <button class="icon-btn" title="Ajuda" onclick="toast('Central de ajuda demonstrativa.')">?</button>
+      <div class="avatar">GD</div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <div class="side-label">Workspace</div>
+        <nav class="nav">
+          <button class="active" data-screen="home" onclick="go('home')"><span class="nav-icon">⌂</span><span class="nav-label">Início</span></button>
+          <button data-screen="create" onclick="go('create')"><span class="nav-icon">＋</span><span class="nav-label">Criar curso</span></button>
+          <button data-screen="research" onclick="go('research')"><span class="nav-icon">⌕</span><span class="nav-label">Pesquisa</span></button>
+          <button data-screen="architect" onclick="go('architect')"><span class="nav-icon">◇</span><span class="nav-label">Estrutura</span></button>
+          <button data-screen="studio" onclick="go('studio')"><span class="nav-icon">▤</span><span class="nav-label">Studio</span></button>
+          <button data-screen="publish" onclick="go('publish')"><span class="nav-icon">↗</span><span class="nav-label">Publicar</span></button>
+        </nav>
+      </div>
+      <div>
+        <div class="side-label">Seu espaço</div>
+        <nav class="nav">
+          <button onclick="toast('Biblioteca do curso selecionada.');go('research')"><span class="nav-icon">▧</span><span class="nav-label">Biblioteca</span></button>
+          <button onclick="toast('Configurações demonstrativas.')"><span class="nav-icon">⚙</span><span class="nav-label">Configurações</span></button>
+        </nav>
+      </div>
+      <div class="side-bottom"><strong>✦ Neo Pro</strong><p>Crie experiências de aprendizagem com pesquisa, estrutura e prática.</p></div>
+    </aside>
+
+    <main class="main">
+      <!-- HOME -->
+      <section class="screen active" id="screen-home">
+        <div class="hero">
+          <div class="hero-orbit"></div>
+          <div class="hero-content">
+            <div class="eyebrow">Seu estúdio de criação</div>
+            <h1>Ideias que se tornam experiências de aprendizagem.</h1>
+            <p class="lead">Pesquise, estruture e crie cursos com uma inteligência que trabalha junto com você.</p>
+            <div class="row" style="margin-top:22px"><button class="btn dark" onclick="go('create')">＋ Criar um curso</button><button class="btn" onclick="go('architect')">Explorar estrutura ↗</button></div>
+          </div>
+        </div>
+        <div class="section-head"><div><div class="eyebrow">Seu workspace</div><h2>Projetos em movimento</h2></div><button class="btn ghost" onclick="toast('Todos os projetos já estão visíveis nesta demonstração.')">Ver todos ↗</button></div>
+        <div class="project-grid">
+          <article class="project" onclick="go('architect')"><div><div class="project-art art-violet"><span>FDE</span><span>✳</span></div><h3>Forward Deployed Engineering</h3><div class="small">Curso profissional · Em desenvolvimento</div></div><div class="project-foot"><span class="pill violet">Estrutura</span><span class="small">42% concluído</span></div><div class="progress"><span style="width:42%"></span></div></article>
+          <article class="project" onclick="go('studio')"><div><div class="project-art art-teal"><span>01</span><span>⌘</span></div><h3>Fundamentos de IA aplicada</h3><div class="small">Curso introdutório · Rascunho</div></div><div class="project-foot"><span class="pill teal">Studio</span><span class="small">68% concluído</span></div><div class="progress"><span style="width:68%;background:var(--teal)"></span></div></article>
+          <article class="project" onclick="go('research')"><div><div class="project-art art-amber"><span>↗</span><span>◌</span></div><h3>Design de produtos digitais</h3><div class="small">Trilha de aprendizagem · Pesquisa</div></div><div class="project-foot"><span class="pill amber">Pesquisa</span><span class="small">18 referências</span></div><div class="progress"><span style="width:24%;background:var(--amber)"></span></div></article>
+        </div>
+        <div class="section-head"><div><div class="eyebrow">Retome de onde parou</div><h2>Atividade recente</h2></div></div>
+        <div class="panel panel-pad">
+          <div class="list-row"><div class="file-icon">✎</div><div class="list-main"><strong>Introdução e conceitos</strong><span>Forward Deployed Engineering · Capítulo 2.1 · Editado há 12 minutos</span></div><span class="pill violet">Rascunho</span><button class="btn small-btn" onclick="go('studio')">Continuar</button></div>
+          <div class="list-row"><div class="file-icon">⌕</div><div class="list-main"><strong>Referências de engenharia em campo</strong><span>Pesquisa do curso · 18 fontes reunidas</span></div><span class="pill teal">Pesquisa</span><button class="btn small-btn" onclick="go('research')">Abrir</button></div>
+        </div>
+      </section>
+
+      <!-- CREATE -->
+      <section class="screen" id="screen-create">
+        <div class="course-topline"><span onclick="go('home')" style="cursor:pointer">Workspace</span> / <strong style="color:var(--ink)">Novo curso</strong></div>
+        <div class="create-wrap">
+          <div class="create-heading"><div class="eyebrow">Comece pela ideia</div><h1>O que você gostaria<br>de ensinar?</h1><p class="lead">Conte sua ideia do seu jeito. O Neo ajuda a transformar o primeiro pensamento em um projeto de curso.</p></div>
+          <div class="prompt-box">
+            <textarea id="courseIdea" placeholder="Ex.: Quero criar um curso para formar profissionais capazes de implementar soluções de IA em empresas..."></textarea>
+            <div class="prompt-tools"><div class="row"><button class="btn ghost small-btn" onclick="toast('Seletor de arquivos demonstrativo.')">＋ Anexar material</button><button class="btn ghost small-btn" onclick="toast('Campo para links pronto para integração.')">↗ Adicionar link</button></div><button class="btn primary" onclick="startCourse()">Começar a construir ↗</button></div>
+          </div>
+          <div class="choice-grid">
+            <button class="choice" onclick="chooseStart(this,'ideia')"><span class="choice-symbol">✳</span><strong>Tenho uma ideia</strong><span>Começar com uma conversa e desenvolver o conceito.</span></button>
+            <button class="choice" onclick="chooseStart(this,'material')"><span class="choice-symbol">▤</span><strong>Tenho materiais</strong><span>Usar documentos, ementas ou aulas existentes.</span></button>
+            <button class="choice" onclick="chooseStart(this,'referencias')"><span class="choice-symbol">⌕</span><strong>Quero pesquisar</strong><span>Explorar referências e oportunidades para o curso.</span></button>
+          </div>
+          <p class="small" style="text-align:center;margin-top:18px">Você poderá editar todas as decisões antes de aprovar a estrutura.</p>
+        </div>
+      </section>
+
+      <!-- BRIEFING -->
+      <section class="screen" id="screen-briefing">
+        <div class="workspace-head"><div><div class="course-topline">Novo curso / <strong style="color:var(--ink)">Briefing</strong></div><h2>Vamos dar forma à ideia.</h2><p class="muted" style="margin:0">Uma conversa curta para entender o que você quer construir.</p></div><span class="pill green">Salvo automaticamente</span></div>
+        <div class="stepbar">
+          <div class="step done"><span class="dot">✓</span> Ideia</div><div class="step-line"></div>
+          <div class="step current"><span class="dot">2</span> Briefing</div><div class="step-line"></div>
+          <div class="step"><span class="dot">3</span> Pesquisa</div><div class="step-line"></div>
+          <div class="step"><span class="dot">4</span> Estrutura</div>
+        </div>
+        <div class="brief-grid">
+          <div class="panel chat-panel">
+            <div class="chat-head"><div class="neo-avatar">N</div><div><strong style="font-size:13px">Neo, seu parceiro de criação</strong><div class="small">Entrevista guiada · Contexto do curso</div></div></div>
+            <div id="chatMessages">
+              <div class="message ai">Vamos começar pelo resultado. Ao terminar esse curso, o que você gostaria que o aluno fosse capaz de fazer na prática?</div>
+              <div class="chat-choices"><button class="chip" onclick="quickReply(this)">Resolver problemas reais</button><button class="chip" onclick="quickReply(this)">Conseguir uma nova profissão</button><button class="chip" onclick="quickReply(this)">Dominar uma ferramenta</button></div>
+            </div>
+            <div class="chat-input"><input id="chatInput" placeholder="Escreva sua resposta..." onkeydown="if(event.key==='Enter')sendChat()"><button class="btn primary small-btn" onclick="sendChat()">Enviar ↗</button></div>
+          </div>
+          <aside class="panel summary-panel">
+            <div class="eyebrow">Contexto consolidado</div><h3 style="margin-top:7px">Seu curso</h3>
+            <div class="summary-item"><label>Tema</label><strong>Forward Deployed Engineering</strong></div>
+            <div class="summary-item"><label>Objetivo</label><strong>Formar profissionais orientados à solução de problemas em campo.</strong></div>
+            <div class="summary-item"><label>Público</label><strong id="summaryAudience">Em definição</strong></div>
+            <div class="summary-item"><label>Profundidade</label><strong>Intermediária a avançada</strong></div>
+            <div class="summary-item"><label>Formato</label><strong>25% teoria · 75% prática</strong></div>
+            <button class="btn" style="width:100%;margin-top:16px" onclick="go('research')">Continuar para pesquisa ↗</button>
+          </aside>
+        </div>
+      </section>
+
+      <!-- RESEARCH -->
+      <section class="screen" id="screen-research">
+        <div class="workspace-head"><div><div class="eyebrow">Neo Research / Biblioteca do curso</div><h2>Referências que dão fundamento.</h2><p class="muted" style="margin:0">Explore fontes, examine evidências e decida o que fará parte do conhecimento do curso.</p></div><button class="btn primary" onclick="toast('Nova pesquisa iniciada (demonstração).')">✦ Nova pesquisa</button></div>
+        <div class="filters"><button class="filter active" onclick="filterSources('all',this)">Tudo · 18</button><button class="filter" onclick="filterSources('curso',this)">Cursos</button><button class="filter" onclick="filterSources('artigo',this)">Artigos</button><button class="filter" onclick="filterSources('livro',this)">Livros</button><button class="filter" onclick="filterSources('site',this)">Sites</button><button class="filter" onclick="filterSources('video',this)">Vídeos</button></div>
+        <div class="research-layout">
+          <div class="panel panel-pad">
+            <div class="between"><div><div class="eyebrow">Acervo do curso</div><h3 style="margin-top:5px">Fontes selecionadas</h3></div><span class="pill teal" id="sourceCount">18 referências</span></div>
+            <div id="sourceList">
+              <div class="source-row selected" data-type="curso" onclick="selectSource(this,'Forward Deployed Engineering','Stanford University','Curso')"><div class="file-icon">▱</div><div style="flex:1"><strong>Forward Deployed Engineering (FDE)</strong><small>Stanford University · Curso</small></div><span class="pill amber">Prioritária</span><button class="tiny-action" onclick="event.stopPropagation();toast('Fonte aprovada.')">✓</button></div>
+              <div class="source-row" data-type="curso" onclick="selectSource(this,'Forward Deployed Engineer Program','MIT','Curso')"><div class="file-icon">▱</div><div style="flex:1"><strong>Forward Deployed Engineer Program</strong><small>MIT · Curso</small></div><button class="tiny-action" onclick="event.stopPropagation();toast('Fonte aprovada.')">✓</button></div>
+              <div class="source-row" data-type="artigo" onclick="selectSource(this,'Building and Scaling FDE Teams','Harvard Business Review','Artigo')"><div class="file-icon">▤</div><div style="flex:1"><strong>Building and Scaling FDE Teams</strong><small>Harvard Business Review · Artigo</small></div><button class="tiny-action" onclick="event.stopPropagation();toast('Fonte aprovada.')">✓</button></div>
+              <div class="source-row" data-type="livro" onclick="selectSource(this,'The Pragmatic Engineer','Gergely Orosz','Livro')"><div class="file-icon">▧</div><div style="flex:1"><strong>The Pragmatic Engineer</strong><small>Gergely Orosz · Livro</small></div><button class="tiny-action" onclick="event.stopPropagation();toast('Fonte aprovada.')">✓</button></div>
+              <div class="source-row" data-type="site" onclick="selectSource(this,'Anthropic Engineering','Anthropic','Site')"><div class="file-icon">◎</div><div style="flex:1"><strong>Engineering e aplicações de IA</strong><small>Anthropic · Site</small></div><button class="tiny-action" onclick="event.stopPropagation();toast('Fonte aprovada.')">✓</button></div>
+              <div class="source-row" data-type="video" onclick="selectSource(this,'Field Engineering Talks','Comunidade técnica','Vídeo')"><div class="file-icon">▷</div><div style="flex:1"><strong>Field Engineering Talks</strong><small>Comunidade técnica · Vídeo</small></div><button class="tiny-action" onclick="event.stopPropagation();toast('Fonte aprovada.')">✓</button></div>
+            </div>
+            <div class="small" style="margin-top:14px">Exemplos ilustrativos de interface. Fontes não verificadas nesta demonstração.</div>
+          </div>
+          <div class="panel source-preview">
+            <div class="between"><div><span class="pill teal" id="previewType">Curso</span><h3 id="previewTitle" style="margin-top:12px">Forward Deployed Engineering (FDE)</h3><div class="small" id="previewSource">Stanford University</div></div><button class="btn ghost small-btn" onclick="toast('Abrir original: integração futura.')">Abrir original ↗</button></div>
+            <div class="preview-paper"><h3>Visão geral</h3><p>Uma abordagem de engenharia orientada à aplicação de tecnologia em contextos reais, conectando necessidades dos usuários, prototipação e implementação.</p><h3>Tópicos identificados</h3><p>• Descoberta e validação de problemas<br>• Prototipação e entrega rápida<br>• Integração de soluções em ambientes reais<br>• Colaboração entre engenharia e negócio</p><p style="font-size:12px;color:#8b8379">Trecho demonstrativo. A versão real exibirá texto extraído e evidências da fonte.</p></div>
+            <div class="row" style="margin-top:16px"><button class="btn soft" onclick="toast('Fonte marcada como prioritária.')">☆ Priorizar</button><button class="btn" onclick="toast('Fonte adicionada ao conjunto ativo.')">✓ Aprovar fonte</button></div>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:flex-end;margin-top:22px"><button class="btn primary" onclick="go('gaps')">Analisar lacunas ↗</button></div>
+      </section>
+
+      <!-- GAPS -->
+      <section class="screen" id="screen-gaps">
+        <div class="workspace-head"><div><div class="eyebrow">Neo Research / Análise</div><h2>O que seu curso precisa cobrir?</h2><p class="muted" style="margin:0">Uma leitura visual dos temas, da cobertura e das oportunidades.</p></div><span class="pill teal">18 fontes analisadas</span></div>
+        <div class="gap-layout">
+          <div class="panel topic-map">
+            <div class="eyebrow">Mapa de conhecimento</div>
+            <div class="map-center"><strong>Forward<br>Deployed<br>Engineering</strong></div>
+            <div class="topic t1 active" onclick="topicSelect(this,'Fundamentos de FDE','Cobertura forte nas referências.','92%')">Fundamentos de FDE<small>92% de cobertura</small></div>
+            <div class="topic t2" onclick="topicSelect(this,'Prototipação','Bem documentada, mas precisa de prática.','85%')">Prototipação<small>85% de cobertura</small></div>
+            <div class="topic t3" onclick="topicSelect(this,'Operação em clientes','Pouca profundidade em cenários reais.','48%')">Operação em clientes<small>48% de cobertura</small></div>
+            <div class="topic t4" onclick="topicSelect(this,'Ética e segurança','Tema com lacunas importantes.','31%')">Ética e segurança<small>31% de cobertura</small></div>
+            <div class="topic t5" onclick="topicSelect(this,'Métricas e impacto','Oportunidade de aprofundamento.','57%')">Métricas e impacto<small>57% de cobertura</small></div>
+          </div>
+          <div class="panel gap-detail">
+            <div class="eyebrow">Tema selecionado</div><h3 id="topicTitle" style="margin-top:8px">Fundamentos de FDE</h3><div class="between"><span class="small">Cobertura nas referências</span><strong id="topicPercent">92%</strong></div><div class="coverage"><span id="topicBar" style="width:92%"></span></div><p id="topicDescription" class="muted" style="font-size:12px;line-height:1.6">Cobertura forte nas referências. O tema pode compor a base do curso e avançar para aplicação prática.</p>
+            <div class="divider"></div><div class="eyebrow">Recomendações</div>
+            <div class="recommendation"><strong>Ética, segurança e compliance</strong><p>Pouca cobertura nas fontes. Recomenda-se incluir um capítulo específico com cenários de decisão.</p><button class="btn small-btn" onclick="toast('Tema incluído na proposta curricular.')">＋ Incluir no curso</button></div>
+            <div class="recommendation"><strong>Operação em clientes</strong><p>Abordagem superficial. Uma atividade de campo pode diferenciar o curso.</p><button class="btn small-btn" onclick="toast('Oportunidade adicionada.')">＋ Explorar oportunidade</button></div>
+            <div class="recommendation"><strong>Métricas de impacto e ROI</strong><p>Transformar conceitos em uma atividade com evidências e indicadores.</p><button class="btn small-btn" onclick="toast('Tema adicionado à lista de decisões.')">＋ Adicionar tema</button></div>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:flex-end;margin-top:22px"><button class="btn primary" onclick="go('architect')">Construir estrutura ↗</button></div>
+      </section>
+
+      <!-- ARCHITECT -->
+      <section class="screen" id="screen-architect">
+        <div class="arch-head">
+          <div><div class="eyebrow">Neo Architect / Canvas curricular</div><h2>Desenhe a jornada de aprendizagem.</h2><p class="muted" style="margin:0">Organize módulos e capítulos. Selecione qualquer unidade para editar seus detalhes.</p></div>
+          <div class="row"><button class="btn" onclick="addModule()">＋ Módulo</button><button class="btn primary" onclick="go('approval')">Revisar ementa ↗</button></div>
+        </div>
+        <div class="row" style="gap:8px;flex-wrap:wrap;margin-bottom:17px"><span class="pill amber">7 módulos sugeridos</span><span class="pill teal">25% teoria · 75% prática</span><span class="pill">Carga horária estimada: 40h</span><button class="btn ghost small-btn" onclick="toast('Sugestão de IA solicitada.')">✦ Pedir sugestão ao Neo</button></div>
+        <div class="arch-canvas">
+          <div class="arch-course">
+            <div class="arch-title"><div class="course-node">Forward Deployed Engineering</div><div class="small" style="margin-top:9px">Objetivo: formar profissionais capazes de resolver problemas reais com tecnologia</div></div>
+            <div id="moduleList">
+              <div class="module"><div class="module-head" onclick="toggleModule(this)"><div class="module-index">01</div><div class="module-title"><strong>Fundamentos e mentalidade FDE</strong><small>3 capítulos · 6 horas · Base conceitual</small></div><span class="pill green">Estruturado</span><button class="tiny-action" onclick="event.stopPropagation();openInspector('Módulo 01','Fundamentos e mentalidade FDE')">•••</button></div><div class="module-content"><div class="chapter" draggable="true" onclick="openInspector('Capítulo 1.1','O papel do FDE')"><span class="grip">⠿</span><strong>1.1 O papel do FDE</strong><small>2h</small></div><div class="chapter" draggable="true" onclick="openInspector('Capítulo 1.2','Descoberta de problemas')"><span class="grip">⠿</span><strong>1.2 Descoberta de problemas</strong><small>2h</small></div><div class="chapter" draggable="true" onclick="openInspector('Capítulo 1.3','Mentalidade de produto')"><span class="grip">⠿</span><strong>1.3 Mentalidade de produto</strong><small>2h</small></div><button class="btn small-btn" onclick="addChapter(this)">＋ Adicionar capítulo</button></div></div>
+              <div class="module"><div class="module-head" onclick="toggleModule(this)"><div class="module-index">02</div><div class="module-title"><strong>Descoberta e validação</strong><small>2 capítulos · 8 horas · Pesquisa aplicada</small></div><span class="pill amber">Em revisão</span><button class="tiny-action" onclick="event.stopPropagation();openInspector('Módulo 02','Descoberta e validação')">•••</button></div><div class="module-content"><div class="chapter" draggable="true" onclick="openInspector('Capítulo 2.1','Entrevistas e diagnóstico')"><span class="grip">⠿</span><strong>2.1 Entrevistas e diagnóstico</strong><small>4h</small></div><div class="chapter" draggable="true" onclick="openInspector('Capítulo 2.2','Definição do problema')"><span class="grip">⠿</span><strong>2.2 Definição do problema</strong><small>4h</small></div><button class="btn small-btn" onclick="addChapter(this)">＋ Adicionar capítulo</button></div></div>
+              <div class="module"><div class="module-head" onclick="toggleModule(this)"><div class="module-index">03</div><div class="module-title"><strong>Prototipação e entrega rápida</strong><small>2 capítulos · 10 horas · Laboratório</small></div><span class="pill violet">Planejado</span><button class="tiny-action" onclick="event.stopPropagation();openInspector('Módulo 03','Prototipação e entrega rápida')">•••</button></div><div class="module-content"><div class="chapter" draggable="true" onclick="openInspector('Capítulo 3.1','Prototipação de soluções')"><span class="grip">⠿</span><strong>3.1 Prototipação de soluções</strong><small>5h</small></div><div class="chapter" draggable="true" onclick="openInspector('Capítulo 3.2','Validação em campo')"><span class="grip">⠿</span><strong>3.2 Validação em campo</strong><small>5h</small></div><button class="btn small-btn" onclick="addChapter(this)">＋ Adicionar capítulo</button></div></div>
+            </div>
+            <div class="arch-bottom"><button class="btn" onclick="addModule()">＋ Adicionar próximo módulo</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- APPROVAL -->
+      <section class="screen" id="screen-approval">
+        <div class="workspace-head"><div><div class="eyebrow">Neo Architect / Revisão final</div><h2>Uma última leitura antes de criar.</h2><p class="muted" style="margin:0">Confira a proposta curricular e aprove a versão que será usada na produção.</p></div><span class="pill amber">Aguardando aprovação</span></div>
+        <div class="approval-layout">
+          <div class="panel review-doc">
+            <div class="eyebrow">Proposta curricular · Versão 1.0</div><h1>Forward Deployed Engineering</h1><p class="lead" style="font-size:13px">Uma jornada profissional para conectar engenharia, descoberta de problemas e entrega de soluções em contextos reais.</p>
+            <div class="divider"></div>
+            <div class="review-module"><strong>01. Fundamentos e mentalidade FDE</strong><p>O papel do FDE, descoberta de problemas e mentalidade de produto.</p></div>
+            <div class="review-module"><strong>02. Descoberta e validação</strong><p>Entrevistas, diagnóstico, definição do problema e critérios de sucesso.</p></div>
+            <div class="review-module"><strong>03. Prototipação e entrega rápida</strong><p>Construção de protótipos, ciclos curtos e validação em campo.</p></div>
+            <div class="review-module"><strong>04. Integração e operação</strong><p>Integração com sistemas, implantação e acompanhamento.</p></div>
+            <div class="review-module"><strong>05. Segurança, ética e governança</strong><p>Riscos, privacidade, confiabilidade e responsabilidade.</p></div>
+            <div class="review-module"><strong>06. Métricas e impacto</strong><p>Indicadores, valor entregue e avaliação de resultados.</p></div>
+            <div class="review-module"><strong>07. Projeto profissional</strong><p>Desafio integrado, entrega documentada e avaliação por competências.</p></div>
+          </div>
+          <aside class="panel review-side">
+            <div class="eyebrow">Resumo da proposta</div><h3 style="margin-top:8px">Estrutura do curso</h3>
+            <div class="summary-item"><label>Módulos</label><strong>7 módulos</strong></div>
+            <div class="summary-item"><label>Carga horária</label><strong>40 horas estimadas</strong></div>
+            <div class="summary-item"><label>Distribuição</label><strong>25% teoria · 75% prática</strong></div>
+            <div class="summary-item"><label>Competências</label><strong>12 competências mapeadas</strong></div>
+            <div class="divider"></div>
+            <strong style="font-size:12px">Antes de aprovar</strong>
+            <label class="check-row"><input type="checkbox" id="check1"> Revisei a sequência dos módulos.</label>
+            <label class="check-row"><input type="checkbox" id="check2"> Os objetivos estão alinhados ao público.</label>
+            <label class="check-row"><input type="checkbox" id="check3"> Estou de acordo com a estrutura proposta.</label>
+            <button class="btn primary" style="width:100%;margin-top:10px" onclick="approveCourse()">Aprovar e continuar ↗</button>
+            <button class="btn" style="width:100%;margin-top:8px" onclick="go('architect')">Voltar para editar</button>
+          </aside>
+        </div>
+      </section>
+
+      <!-- STUDIO -->
+      <section class="screen" id="screen-studio">
+        <div class="workspace-head"><div><div class="eyebrow">Neo Studio / Desenvolvimento do curso</div><h2>Um espaço para criar com foco.</h2><p class="muted" style="margin:0">O conteúdo é o protagonista. As ferramentas aparecem quando você precisa delas.</p></div><span class="pill green">Salvo há 2 min</span></div>
+        <div class="studio-shell">
+          <div class="studio-top"><div><div class="small">Forward Deployed Engineering / Módulo 02</div><strong style="font-size:14px">Capítulo 2.1 · Introdução e conceitos</strong></div><div class="row"><button class="btn small-btn" onclick="toast('Prévia do capítulo aberta.')">▷ Visualizar</button><button class="btn primary small-btn" onclick="toast('Alterações salvas.')">Salvar</button></div></div>
+          <div class="studio-tabs">
+            <button class="studio-tab active" data-tab="content" onclick="studioTab('content',this)">▤ Conteúdo</button>
+            <button class="studio-tab" data-tab="practice" onclick="studioTab('practice',this)">⌘ Prática</button>
+            <button class="studio-tab" data-tab="media" onclick="studioTab('media',this)">▣ Multimídia</button>
+            <button class="studio-tab" data-tab="validation" onclick="studioTab('validation',this)">✓ Validação</button>
+          </div>
+          <div id="studioContent">
+            <div class="studio-body">
+              <article class="editor">
+                <div class="editor-meta">CAPÍTULO 2.1 · ÚLTIMA EDIÇÃO HOJE, 14:32</div>
+                <h1>Descobrir antes de construir.</h1>
+                <p class="muted" style="font-size:13px;line-height:1.6">O trabalho começa muito antes da primeira linha de código. Começa com a compreensão do contexto, das pessoas e do problema que merece ser resolvido.</p>
+                <div class="objective"><strong>Objetivo de aprendizagem</strong><p>Ao final deste capítulo, o aluno será capaz de conduzir uma descoberta inicial, formular hipóteses e definir critérios para validar uma oportunidade.</p></div>
+                <div class="editor-copy">
+                  <h2>O problema antes da solução</h2>
+                  <p>Em projetos de tecnologia, é comum começar pela ferramenta. Uma equipe identifica uma tecnologia promissora e procura um lugar para aplicá-la. A engenharia orientada ao contexto inverte essa lógica: primeiro compreende a necessidade, depois avalia as possibilidades.</p>
+                  <p>Uma boa descoberta não é uma reunião isolada. É um processo de observação, perguntas, registro de evidências e validação de hipóteses. O objetivo é reduzir incertezas antes de investir na implementação.</p>
+                  <h2>Da observação à hipótese</h2>
+                  <p>O profissional precisa distinguir o que foi observado, o que foi relatado e o que está sendo inferido. Essa separação evita que uma suposição seja tratada como requisito confirmado.</p>
+                  <p>Uma hipótese útil é específica, verificável e associada a um resultado observável. Ela orienta o próximo experimento e ajuda a equipe a decidir o que fazer em seguida.</p>
+                </div>
+                <div class="row" style="margin-top:28px"><span class="pill teal">3 referências vinculadas</span><span class="pill">1.280 palavras</span><span class="pill green">Rascunho salvo</span></div>
+              </article>
+              <aside class="editor-side">
+                <div class="between"><h3>Neo, assistente contextual</h3><span class="pill violet">Disponível</span></div>
+                <p class="small" style="line-height:1.5">Ações relacionadas ao trecho e ao capítulo atual.</p>
+                <button onclick="toast('Sugestão: aprofundar com um exemplo de campo.')">✦ Sugerir exemplo real</button>
+                <button onclick="toast('Revisão de clareza concluída na demonstração.')">⌁ Revisar clareza</button>
+                <button onclick="toast('Sugestão de exercício criada.')">＋ Criar atividade prática</button>
+                <button onclick="toast('Fontes vinculadas exibidas.')">▧ Consultar referências</button>
+                <div class="divider"></div><h3>Contexto do capítulo</h3><div class="small" style="line-height:1.8">Nível: Intermediário<br>Tempo estimado: 2h<br>Competências: descoberta, diagnóstico, validação</div>
+                <button style="margin-top:15px" onclick="openInspector('Assistente Neo','Contexto do capítulo')">Abrir painel do Neo ↗</button>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PUBLISH -->
+      <section class="screen" id="screen-publish">
+        <div class="workspace-head"><div><div class="eyebrow">Neo Academy / Apresentação</div><h2>Prepare seu curso para o mundo.</h2><p class="muted" style="margin:0">Veja como a experiência será apresentada para quem vai aprender.</p></div><span class="pill amber">Prévia privada</span></div>
+        <div class="publish-layout">
+          <div class="course-preview">
+            <div class="course-cover"><h1>Forward Deployed Engineering</h1></div>
+            <div class="course-preview-body">
+              <div class="row"><span class="pill violet">Formação profissional</span><span class="pill teal">40 horas</span></div>
+              <h2 style="font-family:Georgia,serif;font-weight:500;margin-top:16px">Engenharia conectada a problemas reais.</h2>
+              <p>Aprenda a descobrir necessidades, validar hipóteses, prototipar soluções e entregar valor em ambientes reais. Uma jornada que combina fundamentos, prática orientada e projeto profissional.</p>
+              <div class="divider"></div><h3>O que você vai aprender</h3>
+              <div class="preview-chapter"><strong>01. Fundamentos e mentalidade FDE</strong><span>3 capítulos</span></div>
+              <div class="preview-chapter"><strong>02. Descoberta e validação</strong><span>2 capítulos</span></div>
+              <div class="preview-chapter"><strong>03. Prototipação e entrega rápida</strong><span>2 capítulos</span></div>
+              <div class="preview-chapter"><strong>04. Integração e operação</strong><span>2 capítulos</span></div>
+              <div class="preview-chapter"><strong>05. Segurança, ética e governança</strong><span>2 capítulos</span></div>
+              <div class="preview-chapter"><strong>06. Métricas e impacto</strong><span>2 capítulos</span></div>
+              <div class="preview-chapter"><strong>07. Projeto profissional</strong><span>1 projeto</span></div>
+            </div>
+          </div>
+          <aside class="panel publish-controls">
+            <div class="eyebrow">Configurações de apresentação</div><h3 style="margin-top:8px">Detalhes do curso</h3>
+            <div class="field"><label>Nome do curso</label><input value="Forward Deployed Engineering"></div>
+            <div class="field"><label>Categoria</label><select><option>Tecnologia e Engenharia</option><option>Negócios</option><option>Design</option></select></div>
+            <div class="field"><label>Visibilidade</label><select><option>Privado, somente convidados</option><option>Público</option></select></div>
+            <div class="field"><label>Descrição curta</label><textarea>Uma formação prática para conectar engenharia e problemas reais.</textarea></div>
+            <div class="divider"></div>
+            <button class="btn primary" style="width:100%" onclick="toast('Prévia salva. Publicação real depende da integração.')">Salvar apresentação</button>
+            <button class="btn" style="width:100%;margin-top:8px" onclick="toast('A publicação ainda não está conectada nesta demonstração.')">Publicar curso ↗</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<div class="inspector-backdrop" id="inspectorBackdrop" onclick="closeInspector()"></div>
+<aside class="inspector" id="inspector">
+  <div class="between"><span class="eyebrow">Painel contextual</span><button class="icon-btn" onclick="closeInspector()">×</button></div>
+  <h2 id="inspectorTitle" style="font-family:Georgia,serif;font-weight:500;margin-top:25px">Detalhes</h2>
+  <p class="muted" id="inspectorSubtitle" style="font-size:12px">Edite os detalhes desta unidade.</p>
+  <div class="field"><label>Título</label><input id="inspectorName" value=""></div>
+  <div class="field"><label>Objetivo de aprendizagem</label><textarea>Desenvolver a capacidade de analisar um contexto, formular hipóteses e propor uma solução validável.</textarea></div>
+  <div class="field"><label>Competências</label><input value="Análise, descoberta, validação"></div>
+  <div class="field"><label>Tempo estimado</label><select><option>2 horas</option><option>4 horas</option><option>6 horas</option></select></div>
+  <div class="divider"></div>
+  <button class="btn primary" style="width:100%" onclick="closeInspector();toast('Alterações demonstrativas salvas.')">Salvar alterações</button>
+</aside>
+
+<div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this)closeModal()">
+  <div class="modal"><div class="eyebrow">Neo Study</div><h2 id="modalTitle">Nova unidade</h2><p class="muted" id="modalText" style="font-size:12px;line-height:1.6">Adicione uma nova unidade à estrutura do curso.</p><div class="field"><label>Nome</label><input id="modalInput" placeholder="Digite um título"></div><div class="row" style="justify-content:flex-end"><button class="btn" onclick="closeModal()">Cancelar</button><button class="btn primary" onclick="confirmModal()">Adicionar</button></div></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+let selectedStart='ideia', modalAction=null, toastTimer=null;
+function go(name){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  const target=document.getElementById('screen-'+name);
+  if(target) target.classList.add('active');
+  document.querySelectorAll('.nav button[data-screen]').forEach(b=>b.classList.toggle('active',b.dataset.screen===name));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toast(message){
+  const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);
+}
+function chooseStart(el,type){
+  document.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected'));
+  el.classList.add('selected');selectedStart=type;
+  const prompts={ideia:'Ex.: Quero criar um curso para formar profissionais capazes de implementar soluções de IA em empresas...',material:'Ex.: Tenho uma ementa e alguns materiais que gostaria de transformar em um curso...',referencias:'Ex.: Quero pesquisar o que existe sobre engenharia de dados aplicada a negócios...'};
+  document.getElementById('courseIdea').placeholder=prompts[type];
+}
+function startCourse(){
+  const idea=document.getElementById('courseIdea').value.trim();
+  if(!idea){toast('Conte um pouco sobre a ideia do curso para começar.');document.getElementById('courseIdea').focus();return;}
+  document.getElementById('chatMessages').innerHTML='<div class="message user"></div><div class="message ai">Entendi a direção inicial. Vamos definir o resultado que você espera para o aluno. Ao terminar esse curso, o que ele deverá conseguir fazer?</div><div class="chat-choices"><button class="chip" onclick="quickReply(this)">Resolver problemas reais</button><button class="chip" onclick="quickReply(this)">Conseguir uma nova profissão</button><button class="chip" onclick="quickReply(this)">Dominar uma ferramenta</button></div>';
+  document.querySelector('#chatMessages .message.user').textContent=idea;
+  go('briefing');
+}
+function quickReply(el){
+  document.getElementById('chatInput').value=el.textContent;
+  sendChat();
+}
+function sendChat(){
+  const input=document.getElementById('chatInput');const value=input.value.trim();if(!value)return;
+  const box=document.getElementById('chatMessages');
+  const user=document.createElement('div');user.className='message user';user.textContent=value;box.appendChild(user);
+  const ai=document.createElement('div');ai.className='message ai';ai.textContent='Registrado. Vou considerar essa informação no contexto do curso. Para quem você imagina que essa formação será mais útil?';box.appendChild(ai);
+  document.getElementById('summaryAudience').textContent=value.length>35?value.slice(0,35)+'...':value;
+  input.value='';box.scrollTop=box.scrollHeight;
+}
+function filterSources(type,el){
+  document.querySelectorAll('.filter').forEach(f=>f.classList.remove('active'));el.classList.add('active');
+  let count=0;document.querySelectorAll('.source-row').forEach(row=>{const show=type==='all'||row.dataset.type===type;row.style.display=show?'flex':'none';if(show)count++;});
+  document.getElementById('sourceCount').textContent=type==='all'?'18 referências':count+' fontes visíveis';
+}
+function selectSource(el,title,source,type){
+  document.querySelectorAll('.source-row').forEach(r=>r.classList.remove('selected'));el.classList.add('selected');
+  document.getElementById('previewTitle').textContent=title;document.getElementById('previewSource').textContent=source;document.getElementById('previewType').textContent=type;
+}
+function topicSelect(el,title,desc,pct){
+  document.querySelectorAll('.topic').forEach(t=>t.classList.remove('active'));el.classList.add('active');
+  document.getElementById('topicTitle').textContent=title;document.getElementById('topicDescription').textContent=desc;
+  document.getElementById('topicPercent').textContent=pct;document.getElementById('topicBar').style.width=pct;
+}
+function toggleModule(head){
+  const content=head.nextElementSibling;content.style.display=content.style.display==='none'?'grid':'none';
+}
+function openInspector(title,subtitle){
+  document.getElementById('inspectorTitle').textContent=title;document.getElementById('inspectorSubtitle').textContent=subtitle;
+  document.getElementById('inspectorName').value=subtitle;
+  document.getElementById('inspector').classList.add('open');document.getElementById('inspectorBackdrop').classList.add('open');
+}
+function closeInspector(){document.getElementById('inspector').classList.remove('open');document.getElementById('inspectorBackdrop').classList.remove('open')}
+function openModal(title,text,action){
+  document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=text;
+  document.getElementById('modalInput').value='';modalAction=action;document.getElementById('modalBackdrop').classList.add('open');
+  setTimeout(()=>document.getElementById('modalInput').focus(),100);
+}
+function closeModal(){document.getElementById('modalBackdrop').classList.remove('open')}
+function confirmModal(){
+  const val=document.getElementById('modalInput').value.trim();if(!val){toast('Digite um nome para continuar.');return;}
+  if(modalAction==='module'){
+    const list=document.getElementById('moduleList');const n=list.children.length+1;
+    const module=document.createElement('div');module.className='module';
+    module.innerHTML='<div class="module-head" onclick="toggleModule(this)"><div class="module-index">'+String(n).padStart(2,'0')+'</div><div class="module-title"><strong></strong><small>0 capítulos · A definir</small></div><span class="pill violet">Novo</span><button class="tiny-action" onclick="event.stopPropagation();openInspector(\'Novo módulo\',\''+val.replace(/'/g,"\\'")+'\')">•••</button></div><div class="module-content"><button class="btn small-btn" onclick="addChapter(this)">＋ Adicionar capítulo</button></div></div>';
+    module.querySelector('.module-title strong').textContent=val;list.appendChild(module);
+    toast('Módulo adicionado ao canvas.');
+  }else if(modalAction==='chapter'){
+    const container=window.chapterTarget;
+    const chapter=document.createElement('div');chapter.className='chapter';chapter.innerHTML='<span class="grip">⠿</span><strong></strong><small>A definir</small>';
+    chapter.querySelector('strong').textContent=val;container.insertBefore(chapter,container.lastElementChild);
+    toast('Capítulo adicionado.');
+  }
+  closeModal();
+}
+function addModule(){openModal('Novo módulo','Dê um nome para o próximo módulo do curso.','module')}
+function addChapter(btn){window.chapterTarget=btn.parentElement;openModal('Novo capítulo','Adicione um capítulo ao módulo selecionado.','chapter')}
+function approveCourse(){
+  const checks=['check1','check2','check3'].every(id=>document.getElementById(id).checked);
+  if(!checks){toast('Marque os três itens de revisão antes de aprovar.');return;}
+  toast('Ementa aprovada nesta demonstração.');setTimeout(()=>go('studio'),700);
+}
+function studioTab(tab,el){
+  document.querySelectorAll('.studio-tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');
+  const area=document.getElementById('studioContent');
+  if(tab==='content'){
+    area.innerHTML=document.getElementById('studioContent').dataset.content||studioContentDefault;
+  }else if(tab==='practice'){
+    area.innerHTML='<div class="practice-layout"><div class="panel task-box"><span class="pill coral">Atividade prática</span><h2 style="margin-top:14px">Diagnóstico de um problema real</h2><p>Escolha um processo de uma organização, descreva o problema observado e formule uma hipótese que possa ser validada com evidências.</p><h3>O que o aluno deverá entregar</h3><p>1. Descrição do contexto<br>2. Evidências observadas<br>3. Hipótese de melhoria<br>4. Critério de validação</p><button class="btn primary" onclick="toast(\'Prévia da atividade aberta.\')">Visualizar como aluno ↗</button></div><div><div class="eyebrow">Critérios de avaliação</div><div class="list-row"><div class="file-icon">01</div><div class="list-main"><strong>Clareza do problema</strong><span>Descreve o contexto e os envolvidos</span></div></div><div class="list-row"><div class="file-icon">02</div><div class="list-main"><strong>Qualidade das evidências</strong><span>Distingue fatos e hipóteses</span></div></div><div class="list-row"><div class="file-icon">03</div><div class="list-main"><strong>Validação</strong><span>Define um critério verificável</span></div></div></div></div>';
+  }else if(tab==='media'){
+    area.innerHTML='<div class="storyboard"><div class="between"><div><div class="eyebrow">Storyboard do capítulo</div><h2 style="font-family:Georgia,serif;font-weight:500">Uma ideia, três cenas.</h2></div><button class="btn" onclick="toast(\'Nova cena criada.\')">＋ Nova cena</button></div><div class="scene-row"><div class="scene"><div class="scene-art">01</div><p><strong>Abertura</strong><br>Apresentar o problema antes da solução.</p></div><div class="scene"><div class="scene-art">02</div><p><strong>Descoberta</strong><br>Mostrar observação e formulação de hipóteses.</p></div><div class="scene"><div class="scene-art">03</div><p><strong>Aplicação</strong><br>Conectar hipótese a um experimento.</p></div></div></div>';
+  }else{
+    area.innerHTML='<div class="panel-pad"><div class="eyebrow">Revisão do capítulo</div><h2 style="font-family:Georgia,serif;font-weight:500;margin-top:10px">Consistência antes da publicação.</h2><div class="recommendation"><strong>✓ Objetivo de aprendizagem</strong><p>O objetivo está presente e alinhado ao conteúdo.</p><span class="pill green">Atendido</span></div><div class="recommendation"><strong>! Evidências e referências</strong><p>Verifique se os trechos citados sustentam as afirmações principais.</p><span class="pill amber">Revisar</span></div><div class="recommendation"><strong>✓ Atividade prática</strong><p>Há uma atividade associada às competências do capítulo.</p><span class="pill green">Atendido</span></div><button class="btn primary" style="margin-top:20px" onclick="toast(\'Revisão iniciada.\')">Executar nova revisão</button></div>';
+  }
+}
+const studioContentDefault=document.getElementById('studioContent').innerHTML;
+document.getElementById('studioContent').dataset.content=studioContentDefault;
+document.getElementById('globalSearch').addEventListener('keydown',e=>{if(e.key==='Enter'){go('research');toast('Busca demonstrativa: '+e.target.value)}});
+</script>
+</body>
+</html>

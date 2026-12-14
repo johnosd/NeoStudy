@@ -1,0 +1,11 @@
+# Validação — 2026-12-02
+- node --test --test-reporter=tap tests/cursos/*.test.cjs tests/contracts/*.test.cjs tests/painel/*.test.cjs 123456789asd-Foward-Engineer/scripts/linkedin/coletar.test.cjs: **65/65** aprovados; saída em final-tests.tap.
+- Travas 001, 002 e 003: LOCK OK, cinco contratos cada, arquivos antigos não alterados.
+- node scripts/test-painel-browser.cjs: cadastro, upload, reabertura, conservação de pendência, igualdade de bytes, guia e busca vazia em fixture isolada; leitura real dos20 programas, DSA, IIITB e download de PDF. Desktop1440 e celular390, sem overflow global, sem pageerrors. browser.json.
+- node scripts/validate-painel-data.cjs: **190/190** materiais atuais e **119/119** históricos íntegros, revisão atual162 preservada, nenhum exemplo inserido na coleção real. real-data.json.
+- node --check: service.cjs, server.cjs, scripts/painel.cjs e web/painel/app.js aprovados.
+- Detector visual executado uma vez: corrigidos metadados11px para12px e superfície para cinza-esverdeada. Inspeção desktop/celular realizada; leitor limitado no celular para ementa longa não dominar a página.
+- Nenhuma integração externa de coleta alterada, nenhum formulário externo submetido, nenhum deploy.
+- Sem ferramentas de build, lint ou tipos na raiz; ausência declarada, sem comandos fictícios.
+- Limitação: upload não interpreta nem verifica conteúdo; permanece aguardando conferência curricular posterior.
+- Revisão independente: achado de recuperação inicial corrigido e três cenários novos E2E verdes; veredito da correção resolved/ship. visual-review.md.

@@ -1,0 +1,13 @@
+{
+  "referenceIds": [
+    "dsa"
+  ],
+  "sources": [
+    {
+      "mode": "http",
+      "timeoutMs": 20000,
+      "url": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "referenceId": "dsa"
+    }
+  ]
+}

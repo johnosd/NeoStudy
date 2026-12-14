@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "runner": "node:test",
+  "count": 5,
+  "files": [
+    {
+      "path": "tests/contracts/001-pesquisa-cursos-referencia.test.cjs",
+      "sha256": "0f2ab50faf2870bc99ec7bcf2d9119dc3db3639b243aa2b72569599d6e6d5605"
+    }
+  ]
+}

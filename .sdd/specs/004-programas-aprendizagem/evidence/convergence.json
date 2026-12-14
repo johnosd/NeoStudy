@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "feature": "004-programas-aprendizagem",
+  "findings": [],
+  "tasks": "8/8",
+  "tests": {
+    "passed": 82,
+    "failed": 0,
+    "locks": [
+      "001",
+      "002",
+      "003",
+      "004"
+    ],
+    "browserFixture": "passed",
+    "previousWorkspaceBrowser": "passed",
+    "realReadOnlyUI": "passed"
+  },
+  "realResearch": {
+    "provider": "Codex CLI 0.173.0 connected ChatGPT, explicitly authorized",
+    "queries": 4,
+    "sourceUrls": 7,
+    "evidence": "real-query-review.json",
+    "scope": "isolated verification project, not main user programs",
+    "note": "Initial credential-store issue corrected using existing auto setting; no token inspection/copy"
+  },
+  "preservation": {
+    "currentMaterials": 190,
+    "historicalMaterials": 119,
+    "currentRevision": 162
+  },
+  "requirements": {
+    "FR-001": "createLearningProgram preserves natural-language prompt and creates GUID project",
+    "FR-002": "worker + createCodexSearch + observed web_search proof",
+    "FR-003": "queued/running/completed/no_results/failed/interrupted plus frontend labels",
+    "FR-004": "listProjects learning descriptor; no legacy migration",
+    "FR-005": "research-panel request, observed queries, limits, history and references",
+    "FR-006": "SHA256 JSONL original; URLs validated against search; references not_evaluated",
+    "FR-007": "requestId replay, write locks, single worker, active-run guard",
+    "FR-008": "recoverResearch and live-owner guard; retry retains run history",
+    "FR-009": "003 regression E2E; references, manual inclusion/upload and GUID deep links preserved"
+  },
+  "visualReview": "two corrections resolved/ship; docs extracted without redesign",
+  "limitations": [
+    "Initial search lists references, without automatic syllabus collection",
+    "Headless Chromium desktop/mobile; no physical device or screen-reader audit",
+    "Uses connected local Codex account limits; no deployment or alternate paid provider"
+  ]
+}

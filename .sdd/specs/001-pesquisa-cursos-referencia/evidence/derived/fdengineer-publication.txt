@@ -1,0 +1,293 @@
+Forward Deployed Engineer course programSkip to main contentfdengineer.orgProgramCompetenciesPrinciplesSources and rightsFAQDemo accessSign in
+EN
+RU
+UK
+How to sign in
+Sign-in is available for email addresses registered on the platform.
+Click “Sign in” and enter your registered email.
+We will send a message with a one-time code to that address.
+Enter the code from the message to open your dashboard.
+The one-time code is valid for a limited time. After you sign in, the session on this device lasts up to 30 days. If no message arrives within a few minutes, check your spam folder and make sure the email is correct.
+Forward Deployed Engineer course program
+27 sections from your first tasks with AI to the final project.
+What do you need to know to start?
+The course starts with the fundamentals of working with AI and gradually moves on to code, APIs, and building solutions. No prior experience with programming or AI is required.
+You will need to be ready to work through examples, complete practical assignments, and return to topics you have not understood. If talking to AI has already sparked your interest, that is a good reason to start, but not a requirement.
+01Fundamentals of working with AI. Setting initial tasks and checking AI model responses.
+Goal: Setting initial tasks and checking AI model responses.
+Topics
+The path from request to action
+Where the model's assumption ends and the responsibility of the system and the person begins
+How to run your first safe experiment with a model
+How do you prepare data and restrict access before your first AI experiment?
+How to read the path of a simple AI request
+What changes in the system between runs, and where does data pass to another owner?
+When should an AI experiment stop, and who should receive the decision?
+Why model responses differ and what their appearance cannot tell you
+At which stage of the end-to-end path did the failure occur?
+How text becomes a probabilistic continuation
+02Preparing to program. Reading and running simple code.
+Goal: Reading and running simple code.
+Topics
+How an expression becomes a value
+How a program chooses and repeats steps
+How to transform a collection of records
+How a function receives data and returns a result
+How to read a failure from an exception and a stack trace (traceback)
+03Technical fundamentals. Working with code, an API, and a development environment.
+Goal: Working with code, an API, and a development environment.
+Topics
+How to reproduce a run of an unfamiliar project
+How to validate a record from a CSV or JSON file before passing it on
+Your first authenticated API request without leaking a secret
+How to read a SQL schema and retrieve the right rows safely
+Where the transaction boundary of a change lies
+How to reproduce the runtime environment and configuration
+How to make a small, verifiable change with Git
+Trace a small Python module from input to result
+How to reproduce, change, and roll back a small visual flow
+How to prove behavior and obtain a diagnostic signal
+How to release a change in a sandbox and roll it back
+How to choose a model for a measured task and budget
+How to fit inputs and a response into the context window
+What a model card claims and what it does not prove
+04Organizing work with AI. Defining a task, preparing materials, and conducting a work session with an AI assistant.
+Goal: Defining a task, preparing materials, and conducting a work session with an AI assistant.
+Topics
+How to set up a safe workspace for working with AI
+What should be stored as a project rule, and what should be provided to the current session?
+When to end a dead-end session and what to save outside the chat
+How to turn a vague task into acceptance criteria
+How to analyze a document or transcript with AI without accepting invented content
+How to create an artificial example without presenting it as data about real customers
+05Instructions and context. Defining a task for an AI agent.
+Goal: Defining a task for an AI agent.
+Topics
+Which instruction takes priority, and what cannot be trusted?
+How to obtain and validate a structured response
+When examples or decomposition help
+What should fit into a limited context budget?
+How to change a model instruction without hidden regressions
+06Development with AI. From a task for an AI agent to verified application code.
+Goal: From a task for an AI agent to verified application code.
+Topics
+How to understand an unfamiliar system with AI without trusting fabrications
+How to get a bounded, explainable change
+How to debug from reproduction rather than model advice
+Which AI-generated tests actually falsify a solution
+How to review an AI-proposed code change before accepting it
+How to hand off a change without fabricated documentation
+07Working effectively with AI. Choosing tools, evaluating their benefits, and developing your own professional skills.
+Goal: Choosing tools, evaluating their benefits, and developing your own professional skills.
+Topics
+Did AI Help with This Task?
+How to Choose and Reconsider AI Tools for Your Task
+How to Retain Understanding When Working with AI
+How to Turn a Work Difficulty into a Learning Goal
+How to Set Up a Minimal Experiment and Fairly Compare a New Method with the Current One
+Adopt, Defer, or Reject a New Technique
+08Agreeing on the result with the client. Defining solution requirements and acceptance criteria.
+Goal: Defining solution requirements and acceptance criteria.
+Topics
+How to Separate the Problem from the Request to “Add AI”
+Whose decision should change, and who will it affect?
+How Do You Describe a Useful Change in Advance?
+The cost of errors and delays: choosing a workable trade-off
+What Goes into the Agreed Problem Statement
+09Investigating the client's task. Studying the business process, user needs, and technical and organizational constraints.
+Goal: Studying the business process, user needs, and technical and organizational constraints.
+Topics
+How to Observe Actual Work
+How to Analyze the Most Recent Real Case?
+Where Does the Process Wait, Hand Off, and Rework?
+Where Does the Request Decision Get Its Information?
+What Checks Do Employees Perform Beyond the Instructions?
+How to Choose the First Narrow Process Section?
+How to Measure the Process's Initial State on a Small Sample
+When an Experiment Is Still Justified
+Which Constraints in the Client's Environment Will Change the Solution?
+10Evaluating whether AI is appropriate. Identifying tasks where its use is unjustified.
+Goal: Identifying tasks where its use is unjustified.
+Topics
+How to compare AI with keeping the process unchanged and with simpler changes
+How the type of uncertainty determines the solution class
+Which process steps can be entrusted to an AI model, and where an exact rule or a person is needed
+How to prioritize hypotheses without false precision
+What will a quick manual experiment with a model show?
+Who the decision may make worse off
+How a person challenges and corrects a system decision
+How to limit the consequences of failure?
+What experiment can disprove the hypothesis?
+How to make and record a decision based on experiment results
+11Data and knowledge. Preparing reliable information for an AI solution.
+Goal: Preparing reliable information for an AI solution.
+Topics
+What data enters and leaves the narrow process section
+Where Did the Value of an Important Field Come From, and Has Its Meaning Changed?
+Permissible Data: Purpose, Minimization, and Re-identification Risk
+How to Grant and Then Revoke Access to All Data Copies
+Does the Sample Cover Important Cases?
+Data Profile Before Building: Defects, Denominators, and Systematic Missingness
+Rules for Using the Knowledge Base: From a Retrieved Chunk to a Permissible Answer
+Can We Start Building with This Data?
+12Data and integrations. Preparing data and exchanging it between systems.
+Goal: Preparing data and exchanging it between systems.
+Topics
+How to read an external API reliably
+How to safely retry a request that creates something
+How a database prevents two payments from being recorded for one order
+How ETL/ELT detects bad data
+How to Carry Out a Correction or Deletion Along the Data Lineage
+How a consumer handles delay, duplication, and out-of-order delivery
+Which System Is the Source of Truth When Data Conflicts
+13Solution design. Dividing actions between a person and the system.
+Goal: Dividing actions between a person and the system.
+Topics
+What Role Should AI Play in the Process?
+Which components should remain deterministic, and how should they be connected by contracts?
+What context is needed for the solution?
+What does a verifiable component output look like?
+Where a person must review, confirm, or prohibit an action
+What should you show a person so they can act responsibly?
+What does the system do when it does not know or breaks?
+How to choose a reliability measure based on the failure mechanism
+How to choose the simplest AI service design: one model call, document search, a predefined sequence of steps, or an agent
+Can the AI model be allowed to act in the production system? A check before development begins
+14Knowledge search. Preparing AI-assisted answers to user questions based on documents and data.
+Goal: Preparing AI-assisted answers to user questions based on documents and data.
+Topics
+Useful and false proximity in vector search
+How chunking affects retrieval and citation
+How to structure an index for filtering and versions
+How to avoid returning a prohibited chunk
+Which retrieval stage corrects a specific miss?
+How to separate retrieval quality from answer quality
+When a retrieval system must refuse to answer
+How data loading keeps knowledge fresh
+Rebuilding an index: how to prove completeness and preserve provenance
+How to resolve source conflicts in retrieval
+15Agents and tools. Performing work tasks with AI.
+Goal: Performing work tasks with AI.
+Topics
+Do You Need a Predefined Workflow or an Agent Loop?
+What Is Included in a Verifiable Tool Contract
+How to Verify That a Checkpoint Is Sufficient to Continue a Task
+How to Limit an Agent Loop and Hand Off an Unfinished Task to a Human
+How to Constrain an Agent's Execution Environment
+How to Evaluate a Multistep Agent Run
+How to Stop a Looping Run and Hand It Off to a Human
+16End-to-end prototype. Building a system that carries out a work scenario from receiving data to producing a result.
+Goal: Building a system that carries out a work scenario from receiving data to producing a result.
+Topics
+What One Question the Prototype Should Test
+How to Make a Verifiable Model Call and Stop on an Incompatible Schema
+One Object from the Call to the Saved Record
+How to Link Behavior to an Instruction, Version, and Examples
+How to Return a Response with Verifiable Provenance
+How to Allow the Model One Safe Action
+What State Must Be Stored Between Steps
+How to Safely Retry an Action with a Side Effect
+How to Prove That a Run in the Staging Environment Does Not Depend on a Hidden Manual Step
+How to Use the Log to Reconstruct the Full Path of One Support Request — Without Personal Data or Secrets
+How to Use the Event Log to Reconstruct What an AI Agent Did in a Single Run
+17AI solution quality. Criteria, evaluation examples, and assessment of results.
+Goal: Criteria, evaluation examples, and assessment of results.
+Topics
+What Is Actually Breaking in the Observed Traces?
+What Does “Good” Mean for This Solution?
+Does the Current Version Meet the Preliminary Criteria on a Small Sample?
+Which Cases Should Be Included in an Evaluation Set?
+How Can You Evaluate an Outcome Reproducibly?
+Where Does Automated Evaluation Agree with Humans, and Is the Agent’s Outcome Stable?
+18Safety and limits of an AI solution. Checking dangerous actions, failures, and overload.
+Goal: Checking dangerous actions, failures, and overload.
+Topics
+Is the boundary between instructions and data protected?
+Is the real-world action boundary protected?
+How to verify an external dependency and hand off the residual risk to the decision owner
+Where does the solution’s measured limit lie, and what happens under overload
+19Model adaptation and multimodality. Configuring AI for a task and working with different types of data.
+Goal: Configuring AI for a task and working with different types of data.
+Topics
+Instruction, retrieval, fine-tuning, or changing the task: how to choose based on errors
+Is the Dataset Ready for Adaptation and Fair Evaluation?
+Did adaptation improve the desired behavior?
+Is the multimodal pipeline reliable as a whole?
+20Application architecture and release. Designing, running, and updating a system.
+Goal: Designing, running, and updating a system.
+Topics
+Which architecture meets the requirements
+How do you package a service so that it runs identically on any computer?
+What should block a bad build?
+How do you release a new version so that it can be rolled back?
+Where do the trust boundaries of the network, identity, and client organizations run?
+Which safeguard does this failure mode need?
+How do you eliminate a speed or cost bottleneck?
+21Rationale for deployment. Assessing benefits, costs, and the solution's readiness to run.
+Goal: Assessing benefits, costs, and the solution's readiness to run.
+Topics
+How do you know that the improvement came from the AI assistant rather than from other changes in the work?
+What is the total cost per unit of output?
+Does the solution withstand the criteria and failures?
+What does the decision owner need to be told?
+How to verify shared understanding of a requirement and a disagreement
+How to turn a substantive disagreement into a decision or an honest pause
+22Deploying the solution. Running it in a business process and preparing users.
+Goal: Running it in a business process and preparing users.
+Topics
+How work changes after launch
+How to turn user feedback into a design change
+How to calibrate user trust
+Who is responsible and where to escalate
+How do you expand impact reversibly?
+Can you approve launching the assistant for this group of operators right now?
+How to connect the provider’s responsibility with the internal owner and the decision cadence
+Where an operator will get help and report a problem with the AI assistant
+How do you see adoption and hidden bypass?
+23Operating the solution. Monitoring its operation, resolving failures, and introducing improvements.
+Goal: Monitoring its operation, resolving failures, and introducing improvements.
+Topics
+How do you define an SLO in terms of the user outcome?
+Which signals will show service health?
+What exactly is drifting?
+How to handle an incident with an AI service: from limiting impact to review
+How to safely change a solution component
+Do the economics still hold after launch?
+How does an operational signal become a new experiment?
+24Enterprise AI solutions. Selecting providers and controlling high-risk tasks.
+Goal: Selecting providers and controlling high-risk tasks.
+Topics
+Which is more cost-effective and more manageable: build, buy, or replace?
+How to make a decision about enterprise knowledge search
+How to migrate without losing control
+What gets strengthened for a high-risk decision
+How to prove a safe exit from a service
+25Reusing solutions. Applying accumulated experience to new tasks.
+Goal: Applying accumulated experience to new tasks.
+Topics
+What in a successful case can be repeated safely
+How to manage a portfolio by evidence stage
+What should be centralized, and what should remain local?
+How to distribute the work of a small AI team?
+How to develop people through verifiable work outcomes
+Which initiatives to scale, not expand until supporting evidence is available, change, or close
+How to close an AI solution without a responsibility gap
+26Tool workshops. Performing practical tasks with specific technologies.
+Goal: Performing practical tasks with specific technologies.
+Topics
+How to record a baseline in the browser
+How to compare versions in a table
+How to build a predefined workflow in a visual builder with human confirmation
+One API call with a controlled failure
+Document search and the model’s answer: where exactly the error is
+One model action in an isolated environment
+How to notice that a new version has started working worse: cost, traces, and alerting
+How do you simulate progressive delivery and rollback?
+27Final project
+Goal: After 192 lectures, you choose and complete exactly one of the five final project options.
+Final project options
+Enterprise Knowledge Assistant
+Spend analytics
+Verifiable answer from official sources
+Employee working memory
+Traceable Excel report

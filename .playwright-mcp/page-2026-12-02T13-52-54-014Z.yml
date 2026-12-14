@@ -1,0 +1,487 @@
+- generic [active] [ref=e1]:
+  - link "Pular para conteúdo principal" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - navigation "Principal" [ref=e4]:
+      - link "LinkedIn" [ref=e5] [cursor=pointer]:
+        - /url: /?trk=public_jobs_nav-header-logo
+      - generic [ref=e8]:
+        - 'button "Forward Deployed Engineer | FDE Nation em: Marília, SP Expandir pesquisa" [ref=e9]':
+          - generic [ref=e11]: "Forward Deployed Engineer | FDE Nation em: Marília, SP"
+          - generic [ref=e12]: Expandir pesquisa
+        - status [ref=e13]
+      - generic [ref=e14]:
+        - link "Entrar" [ref=e15] [cursor=pointer]:
+          - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&fromSignIn=true&session_redirect=https%3A%2F%2Fbr.linkedin.com%2Fjobs%2Fview%2Fforward-deployed-engineer-fde-nation-at-getnet-4494885901&trk=public_jobs_nav-header-signin
+        - link "Cadastre-se agora" [ref=e16] [cursor=pointer]:
+          - /url: https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fbr.linkedin.com%2Fjobs%2Fview%2Fforward-deployed-engineer-fde-nation-at-getnet-4494885901&trk=public_jobs_nav-header-join
+  - main [ref=e17]:
+    - generic [ref=e19]:
+      - generic [ref=e21]:
+        - link [ref=e22] [cursor=pointer]:
+          - /url: https://es.linkedin.com/company/getnetworld?trk=public_jobs_topcard_logo
+          - img "Getnet" [ref=e23]
+        - generic [ref=e25]:
+          - heading "Forward Deployed Engineer | FDE Nation" [level=1] [ref=e26]
+          - heading "Getnet · São Paulo, SP Há 15 horas · 26 candidaturas Veja quem a Getnet contratou para este cargo" [level=4] [ref=e27]:
+            - generic [ref=e28]:
+              - link "Getnet" [ref=e30] [cursor=pointer]:
+                - /url: https://es.linkedin.com/company/getnetworld?trk=public_jobs_topcard-org-name
+              - text: · São Paulo, SP
+            - generic [ref=e31]: Há 15 horas · 26 candidaturas
+            - link [ref=e32] [cursor=pointer]:
+              - /url: https://www.linkedin.com/login?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D76159171%26title%3DEngenheiro%2Bde%2Bsoftware&emailAddress=&fromSignIn=&trk=public_jobs_see-who-was-hired_people-search-link_face-pile-cta
+              - paragraph [ref=e35]: Veja quem a Getnet contratou para este cargo
+          - generic [ref=e36]:
+            - button "Candidatar-se" [ref=e37] [cursor=pointer]
+            - button "Salvar" [ref=e38] [cursor=pointer]
+        - button "Abrir menu" [ref=e41] [cursor=pointer]
+        - generic [ref=e43]:
+          - heading "Use a IA para avaliar a adequação do seu perfil" [level=3] [ref=e44]
+          - paragraph [ref=e45]: Receba aconselhamentos alimentados por IA sobre esta vaga e mais recursos exclusivos.
+          - generic [ref=e46]:
+            - button "Aconselhamento alimentado por IA" [ref=e47] [cursor=pointer]
+            - button "Meu perfil é adequado para esta vaga?" [ref=e49] [cursor=pointer]
+            - button "Personalize meu currículo" [ref=e52] [cursor=pointer]
+      - generic [ref=e55]:
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - paragraph [ref=e59]: Enviar mensagem direta ao anunciante da vaga na Getnet
+            - generic [ref=e60]:
+              - link "Stéfany Morais" [ref=e61] [cursor=pointer]:
+                - /url: https://br.linkedin.com/in/st%C3%A9fany-morais-74a816b4
+              - img "Clique aqui para ver o perfil de Stéfany Morais" [ref=e63]
+              - heading "Stéfany Morais" [level=3] [ref=e65]
+              - link "Enviar mensagem a Stéfany Morais" [ref=e67] [cursor=pointer]:
+                - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&session_redirect=https%3A%2F%2Fbr.linkedin.com%2Fin%2Fst%25C3%25A9fany-morais-74a816b4&trk=public_jobs_message-the-recruiter-cta
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - paragraph [ref=e71]:
+                - strong [ref=e72]: You're not here to maintain what already exists. You're here to build what's next.
+              - paragraph [ref=e73]:
+                - text: Getnet is expanding its
+                - strong [ref=e74]: AI Engineering team
+                - text: and looking for professionals with a
+                - strong [ref=e75]: builder, hands-on, and entrepreneurial mindset
+                - text: who thrive on solving complex problems, challenging the status quo, and turning artificial intelligence into real-world solutions.
+              - paragraph [ref=e76]:
+                - strong [ref=e77]: Real problems. Real engineering. AI in action.
+              - paragraph [ref=e78]
+              - paragraph [ref=e79]:
+                - strong [ref=e80]: THE OPPORTUNITY
+              - paragraph [ref=e81]:
+                - text: As a
+                - strong [ref=e82]: Forward Deployed Engineer (FDE)
+                - text: ", you'll join Getnet's internal AI Engineering team, working on missions across different business areas to develop solutions powered by"
+                - strong [ref=e83]: AI agents, automation, and software engineering
+                - text: .
+              - paragraph [ref=e84]: You'll have the autonomy to take ownership from understanding the problem to designing the architecture, building, and delivering the solution.
+              - paragraph [ref=e85]: Expect real challenges, complex systems, and the opportunity to make an impact at a global payments company.
+              - paragraph [ref=e86]:
+                - strong [ref=e87]: Less hype. More building.
+              - paragraph [ref=e88]
+              - paragraph [ref=e89]:
+                - strong [ref=e90]: WHAT WE'RE LOOKING FOR
+              - paragraph [ref=e91]: "We're looking for professionals with:"
+              - list [ref=e92]:
+                - listitem [ref=e93]:
+                  - strong [ref=e94]: "High Agency & Ownership:"
+                  - text: Initiative, autonomy, and accountability for outcomes, not just code.
+                - listitem [ref=e95]:
+                  - strong [ref=e96]: "Builder Mindset:"
+                  - text: A passion for hands-on development, experimentation, and turning ideas into working solutions.
+                - listitem [ref=e97]:
+                  - strong [ref=e98]: "Learning Velocity:"
+                  - text: Curiosity, fast learning, and adaptability.
+                - listitem [ref=e99]:
+                  - strong [ref=e100]: "Transformation Mindset:"
+                  - text: A drive to challenge the status quo, rethink existing processes, and find better ways of working.
+                - listitem [ref=e101]:
+                  - strong [ref=e102]: "Pragmatism & Resilience:"
+                  - text: The ability to navigate challenges, constraints, and organizational complexity while staying focused on delivery.
+              - paragraph [ref=e103]:
+                - strong [ref=e104]: "Technical foundation:"
+                - text: Software Engineering, Python, Backend Development, APIs, System Architecture, Data, and Cloud.
+              - paragraph [ref=e105]:
+                - text: Hands-on experience with
+                - strong [ref=e106]: LLMs, RAG, AI Agents, and Multi-Agent Systems
+                - text: is especially valued.
+              - paragraph [ref=e107]:
+                - strong [ref=e108]: Your background may vary. Your ability to build must stand out.
+              - paragraph [ref=e109]
+              - paragraph [ref=e110]
+              - paragraph [ref=e111]:
+                - strong [ref=e112]: 📍 São Paulo or Porto Alegre, Brazil | Mexico City, Mexico | Hybrid
+              - paragraph [ref=e113]:
+                - strong [ref=e114]: THE SELECTION PROCESS
+              - paragraph [ref=e115]:
+                - text: We want to understand
+                - strong [ref=e116]: how you think, what you've built, and how you solve problems
+                - text: .
+              - paragraph [ref=e117]:
+                - text: Our process includes an initial application review, a
+                - strong [ref=e118]: hands-on technical challenge
+                - text: ", and conversations with our"
+                - strong [ref=e119]: Talent Acquisition and AI Engineering teams
+                - text: .
+              - paragraph [ref=e120]:
+                - strong [ref=e121]: Less theory. More building.
+              - paragraph [ref=e122]
+              - paragraph [ref=e123]:
+                - strong [ref=e124]: HAVE YOU TURNED AI INTO CODE, A PRODUCT, OR A REAL-WORLD SOLUTION?
+              - paragraph [ref=e125]:
+                - strong [ref=e126]: We want to hear from you!
+              - paragraph [ref=e127]: It could be a professional project, a personal initiative, or something you built simply to solve a problem.
+              - paragraph [ref=e128]
+              - paragraph [ref=e129]:
+                - strong [ref=e130]: Show us what you can build. 🚀
+              - paragraph [ref=e131]:
+                - strong [ref=e132]: Build what's next. Build it with us.
+            - button "Show more" [ref=e133] [cursor=pointer]
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - heading "Nível de experiência" [level=3] [ref=e137]
+              - text: Não aplicável
+            - listitem [ref=e138]:
+              - heading "Tipo de emprego" [level=3] [ref=e139]
+              - text: Tempo integral
+            - listitem [ref=e140]:
+              - heading "Setores" [level=3] [ref=e141]
+              - text: Atividades dos serviços de tecnologia da informação e Atividades de serviços financeiros
+        - generic [ref=e146]:
+          - paragraph [ref=e147]: As indicações dobram suas chances de conseguir uma entrevista na Getnet
+          - link "Veja quem você conhece" [ref=e148] [cursor=pointer]:
+            - /url: https://www.linkedin.com/login?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Fsearch%2Fresults%2Fpeople%2F%3FfacetCurrentCompany%3D76159171&emailAddress=&fromSignIn=&trk=public_jobs_find-a-referral-cta
+      - generic [ref=e151]:
+        - paragraph [ref=e152]:
+          - text: "Receba alertas de novas vagas de Engenheiro de software em:"
+          - strong [ref=e153]: São Paulo, SP
+          - text: .
+        - link "Entre para criar um alerta de vaga" [ref=e154] [cursor=pointer]:
+          - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&session_redirect=https%3A%2F%2Fbr.linkedin.com%2Fjobs%2Fview%2Fforward-deployed-engineer-fde-nation-at-getnet-4494885901&trk=public_jobs_job-alert-guest-redirect-cta
+      - navigation "Breadcrumb" [ref=e155]:
+        - list [ref=e156]:
+          - listitem [ref=e157]:
+            - link "Vagas" [ref=e158] [cursor=pointer]:
+              - /url: https://br.linkedin.com/jobs/
+            - text: /
+          - listitem [ref=e159]:
+            - link "Vagas de Desenvolvimento web" [ref=e160] [cursor=pointer]:
+              - /url: https://br.linkedin.com/jobs/desenvolvimento-web-vagas
+            - text: /
+          - listitem [ref=e161]:
+            - generic [ref=e162]: Forward Deployed Engineer | FDE Nation
+      - generic [ref=e163]:
+        - heading "Vagas semelhantes" [level=2] [ref=e164]
+        - generic [ref=e166]:
+          - list [ref=e167]:
+            - listitem [ref=e168]:
+              - generic [ref=e169]:
+                - link "Forward Deployed Engineer (São Paulo)" [ref=e170] [cursor=pointer]:
+                  - /url: https://br.linkedin.com/jobs/view/forward-deployed-engineer-s%C3%A3o-paulo-at-crewai-4494424075?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=SgQy8rk8Oi5yohZhqmPg%2FQ%3D%3D
+                - generic [ref=e172]:
+                  - heading "Forward Deployed Engineer (São Paulo)" [level=3] [ref=e173]
+                  - heading [level=4] [ref=e174]:
+                    - link "CrewAI" [ref=e175] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/crewai-inc?trk=public_jobs_similar-jobs_main-jobs-card-subtitle
+                  - generic [ref=e176]:
+                    - generic [ref=e177]: São Paulo, SP
+                    - time [ref=e178]: Há 1 semana
+            - listitem [ref=e179]:
+              - generic [ref=e180]:
+                - link "(1608) Forward Deployed Engineer" [ref=e181] [cursor=pointer]:
+                  - /url: https://br.linkedin.com/jobs/view/1608-forward-deployed-engineer-at-nortal-4487006575?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=GOVrXU9CRRKw02wZPYkXQg%3D%3D
+                - generic [ref=e183]:
+                  - heading "(1608) Forward Deployed Engineer" [level=3] [ref=e184]
+                  - heading [level=4] [ref=e185]:
+                    - link "Nortal" [ref=e186] [cursor=pointer]:
+                      - /url: https://ee.linkedin.com/company/nortal?trk=public_jobs_similar-jobs_main-jobs-card-subtitle
+                  - generic [ref=e187]:
+                    - generic [ref=e188]: São Paulo, SP
+                    - time [ref=e189]: Há 1 semana
+            - listitem [ref=e190]:
+              - generic [ref=e191]:
+                - link "Forward Deployed Engineer" [ref=e192] [cursor=pointer]:
+                  - /url: https://br.linkedin.com/jobs/view/forward-deployed-engineer-at-salesforce-4429743495?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=XuKvUss9eRyR%2F5coREqiTw%3D%3D
+                - generic [ref=e194]:
+                  - heading "Forward Deployed Engineer" [level=3] [ref=e195]
+                  - heading [level=4] [ref=e196]:
+                    - link "Salesforce" [ref=e197] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/salesforce?trk=public_jobs_similar-jobs_main-jobs-card-subtitle
+                  - generic [ref=e198]:
+                    - generic [ref=e199]: São Paulo, SP
+                    - time [ref=e200]: Há 1 dia
+            - listitem [ref=e201]:
+              - generic [ref=e202]:
+                - link "Forward Deployed Engineer" [ref=e203] [cursor=pointer]:
+                  - /url: https://br.linkedin.com/jobs/view/forward-deployed-engineer-at-telepatia-4484899865?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=gLIYyoyqbcU6JBhis1SZQA%3D%3D
+                - generic [ref=e205]:
+                  - heading "Forward Deployed Engineer" [level=3] [ref=e206]
+                  - heading [level=4] [ref=e207]:
+                    - link "Telepatia" [ref=e208] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/telepatia-ai?trk=public_jobs_similar-jobs_main-jobs-card-subtitle
+                  - generic [ref=e209]:
+                    - generic [ref=e210]: São Paulo, SP
+                    - time [ref=e211]: Há 1 mês
+            - listitem [ref=e212]:
+              - generic [ref=e213]:
+                - link "Forward Deployed Engineer - LATAM" [ref=e214] [cursor=pointer]:
+                  - /url: https://br.linkedin.com/jobs/view/forward-deployed-engineer-latam-at-cognition-4444281318?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=%2Bhflyllmn8eYEWVq9jXlPw%3D%3D
+                - generic [ref=e216]:
+                  - heading "Forward Deployed Engineer - LATAM" [level=3] [ref=e217]
+                  - heading [level=4] [ref=e218]:
+                    - link "Cognition" [ref=e219] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/cognition-ai-labs?trk=public_jobs_similar-jobs_main-jobs-card-subtitle
+                  - generic [ref=e220]:
+                    - generic [ref=e221]: São Paulo, SP
+                    - time [ref=e222]: Há 3 dias
+            - listitem [ref=e223]:
+              - generic [ref=e224]:
+                - link "Forward Deployed Engineer, AWS Forward Deployed Engineering" [ref=e225] [cursor=pointer]:
+                  - /url: https://br.linkedin.com/jobs/view/forward-deployed-engineer-aws-forward-deployed-engineering-at-amazon-web-services-aws-4496392832?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=7efuf2pA8hUHo06UO7ggpg%3D%3D
+                - generic [ref=e227]:
+                  - heading "Forward Deployed Engineer, AWS Forward Deployed Engineering" [level=3] [ref=e228]
+                  - heading [level=4] [ref=e229]:
+                    - link "Amazon Web Services (AWS)" [ref=e230] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/amazon-web-services?trk=public_jobs_similar-jobs_main-jobs-card-subtitle
+                  - generic [ref=e231]:
+                    - generic [ref=e232]: São Paulo e Região
+                    - time [ref=e233]: Há 1 dia
+          - button "Exibir mais vagas como essa" [ref=e234] [cursor=pointer]
+    - generic [ref=e236]:
+      - generic [ref=e237]:
+        - heading "As pessoas também visualizaram" [level=2] [ref=e238]
+        - list [ref=e240]:
+          - listitem [ref=e241]:
+            - generic [ref=e242]:
+              - link "Senior Forward Deployed Engineer — Data Engineering & AI" [ref=e243] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/senior-forward-deployed-engineer-%E2%80%94-data-engineering-ai-at-oowlish-4494161900?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=mM3snVH%2B08BeP2ga9i6dlg%3D%3D
+              - generic [ref=e245]:
+                - heading "Senior Forward Deployed Engineer — Data Engineering & AI" [level=3] [ref=e246]
+                - paragraph [ref=e247]:
+                  - link "Oowlish" [ref=e248] [cursor=pointer]:
+                    - /url: https://br.linkedin.com/company/oowlish?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e249]:
+                  - generic [ref=e250]: São Paulo, SP
+                  - time [ref=e251]: Há 1 semana
+          - listitem [ref=e252]:
+            - generic [ref=e253]:
+              - link "Forward Deployed Consultant" [ref=e254] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/forward-deployed-consultant-at-monday-com-4488889433?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=DrKi8enf%2FyOXeUgqd9XHQg%3D%3D
+              - generic [ref=e256]:
+                - heading "Forward Deployed Consultant" [level=3] [ref=e257]
+                - paragraph [ref=e258]:
+                  - link "monday.com" [ref=e259] [cursor=pointer]:
+                    - /url: https://il.linkedin.com/company/mondaydotcom?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e260]:
+                  - generic [ref=e261]: São Paulo, SP
+                  - time [ref=e262]: Há 1 dia
+          - listitem [ref=e263]:
+            - generic [ref=e264]:
+              - link "Agent Deployment Engineer - Spanish & Portuguese Speaking" [ref=e265] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/agent-deployment-engineer-spanish-portuguese-speaking-at-decagon-4492273572?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=6HUtE5ftEFpTUZh7D3BbYg%3D%3D
+              - generic [ref=e267]:
+                - heading "Agent Deployment Engineer - Spanish & Portuguese Speaking" [level=3] [ref=e268]
+                - paragraph [ref=e269]:
+                  - link "Decagon" [ref=e270] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/decagon-ai?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e271]:
+                  - generic [ref=e272]: São Paulo, SP
+                  - time [ref=e273]: Há 1 semana
+          - listitem [ref=e274]:
+            - generic [ref=e275]:
+              - link "Solutions Engineer — Brazil (Remote)" [ref=e276] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/solutions-engineer-%E2%80%94-brazil-remote-at-talkpush-4437376031?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=8AMhe1Ac%2F628d5eFLvSaDg%3D%3D
+              - generic [ref=e278]:
+                - heading "Solutions Engineer — Brazil (Remote)" [level=3] [ref=e279]
+                - paragraph [ref=e280]:
+                  - link "Talkpush" [ref=e281] [cursor=pointer]:
+                    - /url: https://ie.linkedin.com/company/talkpush?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e282]:
+                  - generic [ref=e283]: São Paulo, SP
+                  - time [ref=e284]: Há 4 meses
+          - listitem [ref=e285]:
+            - generic [ref=e286]:
+              - link "Solutions Engineer (Engenheiro(a) de Soluções) - SPO, Brasil [Remote]" [ref=e287] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/solutions-engineer-engenheiro-a-de-solu%C3%A7%C3%B5es-spo-brasil-remote-at-clara-4465910845?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=ShQRbdNrZvBqoBP1kA6m%2Bg%3D%3D
+              - generic [ref=e289]:
+                - heading "Solutions Engineer (Engenheiro(a) de Soluções) - SPO, Brasil [Remote]" [level=3] [ref=e290]
+                - paragraph [ref=e291]:
+                  - link "Clara" [ref=e292] [cursor=pointer]:
+                    - /url: https://br.linkedin.com/company/claracc?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e293]:
+                  - generic [ref=e294]: São Paulo, SP
+                  - time [ref=e295]: Há 2 meses
+          - listitem [ref=e296]:
+            - generic [ref=e297]:
+              - link "Senior Forward Deployed Engineer - QuantumBlack Studio" [ref=e298] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/senior-forward-deployed-engineer-quantumblack-studio-at-quantumblack-ai-by-mckinsey-4431738735?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=dsQjrNujst74KPLJ%2FslCIw%3D%3D
+              - generic [ref=e300]:
+                - heading "Senior Forward Deployed Engineer - QuantumBlack Studio" [level=3] [ref=e301]
+                - paragraph [ref=e302]:
+                  - link "QuantumBlack, AI by McKinsey" [ref=e303] [cursor=pointer]:
+                    - /url: https://uk.linkedin.com/company/quantumblack?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e304]:
+                  - generic [ref=e305]: São Paulo, SP
+                  - time [ref=e306]: Há 1 semana
+          - listitem [ref=e307]:
+            - generic [ref=e308]:
+              - link "Applied AI Engineer, Digital Natives" [ref=e309] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/applied-ai-engineer-digital-natives-at-openai-4481966750?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=PJN0qpzf92BP2vaiw24jOg%3D%3D
+              - generic [ref=e311]:
+                - heading "Applied AI Engineer, Digital Natives" [level=3] [ref=e312]
+                - paragraph [ref=e313]:
+                  - link "OpenAI" [ref=e314] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/openai?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e315]:
+                  - generic [ref=e316]: São Paulo e Região
+                  - time [ref=e317]: Há 2 semanas
+          - listitem [ref=e318]:
+            - generic [ref=e319]:
+              - link "Principal Forward Deployed Engineer - QuantumBlack Studio" [ref=e320] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/principal-forward-deployed-engineer-quantumblack-studio-at-quantumblack-ai-by-mckinsey-4440060898?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=%2F8lYTjiT5I%2BL29AAml9tqA%3D%3D
+              - generic [ref=e322]:
+                - heading "Principal Forward Deployed Engineer - QuantumBlack Studio" [level=3] [ref=e323]
+                - paragraph [ref=e324]:
+                  - link "QuantumBlack, AI by McKinsey" [ref=e325] [cursor=pointer]:
+                    - /url: https://uk.linkedin.com/company/quantumblack?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e326]:
+                  - generic [ref=e327]: São Paulo, SP
+                  - time [ref=e328]: Há 1 semana
+          - listitem [ref=e329]:
+            - generic [ref=e330]:
+              - link "AI Deployment Engineer" [ref=e331] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/ai-deployment-engineer-at-brick-4446938834?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=lwlVJ%2Fa%2BSQCU8FCQtLzLfQ%3D%3D
+              - generic [ref=e333]:
+                - heading "AI Deployment Engineer" [level=3] [ref=e334]
+                - paragraph [ref=e335]:
+                  - link "Brick" [ref=e336] [cursor=pointer]:
+                    - /url: https://br.linkedin.com/company/bricksoftware?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e337]:
+                  - generic [ref=e338]: São Paulo, SP
+                  - time [ref=e339]: Há 4 meses
+          - listitem [ref=e340]:
+            - generic [ref=e341]:
+              - link "Solutions Engineer, LATAM" [ref=e342] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/view/solutions-engineer-latam-at-glean-4481983896?refId=1kNffuH%2B80%2B41dd8E3n2Tg%3D%3D&trackingId=NwksAmOEWb8MafqY9roX%2FA%3D%3D
+              - generic [ref=e344]:
+                - heading "Solutions Engineer, LATAM" [level=3] [ref=e345]
+                - paragraph [ref=e346]:
+                  - link "Glean" [ref=e347] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/gleanwork?trk=public_jobs_people-also-viewed_aside-job-card-subtitle
+                - generic [ref=e348]:
+                  - generic [ref=e349]: São Paulo, SP
+                  - time [ref=e350]: Há 5 dias
+      - generic [ref=e351]:
+        - heading "Pesquisas semelhantes" [level=2] [ref=e352]
+        - generic [ref=e354]:
+          - list [ref=e355]:
+            - listitem [ref=e356]:
+              - link "Vagas de Desenvolvimento web 9.044 vagas" [ref=e357] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvimento-web-vagas?trk=public_jobs_full-click
+                - generic [ref=e358]:
+                  - heading "Vagas de Desenvolvimento web" [level=3] [ref=e359]
+                  - generic [ref=e360]: 9.044 vagas
+            - listitem [ref=e361]:
+              - link "Vagas de Programador web 787 vagas" [ref=e362] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/programador-web-vagas?trk=public_jobs_full-click
+                - generic [ref=e363]:
+                  - heading "Vagas de Programador web" [level=3] [ref=e364]
+                  - generic [ref=e365]: 787 vagas
+            - listitem [ref=e366]:
+              - link "Vagas de Desenvolvedor 7.167 vagas" [ref=e367] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-vagas?trk=public_jobs_full-click
+                - generic [ref=e368]:
+                  - heading "Vagas de Desenvolvedor" [level=3] [ref=e369]
+                  - generic [ref=e370]: 7.167 vagas
+            - listitem [ref=e371]:
+              - link "Vagas de Engenheiro 5.869 vagas" [ref=e372] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/engenheiro-vagas?trk=public_jobs_full-click
+                - generic [ref=e373]:
+                  - heading "Vagas de Engenheiro" [level=3] [ref=e374]
+                  - generic [ref=e375]: 5.869 vagas
+            - listitem [ref=e376]:
+              - link "Vagas de Programador Delphi 6.877 vagas" [ref=e377] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/programador-delphi-vagas?trk=public_jobs_full-click
+                - generic [ref=e378]:
+                  - heading "Vagas de Programador Delphi" [level=3] [ref=e379]
+                  - generic [ref=e380]: 6.877 vagas
+            - listitem [ref=e381]:
+              - link "Vagas de Desenvolvedor de jogos 52 vagas" [ref=e382] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-de-jogos-vagas?trk=public_jobs_full-click
+                - generic [ref=e383]:
+                  - heading "Vagas de Desenvolvedor de jogos" [level=3] [ref=e384]
+                  - generic [ref=e385]: 52 vagas
+            - listitem [ref=e386]:
+              - link "Vagas de Desenvolvedor C 2.565 vagas" [ref=e387] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-c-vagas?trk=public_jobs_full-click
+                - generic [ref=e388]:
+                  - heading "Vagas de Desenvolvedor C" [level=3] [ref=e389]
+                  - generic [ref=e390]: 2.565 vagas
+            - listitem [ref=e391]:
+              - link "Vagas de Programador de sistemas 1.066 vagas" [ref=e392] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/programador-de-sistemas-vagas?trk=public_jobs_full-click
+                - generic [ref=e393]:
+                  - heading "Vagas de Programador de sistemas" [level=3] [ref=e394]
+                  - generic [ref=e395]: 1.066 vagas
+            - listitem [ref=e396]:
+              - link "Vagas de Desenvolvedor Python 2.452 vagas" [ref=e397] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-python-vagas?trk=public_jobs_full-click
+                - generic [ref=e398]:
+                  - heading "Vagas de Desenvolvedor Python" [level=3] [ref=e399]
+                  - generic [ref=e400]: 2.452 vagas
+            - listitem [ref=e401]:
+              - link "Vagas de Desenvolvedor .Net 1.707 vagas" [ref=e402] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-%2Enet-vagas?trk=public_jobs_full-click
+                - generic [ref=e403]:
+                  - heading "Vagas de Desenvolvedor .Net" [level=3] [ref=e404]
+                  - generic [ref=e405]: 1.707 vagas
+            - listitem [ref=e406]:
+              - link "Vagas de Desenvolvedor Delphi 718 vagas" [ref=e407] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-delphi-vagas?trk=public_jobs_full-click
+                - generic [ref=e408]:
+                  - heading "Vagas de Desenvolvedor Delphi" [level=3] [ref=e409]
+                  - generic [ref=e410]: 718 vagas
+            - listitem [ref=e411]:
+              - link "Vagas de Desenvolvedor trainee 12.865 vagas" [ref=e412] [cursor=pointer]:
+                - /url: https://br.linkedin.com/jobs/desenvolvedor-trainee-vagas?trk=public_jobs_full-click
+                - generic [ref=e413]:
+                  - heading "Vagas de Desenvolvedor trainee" [level=3] [ref=e414]
+                  - generic [ref=e415]: 12.865 vagas
+          - button "Exibir mais pesquisas semelhantes" [ref=e416] [cursor=pointer]: Exibir mais
+  - generic [ref=e421]:
+    - button "Mais pesquisas" [ref=e422] [cursor=pointer]
+    - list
+  - contentinfo [ref=e424]:
+    - list [ref=e425]:
+      - generic [ref=e426]: LinkedIn
+      - generic [ref=e428]: © 2026
+      - listitem [ref=e429]:
+        - link "Sobre" [ref=e430] [cursor=pointer]:
+          - /url: https://about.linkedin.com?trk=d_jobs_guest_details_footer-about
+      - listitem [ref=e431]:
+        - link "Acessibilidade" [ref=e432] [cursor=pointer]:
+          - /url: https://www.linkedin.com/accessibility?trk=d_jobs_guest_details_footer-accessibility
+      - listitem [ref=e433]:
+        - link "Contrato do Usuário" [ref=e434] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/user-agreement?trk=d_jobs_guest_details_footer-user-agreement
+      - listitem [ref=e435]:
+        - link "Política de Privacidade do LinkedIn" [ref=e436] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/privacy-policy?trk=d_jobs_guest_details_footer-privacy-policy
+      - listitem [ref=e437]:
+        - link "Política de Cookies" [ref=e438] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/cookie-policy?trk=d_jobs_guest_details_footer-cookie-policy
+      - listitem [ref=e439]:
+        - link "Política de Direitos Autorais" [ref=e440] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/copyright-policy?trk=d_jobs_guest_details_footer-copyright-policy
+      - listitem [ref=e441]:
+        - link "Política da Marca" [ref=e442] [cursor=pointer]:
+          - /url: https://brand.linkedin.com/policies?trk=d_jobs_guest_details_footer-brand-policy
+      - listitem [ref=e443]:
+        - link "Controles de visitantes" [ref=e444] [cursor=pointer]:
+          - /url: https://www.linkedin.com/psettings/guest-controls?trk=d_jobs_guest_details_footer-guest-controls
+      - listitem [ref=e445]:
+        - link "Diretrizes da Comunidade" [ref=e446] [cursor=pointer]:
+          - /url: https://www.linkedin.com/legal/professional-community-policies?trk=d_jobs_guest_details_footer-community-guide
+      - listitem [ref=e447]:
+        - button "Idioma" [ref=e449]

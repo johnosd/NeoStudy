@@ -1,0 +1,2 @@
+const {acquireHttp}=require('../../../..//lib/cursos/acquire-http.cjs');
+(async()=>{for(const url of ['https://html.duckduckgo.com/html/?q=forward+deployed+engineer+course','https://www.bing.com/search?format=rss&q=%22forward+deployed+engineer%22+course']){const r=await acquireHttp({url},{url,timeoutMs:15000,maxBytes:3000000});const t=r.bytes?.toString()||'';console.log(JSON.stringify({url,blocked:/captcha|anomaly|bots use/i.test(t),resultClasses:(t.match(/result__a/g)||[]).length,titles:t.match(/<title>[\s\S]*?<\/title>/g)?.slice(0,12)}));}})();

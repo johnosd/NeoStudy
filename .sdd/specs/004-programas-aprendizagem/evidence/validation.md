@@ -1,0 +1,13 @@
+# Validação — 2026-12-02
+- Suíte integrada: **82/82** aprovados em tests.tap. Inclui contratos001–004, preservação legada, parser do Codex, concorrência, cancelamento e hash de pesquisa.
+- E2E aprendizagem aprovado com pesquisador FICTÍCIO: criação por texto natural, pesquisa assíncrona única, reload, lista, busca por programa, GUID selecionado, pesquisa relacionada, falha explícita e desktop/celular. browser.json.
+- E2E anterior do acervo aprovado. Teardown fecha sockets temporários; uma execução presa foi encerrada pelo PID/comando verificado, sem afetar o painel.
+- **Pesquisa externa real** com Codex CLI0.173.0 e conta ChatGPT conectada autorizada pelo usuário: quatro consultas distintas observadas e sete referências cujas URLs estão nos eventos de busca. real-research.json e real-query-review.json; saída original com hash em real-workspace/. Essa validação usa projeto isolado, não adiciona exemplos aos programas reais do usuário.
+- Primeira execução falhou por autenticação: configuração isolada omitia armazenamento Windows. Correção pontual cli_auth_credentials_store=auto reproduz configuração existente; login/token não foram lidos nem copiados. Nova execução concluída. Respostas de falha preservadas.
+- Parser separa resumo compacto do evento das consultas efetivas e normaliza somente rastreadores URL (utm/gclid/fbclid/trk), mantendo IDs. Revisão offline do registro real comprovou as sete URLs, sem inferência adicional.
+- Leitura da UI real aprovada: entrada ativa,20 referências anteriores e sete resultados externos no projeto de validação, desktop1440/celular390 sem overflow global; real-ui.json e capturas home-real/research-real.
+- Preservação:190 hashes atuais e119 históricos íntegros, revisão162 da coleção atual intacta. Nenhum projeto fictício criado na raiz real.
+- Serviço ativo em127.0.0.1:4317 com researchAvailable=true. Binário nativo, sem shell e ferramenta shell desabilitada; sessão read-only, configuração/MCP globais omitidos, armazenamento de login auto reaproveitado. Timeout8min, um pesquisador por vez, sem retentativa paga automática.
+- Sem deploy, envio de dados pessoais ou coleta de ementas nesta extensão. Resultados encontrados continuam não avaliados. A prova real não substitui conferência de conteúdo/reputação.
+- Detector uma vez na nova superfície: aviso de alias de fonte ui no link de salto; CSS usa Segoe UI/Georgia/Consolas já documentadas, sem fonte nova.
+- Sintaxe node --check aprovada; não há build/lint/tsc configurados. Revisão independente concluída: ARIA e retry corrigidos e confirmados resolved/ship; detalhe em visual-review.md.

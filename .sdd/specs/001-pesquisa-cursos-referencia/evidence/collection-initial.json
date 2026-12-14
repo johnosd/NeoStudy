@@ -1,0 +1,655 @@
+{
+  "project": {
+    "id": "be57a0ac-343b-4044-be66-f7d9b09cc1cb",
+    "name": "Forward Deployed Engineer",
+    "directory": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer",
+    "root": "J:\\NeoStudy"
+  },
+  "references": [
+    {
+      "id": "iiitb",
+      "name": "Executive Post Graduate Programme in Forward Deployed AI Engineering",
+      "provider": "IIIT Bangalore",
+      "url": "https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Programa publicado no domínio institucional; cobre engenharia de produção, IA, descoberta e entrega.",
+      "reputation": {
+        "state": "documented",
+        "explanation": "Programa confirmado no domínio da instituição universitária. Isso não é um ranking comparativo de qualidade.",
+        "evidence": [
+          {
+            "url": "https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering",
+            "description": "Página oficial institucional que apresenta o programa."
+          }
+        ]
+      },
+      "prioritized": true,
+      "links": [
+        "https://www.iiitb.ac.in/includefiles/userfiles/images/pdf/IIIT_Bangalore_%20FDE_Program_Brochure_Oct_26.pdf"
+      ]
+    },
+    {
+      "id": "gsdc",
+      "name": "Certified Forward Deployed Engineer (CFDE)",
+      "provider": "Global Skill Development Council",
+      "url": "https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "PDF público com currículo de 13 módulos; priorizado por relação direta e transparência do syllabus.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "data-school",
+      "name": "Forward Deployed Engineer",
+      "provider": "The Data School",
+      "url": "https://www.thedataschool.online/forward-deployed-engineer",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Página apresenta 11 módulos e 66 tópicos; priorizada pela disponibilidade de detalhamento.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "dsa",
+      "name": "Formação Forward Deployed Engineer 4.0",
+      "provider": "Data Science Academy",
+      "url": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "language": "pt",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Formação diretamente relacionada, em português; detalhamento de cada curso pode exigir navegação adicional.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "alura",
+      "name": "Forward Deployed Engineer: da descoberta à entrega de valor",
+      "provider": "Alura",
+      "url": "https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor",
+      "language": "pt",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Curso em português focado em discovery, PoC, testes e handoff; escopo menor que uma formação completa.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "platzi",
+      "name": "Curso de Introducción al Rol de Forward Deployed Engineer",
+      "provider": "Platzi",
+      "url": "https://platzi.com/cursos/intro-fde/",
+      "language": "es",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Introdução em espanhol ao papel e às habilidades; escopo introdutório explicitado.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "datacamp",
+      "name": "Forward Deployed Engineer",
+      "provider": "DataCamp",
+      "url": "https://www.datacamp.com/es/tracks/forward-deployed-engineer",
+      "language": "es",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Trilha diretamente relacionada; a lista de cursos pode exigir navegação adicional para tópicos de cada componente.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "aiu",
+      "name": "Certified Forward Deployed Engineer Associate",
+      "provider": "Artificial Intelligence Uni / AIU.ac",
+      "url": "https://aiu.ac/training/cfde-associate/",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Syllabus público com módulos e capstone; não foi verificada acreditação acadêmica independente.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "iit-patna",
+      "name": "Professional Certificate Program in Applied Forward Deployed Engineering with AI",
+      "provider": "iHUB IIT Patna / Emeritus",
+      "url": "https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Página do parceiro apresenta currículo e formulário para brochure; não enviar dados pessoais.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "fdengineer",
+      "name": "Forward Deployed Engineer course program",
+      "provider": "fdengineer.org",
+      "url": "https://fdengineer.org/program/",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Programa público de 27 seções; autoria e reputação independente não verificadas.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "coderhouse",
+      "name": "Curso de Forward Deployed Engineer",
+      "provider": "Coderhouse",
+      "url": "https://www.coderhouse.com/cursos/forward-deployed-engineer",
+      "language": "es",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Curso diretamente relacionado em espanhol; verificar acesso ao programa anunciado.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": true,
+      "links": []
+    },
+    {
+      "id": "infinity",
+      "name": "Forward Deployed Engineer Syllabus",
+      "provider": "Infinity Labs R&D",
+      "url": "https://infinitylabs.co.il/en/training-programs-en/forward-deployed-engineer/syllabus/?lang=en",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Encontrado por pesquisa; a tentativa de consulta direta pela ferramenta web falhou.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": false,
+      "links": []
+    }
+  ],
+  "materials": [
+    {
+      "id": "673fba72-7181-4144-aeb2-1b31bc71e560",
+      "referenceId": "iiitb",
+      "sourceUrl": "https://www.iiitb.ac.in/includefiles/userfiles/images/pdf/IIIT_Bangalore_%20FDE_Program_Brochure_Oct_26.pdf",
+      "referenceUrl": "https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering",
+      "obtainedAt": "2026-12-02T15:30:09.976Z",
+      "method": "automatic",
+      "kind": "file",
+      "mediaType": "application/pdf",
+      "originalFilename": "IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf",
+      "relativePath": "data/cursos/673fba72-7181-4144-aeb2-1b31bc71e560-IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf",
+      "sha256": "3d8fa59f86c0eeeadc1dc32e8a48f2d51389632f6fe25157953064927ca22d22",
+      "byteLength": 4171532,
+      "assessment": {
+        "completeness": "partial",
+        "reason": "Conteúdo ainda não conferido.",
+        "isSummary": true,
+        "missingParts": [
+          "Partes não verificadas"
+        ],
+        "checkedParts": [],
+        "verified": false
+      },
+      "completeness": "partial",
+      "captureMode": "original_file",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\673fba72-7181-4144-aeb2-1b31bc71e560-IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf"
+    },
+    {
+      "id": "e064614e-eecd-45b3-a640-fc8beeccfc46",
+      "referenceId": "gsdc",
+      "sourceUrl": "https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "referenceUrl": "https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "obtainedAt": "2026-12-02T15:30:11.423Z",
+      "method": "automatic",
+      "kind": "file",
+      "mediaType": "application/pdf",
+      "originalFilename": "GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "relativePath": "data/cursos/e064614e-eecd-45b3-a640-fc8beeccfc46-GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "sha256": "6332af24e266becbc23cdb82e0fe935e509a919ca55881f39a81d913ef831f6f",
+      "byteLength": 1465633,
+      "assessment": {
+        "completeness": "partial",
+        "reason": "Conteúdo ainda não conferido.",
+        "isSummary": true,
+        "missingParts": [
+          "Partes não verificadas"
+        ],
+        "checkedParts": [],
+        "verified": false
+      },
+      "completeness": "partial",
+      "captureMode": "original_file",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\e064614e-eecd-45b3-a640-fc8beeccfc46-GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf"
+    },
+    {
+      "id": "9affba6d-938b-4269-a98e-e7eb0623a9f1",
+      "referenceId": "data-school",
+      "sourceUrl": "https://www.thedataschool.online/forward-deployed-engineer",
+      "referenceUrl": "https://www.thedataschool.online/forward-deployed-engineer",
+      "obtainedAt": "2026-12-02T15:30:17.803Z",
+      "method": "automatic",
+      "kind": "page",
+      "mediaType": "text/html",
+      "originalFilename": "source.html",
+      "relativePath": "data/cursos/9affba6d-938b-4269-a98e-e7eb0623a9f1-source.html",
+      "sha256": "686ae9578e2eaba82c0621bec05ae9bb01eb1482503e112e3a64fe6bacac2f5a",
+      "byteLength": 118784,
+      "assessment": {
+        "completeness": "partial",
+        "reason": "Conteúdo ainda não conferido.",
+        "isSummary": true,
+        "missingParts": [
+          "Partes não verificadas"
+        ],
+        "checkedParts": [],
+        "verified": false
+      },
+      "completeness": "partial",
+      "captureMode": "http_response",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\9affba6d-938b-4269-a98e-e7eb0623a9f1-source.html"
+    },
+    {
+      "id": "91cee5d3-409c-42a4-86b1-e446ee54647d",
+      "referenceId": "platzi",
+      "sourceUrl": "https://platzi.com/cursos/intro-fde/",
+      "referenceUrl": "https://platzi.com/cursos/intro-fde/",
+      "obtainedAt": "2026-12-02T15:30:19.580Z",
+      "method": "automatic",
+      "kind": "page",
+      "mediaType": "text/html",
+      "originalFilename": "source.html",
+      "relativePath": "data/cursos/91cee5d3-409c-42a4-86b1-e446ee54647d-source.html",
+      "sha256": "5a8e1af55db64d8d0d1770f4532e617d9c9a20796427cc0bdc1409d5773fc374",
+      "byteLength": 454282,
+      "assessment": {
+        "completeness": "partial",
+        "reason": "Conteúdo ainda não conferido.",
+        "isSummary": true,
+        "missingParts": [
+          "Partes não verificadas"
+        ],
+        "checkedParts": [],
+        "verified": false
+      },
+      "completeness": "partial",
+      "captureMode": "http_response",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\91cee5d3-409c-42a4-86b1-e446ee54647d-source.html"
+    },
+    {
+      "id": "283fc909-21c9-42af-ad21-df652e28b751",
+      "referenceId": "aiu",
+      "sourceUrl": "https://aiu.ac/training/cfde-associate/",
+      "referenceUrl": "https://aiu.ac/training/cfde-associate/",
+      "obtainedAt": "2026-12-02T15:30:20.314Z",
+      "method": "automatic",
+      "kind": "page",
+      "mediaType": "text/html",
+      "originalFilename": "source.html",
+      "relativePath": "data/cursos/283fc909-21c9-42af-ad21-df652e28b751-source.html",
+      "sha256": "f3928a60a2da059023f67932a20d48b037d4b3ca7a7d554f3efe0c2d92e8c152",
+      "byteLength": 241908,
+      "assessment": {
+        "completeness": "partial",
+        "reason": "Conteúdo ainda não conferido.",
+        "isSummary": true,
+        "missingParts": [
+          "Partes não verificadas"
+        ],
+        "checkedParts": [],
+        "verified": false
+      },
+      "completeness": "partial",
+      "captureMode": "http_response",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\283fc909-21c9-42af-ad21-df652e28b751-source.html"
+    },
+    {
+      "id": "3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a",
+      "referenceId": "fdengineer",
+      "sourceUrl": "https://fdengineer.org/program/",
+      "referenceUrl": "https://fdengineer.org/program/",
+      "obtainedAt": "2026-12-02T15:30:24.667Z",
+      "method": "automatic",
+      "kind": "page",
+      "mediaType": "text/html",
+      "originalFilename": "source.html",
+      "relativePath": "data/cursos/3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a-source.html",
+      "sha256": "6f595342c13d3308687bbbec828887ed75e9d1c7f80ba0e96e0e64d423864896",
+      "byteLength": 37610,
+      "assessment": {
+        "completeness": "partial",
+        "reason": "Conteúdo ainda não conferido.",
+        "isSummary": true,
+        "missingParts": [
+          "Partes não verificadas"
+        ],
+        "checkedParts": [],
+        "verified": false
+      },
+      "completeness": "partial",
+      "captureMode": "http_response",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a-source.html"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "64972f5d-9fc3-4b0b-95ea-1bd3a67dfe20",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "iiitb",
+      "startedAt": "2026-12-02T15:30:04.634Z",
+      "method": "automatic",
+      "status": "obtained",
+      "materialId": "673fba72-7181-4144-aeb2-1b31bc71e560",
+      "reason": "Conteúdo ainda não conferido.",
+      "finishedAt": "2026-12-02T15:30:09.998Z"
+    },
+    {
+      "id": "e76e41e8-a8bf-4ba3-b0f7-ed7162268926",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "gsdc",
+      "startedAt": "2026-12-02T15:30:09.999Z",
+      "method": "automatic",
+      "status": "obtained",
+      "materialId": "e064614e-eecd-45b3-a640-fc8beeccfc46",
+      "reason": "Conteúdo ainda não conferido.",
+      "finishedAt": "2026-12-02T15:30:11.431Z"
+    },
+    {
+      "id": "5c39fdba-cb7f-478e-af5b-568aa4a8a7d0",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "data-school",
+      "startedAt": "2026-12-02T15:30:11.433Z",
+      "method": "automatic",
+      "status": "obtained",
+      "materialId": "9affba6d-938b-4269-a98e-e7eb0623a9f1",
+      "reason": "Conteúdo ainda não conferido.",
+      "finishedAt": "2026-12-02T15:30:17.805Z"
+    },
+    {
+      "id": "e7195f8d-057c-41a4-81c8-6488bd8bb999",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "dsa",
+      "startedAt": "2026-12-02T15:30:17.807Z",
+      "method": "automatic",
+      "status": "pending_manual",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "actionUrl": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "finishedAt": "2026-12-02T15:30:18.291Z"
+    },
+    {
+      "id": "22e30c68-95b8-42eb-8050-9a3d0e174630",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "alura",
+      "startedAt": "2026-12-02T15:30:18.293Z",
+      "method": "automatic",
+      "status": "pending_manual",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "actionUrl": "https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "finishedAt": "2026-12-02T15:30:18.555Z"
+    },
+    {
+      "id": "e528dd37-bb91-4020-a82b-9e3fded9d5ab",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "platzi",
+      "startedAt": "2026-12-02T15:30:18.560Z",
+      "method": "automatic",
+      "status": "obtained",
+      "materialId": "91cee5d3-409c-42a4-86b1-e446ee54647d",
+      "reason": "Conteúdo ainda não conferido.",
+      "finishedAt": "2026-12-02T15:30:19.584Z"
+    },
+    {
+      "id": "b5e154f3-0f94-460c-9a18-57b7b469fb3a",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "datacamp",
+      "startedAt": "2026-12-02T15:30:19.585Z",
+      "method": "automatic",
+      "status": "pending_manual",
+      "reason": "Fonte exige acesso adicional ou bloqueou a aquisição pública (HTTP 403).",
+      "actionUrl": "https://www.datacamp.com/es/tracks/forward-deployed-engineer",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "finishedAt": "2026-12-02T15:30:19.736Z"
+    },
+    {
+      "id": "3f599465-25f7-42a6-8c1d-82234aabe1a9",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "aiu",
+      "startedAt": "2026-12-02T15:30:19.752Z",
+      "method": "automatic",
+      "status": "obtained",
+      "materialId": "283fc909-21c9-42af-ad21-df652e28b751",
+      "reason": "Conteúdo ainda não conferido.",
+      "finishedAt": "2026-12-02T15:30:20.317Z"
+    },
+    {
+      "id": "b35d8c54-2aac-46a8-b066-4c8101703d48",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "iit-patna",
+      "startedAt": "2026-12-02T15:30:20.319Z",
+      "method": "automatic",
+      "status": "pending_manual",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "actionUrl": "https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "finishedAt": "2026-12-02T15:30:24.303Z"
+    },
+    {
+      "id": "223ace72-99cb-44b5-a501-7f224a28ca2e",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "fdengineer",
+      "startedAt": "2026-12-02T15:30:24.305Z",
+      "method": "automatic",
+      "status": "obtained",
+      "materialId": "3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a",
+      "reason": "Conteúdo ainda não conferido.",
+      "finishedAt": "2026-12-02T15:30:24.669Z"
+    },
+    {
+      "id": "70665285-801c-47bd-bbba-980309bd2498",
+      "collectionId": "ca6d82d4-1b8c-4e41-8a20-8b1cd39ad9c1",
+      "referenceId": "coderhouse",
+      "startedAt": "2026-12-02T15:30:24.671Z",
+      "method": "automatic",
+      "status": "pending_manual",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "actionUrl": "https://www.coderhouse.com/cursos/forward-deployed-engineer",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "finishedAt": "2026-12-02T15:30:25.074Z"
+    }
+  ],
+  "selectedReferenceIds": [
+    "iiitb",
+    "gsdc",
+    "data-school",
+    "dsa",
+    "alura",
+    "platzi",
+    "datacamp",
+    "aiu",
+    "iit-patna",
+    "fdengineer",
+    "coderhouse"
+  ],
+  "notSelected": [
+    {
+      "id": "infinity",
+      "name": "Forward Deployed Engineer Syllabus",
+      "provider": "Infinity Labs R&D",
+      "url": "https://infinitylabs.co.il/en/training-programs-en/forward-deployed-engineer/syllabus/?lang=en",
+      "language": "en",
+      "consultedAt": "2026-12-02T15:30:02.652Z",
+      "relationship": "direct",
+      "relevance": "Encontrado por pesquisa; a tentativa de consulta direta pela ferramenta web falhou.",
+      "reputation": {
+        "state": "insufficient",
+        "explanation": "Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.",
+        "evidence": []
+      },
+      "prioritized": false,
+      "links": []
+    }
+  ],
+  "pending": [
+    {
+      "referenceId": "dsa",
+      "actionUrl": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "attemptId": "e7195f8d-057c-41a4-81c8-6488bd8bb999"
+    },
+    {
+      "referenceId": "alura",
+      "actionUrl": "https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "attemptId": "22e30c68-95b8-42eb-8050-9a3d0e174630"
+    },
+    {
+      "referenceId": "datacamp",
+      "actionUrl": "https://www.datacamp.com/es/tracks/forward-deployed-engineer",
+      "reason": "Fonte exige acesso adicional ou bloqueou a aquisição pública (HTTP 403).",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "attemptId": "b5e154f3-0f94-460c-9a18-57b7b469fb3a"
+    },
+    {
+      "referenceId": "iit-patna",
+      "actionUrl": "https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "attemptId": "b35d8c54-2aac-46a8-b066-4c8101703d48"
+    },
+    {
+      "referenceId": "coderhouse",
+      "actionUrl": "https://www.coderhouse.com/cursos/forward-deployed-engineer",
+      "reason": "Página exige login, cadastro ou e-mail para obter o material.",
+      "nextAction": "Acesse o link e forneça o material baixado, sem enviar dados pelo agente.",
+      "attemptId": "70665285-801c-47bd-bbba-980309bd2498"
+    }
+  ],
+  "coverage": {
+    "integral": 0,
+    "partial": 6,
+    "pending_manual": 5,
+    "unavailable": 0,
+    "failed": 0,
+    "not_attempted": 0
+  },
+  "current": [
+    {
+      "referenceId": "iiitb",
+      "status": "partial",
+      "materialId": "673fba72-7181-4144-aeb2-1b31bc71e560",
+      "latestAttemptId": "64972f5d-9fc3-4b0b-95ea-1bd3a67dfe20"
+    },
+    {
+      "referenceId": "gsdc",
+      "status": "partial",
+      "materialId": "e064614e-eecd-45b3-a640-fc8beeccfc46",
+      "latestAttemptId": "e76e41e8-a8bf-4ba3-b0f7-ed7162268926"
+    },
+    {
+      "referenceId": "data-school",
+      "status": "partial",
+      "materialId": "9affba6d-938b-4269-a98e-e7eb0623a9f1",
+      "latestAttemptId": "5c39fdba-cb7f-478e-af5b-568aa4a8a7d0"
+    },
+    {
+      "referenceId": "dsa",
+      "status": "pending_manual",
+      "latestAttemptId": "e7195f8d-057c-41a4-81c8-6488bd8bb999"
+    },
+    {
+      "referenceId": "alura",
+      "status": "pending_manual",
+      "latestAttemptId": "22e30c68-95b8-42eb-8050-9a3d0e174630"
+    },
+    {
+      "referenceId": "platzi",
+      "status": "partial",
+      "materialId": "91cee5d3-409c-42a4-86b1-e446ee54647d",
+      "latestAttemptId": "e528dd37-bb91-4020-a82b-9e3fded9d5ab"
+    },
+    {
+      "referenceId": "datacamp",
+      "status": "pending_manual",
+      "latestAttemptId": "b5e154f3-0f94-460c-9a18-57b7b469fb3a"
+    },
+    {
+      "referenceId": "aiu",
+      "status": "partial",
+      "materialId": "283fc909-21c9-42af-ad21-df652e28b751",
+      "latestAttemptId": "3f599465-25f7-42a6-8c1d-82234aabe1a9"
+    },
+    {
+      "referenceId": "iit-patna",
+      "status": "pending_manual",
+      "latestAttemptId": "b35d8c54-2aac-46a8-b066-4c8101703d48"
+    },
+    {
+      "referenceId": "fdengineer",
+      "status": "partial",
+      "materialId": "3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a",
+      "latestAttemptId": "223ace72-99cb-44b5-a501-7f224a28ca2e"
+    },
+    {
+      "referenceId": "coderhouse",
+      "status": "pending_manual",
+      "latestAttemptId": "70665285-801c-47bd-bbba-980309bd2498"
+    }
+  ],
+  "complete": false,
+  "markdown": "# Materiais e cobertura do curso\n\nCurso: Forward Deployed Engineer\nGUID: be57a0ac-343b-4044-be66-f7d9b09cc1cb\n\nCobertura da seleção: incompleta, parcial ou pendente.\nEsta conclusão não representa cobertura de toda a internet.\n\n- integral: 0\n- parcial: 6\n- pendente de ação manual: 5\n- indisponível: 0\n- falha: 0\n- não tentada: 0\n\n## Materiais preservados\n\n### IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf\n\n- Referência: iiitb\n- Origem: https://www.iiitb.ac.in/includefiles/userfiles/images/pdf/IIIT_Bangalore_%20FDE_Program_Brochure_Oct_26.pdf\n- Arquivo: J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\673fba72-7181-4144-aeb2-1b31bc71e560-IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf\n- SHA256: 3d8fa59f86c0eeeadc1dc32e8a48f2d51389632f6fe25157953064927ca22d22\n- Obtenção: automatic em 2026-12-02T15:30:09.976Z\n- Natureza: original obtido\n- Cobertura: parcial — Conteúdo ainda não conferido.\n\n### GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf\n\n- Referência: gsdc\n- Origem: https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf\n- Arquivo: J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\e064614e-eecd-45b3-a640-fc8beeccfc46-GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf\n- SHA256: 6332af24e266becbc23cdb82e0fe935e509a919ca55881f39a81d913ef831f6f\n- Obtenção: automatic em 2026-12-02T15:30:11.423Z\n- Natureza: original obtido\n- Cobertura: parcial — Conteúdo ainda não conferido.\n\n### source.html\n\n- Referência: data-school\n- Origem: https://www.thedataschool.online/forward-deployed-engineer\n- Arquivo: J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\9affba6d-938b-4269-a98e-e7eb0623a9f1-source.html\n- SHA256: 686ae9578e2eaba82c0621bec05ae9bb01eb1482503e112e3a64fe6bacac2f5a\n- Obtenção: automatic em 2026-12-02T15:30:17.803Z\n- Natureza: original obtido\n- Cobertura: parcial — Conteúdo ainda não conferido.\n\n### source.html\n\n- Referência: platzi\n- Origem: https://platzi.com/cursos/intro-fde/\n- Arquivo: J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\91cee5d3-409c-42a4-86b1-e446ee54647d-source.html\n- SHA256: 5a8e1af55db64d8d0d1770f4532e617d9c9a20796427cc0bdc1409d5773fc374\n- Obtenção: automatic em 2026-12-02T15:30:19.580Z\n- Natureza: original obtido\n- Cobertura: parcial — Conteúdo ainda não conferido.\n\n### source.html\n\n- Referência: aiu\n- Origem: https://aiu.ac/training/cfde-associate/\n- Arquivo: J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\283fc909-21c9-42af-ad21-df652e28b751-source.html\n- SHA256: f3928a60a2da059023f67932a20d48b037d4b3ca7a7d554f3efe0c2d92e8c152\n- Obtenção: automatic em 2026-12-02T15:30:20.314Z\n- Natureza: original obtido\n- Cobertura: parcial — Conteúdo ainda não conferido.\n\n### source.html\n\n- Referência: fdengineer\n- Origem: https://fdengineer.org/program/\n- Arquivo: J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a-source.html\n- SHA256: 6f595342c13d3308687bbbec828887ed75e9d1c7f80ba0e96e0e64d423864896\n- Obtenção: automatic em 2026-12-02T15:30:24.667Z\n- Natureza: original obtido\n- Cobertura: parcial — Conteúdo ainda não conferido.\n\n## Pendências manuais\n\n- dsa: Página exige login, cadastro ou e-mail para obter o material. https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4 — Acesse o link e forneça o material baixado, sem enviar dados pelo agente.\n- alura: Página exige login, cadastro ou e-mail para obter o material. https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor — Acesse o link e forneça o material baixado, sem enviar dados pelo agente.\n- datacamp: Fonte exige acesso adicional ou bloqueou a aquisição pública (HTTP 403). https://www.datacamp.com/es/tracks/forward-deployed-engineer — Acesse o link e forneça o material baixado, sem enviar dados pelo agente.\n- iit-patna: Página exige login, cadastro ou e-mail para obter o material. https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai — Acesse o link e forneça o material baixado, sem enviar dados pelo agente.\n- coderhouse: Página exige login, cadastro ou e-mail para obter o material. https://www.coderhouse.com/cursos/forward-deployed-engineer — Acesse o link e forneça o material baixado, sem enviar dados pelo agente.\n\n## Histórico de tentativas\n\n- iiitb: obtained — Conteúdo ainda não conferido.\n- gsdc: obtained — Conteúdo ainda não conferido.\n- data-school: obtained — Conteúdo ainda não conferido.\n- dsa: pending_manual — Página exige login, cadastro ou e-mail para obter o material.\n- alura: pending_manual — Página exige login, cadastro ou e-mail para obter o material.\n- platzi: obtained — Conteúdo ainda não conferido.\n- datacamp: pending_manual — Fonte exige acesso adicional ou bloqueou a aquisição pública (HTTP 403).\n- aiu: obtained — Conteúdo ainda não conferido.\n- iit-patna: pending_manual — Página exige login, cadastro ou e-mail para obter o material.\n- fdengineer: obtained — Conteúdo ainda não conferido.\n- coderhouse: pending_manual — Página exige login, cadastro ou e-mail para obter o material.\n\n## Fontes não selecionadas\n\n- Forward Deployed Engineer Syllabus: https://infinitylabs.co.il/en/training-programs-en/forward-deployed-engineer/syllabus/?lang=en\n\n# Programas de referência\n\nA lista não garante cobertura de todos os programas existentes.\n\n## Executive Post Graduate Programme in Forward Deployed AI Engineering\n\n- Instituição: IIIT Bangalore\n- Link: https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Programa publicado no domínio institucional; cobre engenharia de produção, IA, descoberta e entrega.\n- Prioridade: priorizada\n- Reputação: evidências registradas — Programa confirmado no domínio da instituição universitária. Isso não é um ranking comparativo de qualidade.\n  - Página oficial institucional que apresenta o programa.: https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering\n\n## Certified Forward Deployed Engineer (CFDE)\n\n- Instituição: Global Skill Development Council\n- Link: https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: PDF público com currículo de 13 módulos; priorizado por relação direta e transparência do syllabus.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Forward Deployed Engineer\n\n- Instituição: The Data School\n- Link: https://www.thedataschool.online/forward-deployed-engineer\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Página apresenta 11 módulos e 66 tópicos; priorizada pela disponibilidade de detalhamento.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Formação Forward Deployed Engineer 4.0\n\n- Instituição: Data Science Academy\n- Link: https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4\n- Idioma: pt\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Formação diretamente relacionada, em português; detalhamento de cada curso pode exigir navegação adicional.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Forward Deployed Engineer: da descoberta à entrega de valor\n\n- Instituição: Alura\n- Link: https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor\n- Idioma: pt\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Curso em português focado em discovery, PoC, testes e handoff; escopo menor que uma formação completa.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Curso de Introducción al Rol de Forward Deployed Engineer\n\n- Instituição: Platzi\n- Link: https://platzi.com/cursos/intro-fde/\n- Idioma: es\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Introdução em espanhol ao papel e às habilidades; escopo introdutório explicitado.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Forward Deployed Engineer\n\n- Instituição: DataCamp\n- Link: https://www.datacamp.com/es/tracks/forward-deployed-engineer\n- Idioma: es\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Trilha diretamente relacionada; a lista de cursos pode exigir navegação adicional para tópicos de cada componente.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Certified Forward Deployed Engineer Associate\n\n- Instituição: Artificial Intelligence Uni / AIU.ac\n- Link: https://aiu.ac/training/cfde-associate/\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Syllabus público com módulos e capstone; não foi verificada acreditação acadêmica independente.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Professional Certificate Program in Applied Forward Deployed Engineering with AI\n\n- Instituição: iHUB IIT Patna / Emeritus\n- Link: https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Página do parceiro apresenta currículo e formulário para brochure; não enviar dados pessoais.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Forward Deployed Engineer course program\n\n- Instituição: fdengineer.org\n- Link: https://fdengineer.org/program/\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Programa público de 27 seções; autoria e reputação independente não verificadas.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Curso de Forward Deployed Engineer\n\n- Instituição: Coderhouse\n- Link: https://www.coderhouse.com/cursos/forward-deployed-engineer\n- Idioma: es\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Curso diretamente relacionado em espanhol; verificar acesso ao programa anunciado.\n- Prioridade: priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Forward Deployed Engineer Syllabus\n\n- Instituição: Infinity Labs R&D\n- Link: https://infinitylabs.co.il/en/training-programs-en/forward-deployed-engineer/syllabus/?lang=en\n- Idioma: en\n- Consulta: 2026-12-02T15:30:02.652Z\n- Relação: direta\n- Relevância: Encontrado por pesquisa; a tentativa de consulta direta pela ferramenta web falhou.\n- Prioridade: não priorizada\n- Reputação: evidência insuficiente — Programa encontrado em fonte do provedor; não foi verificada reputação independente ou superioridade comparativa.\n\n## Limitações\n\n- Pesquisa por mecanismos de busca e páginas públicas em 2026-12-02; sem promessa de cobertura exaustiva.\n- Qualidade de ensino, empregabilidade e acreditações não foram comparadas independentemente.\n- Infinity Labs encontrado, mas a consulta direta pela ferramenta web falhou; referência não priorizada.\n- Versões públicas e currículos podem mudar; matrícula ou materiais pagos não estão incluídos."
+}

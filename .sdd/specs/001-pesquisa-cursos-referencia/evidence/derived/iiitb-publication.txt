@@ -1,0 +1,1022 @@
+
+
+--- Página 1 ---
+
+Executive Post Graduate Certiﬁcate
+
+
+
+
+
+  For Engineers Ready to Own the
+  Full AI Deployment Journey
+
+
+  Build AI.
+  Deploy Enterprise Systems.
+ Own the Outcome.
+
+
+
+
+
+        powered by
+
+
+
+
+
+        Model                   Enterprise Infrastructure                Business Outcome
+
+--- Página 2 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Deﬁnition
+AI has engineers who build models.
+Enterprises need engineers who make                                                                   Opportunity
+them work.
+
+A Forward Deployed Engineer owns the end-to-end implementation of AI solutions for                                                                                                                                                                                                                                                             Valueenterprise customers - from understanding the business problem to deploying and scaling
+the solution in production.
+
+
+   Discover                   Design                     Build
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Progression
+              Integrate                 Deploy & Optimize
+
+
+                                   Drive Business Impact
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Credibility
+       Not a software engineer. Not an ai engineer. Not a solution architect.
+
+
+
+              Software           AI / ML               Solution          FDE
+             Engineer         Engineer             Architect                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Differentiation
+Primary       Ship product       Build models &      Design scalable      Deploy AI at
+Goal           features            pipelines             architecture         the client site,
+                                                                               drive adoption
+Client        Rare or none      Rare                  Pre-sales only,         Daily - direct                                              Overview
+Interaction                                      hands off            with business &
+                                                                             technical leaders
+
+
+Deploys To     Internal only        Internal only       No - hands off        Yes - end-to-endProduction                                                                    at the client                                                      Structure
+                                                                                        site
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Culmination
+
+                  FDEs don't stop at building AI.
+             They own whether it actually works for the
+                              customer.                                                                                                                                                                                                                                            Evaluation
+
+                                                                                                                                                                                                                                                             Proof
+
+--- Página 3 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            Deﬁnition
+Enterprise AI has moved from
+experimentation to deployment.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Opportunity
+
+                                                Enterprise
+                                                 Integration                                                                               Value
+
+   Models                    Applications
+                                                          Production AI
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Progression
+
+
+Most AI pilots stall at the boundary between "it works in the demo" and "it works inside the
+client's actual systems." That boundary is now a full-time engineering discipline - and enterprises
+are hiring for it.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Credibility
+
+                       Premium
+   800%           Salary         $3.5 Bn
+           India FDE               Compensation            Enterprise software        demand growth         premium vs.             investment                                                                                                                                                                                                               Differentiation
+         Q1–Q3 2025              comparable SWE          signal
+
+                                                                                                                                                                                                                                                                                                                                                                                                                         Overview
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            Structure            Who is Hiring This Talent
+
+                                         Frontier AI · Cloud & Data · Enterprise AI · Consulting ·
+                                           AI-native Startups - illustrative categories, hiring for roles
+                                          that appear in the market as Forward Deployed Engineer,
+                                     Forward Deployed AI Engineer, AI Solutions Engineer, AI
+                                    Customer Engineer, and Applied AI Engineer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Culmination
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Evaluation
+
+                                                                                                                                                                                                                                                               Proof
+
+--- Página 4 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Deﬁnition
+A scarce skill,
+priced like one.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Opportunity
+Job postings for forward-deployed engineers rose more than 800% between January and
+September 2025, per Financial Times reporting - one of the fastest-growing job categories in
+technology. Compensation has moved with it.                                                                                                                                                 Value
+
+Indicative Compensation Bands By Role — India & Global
+
+
+
+ Role                                         India (CTC per annum)      Global (USD)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Progression
+
+ Forward Deployed Engineer              ₹45L – ₹1.8Cr+         $220K – $380K
+ Senior Forward Deployed Engineer        ₹60L – ₹2Cr+          $350K – $600K+                                                          Credibility
+
+
+ Applied AI Engineer (Production)          ₹20L – ₹70L            $180K – $320K
+
+
+  AI Solutions Engineer / GenAI Architect      ₹35L – ₹1.2Cr+         $250K – $450K+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Differentiation
+
+  AI Systems Lead / Staff Engineer          ₹80L – ₹2.5Cr+         $450K – $750K+
+                                                                                                                                                                                                                                                                                                                                                                                                                      Overview
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Structure
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Culmination
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Evaluation
+
+Indicative market ranges, and cross-referenced against Financial Times / Indeed / LinkedIn
+hiring data. Actual compensation varies by experience, company, and geography.
+                                                                                                                                                                                                                                                             Proof
+
+--- Página 5 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Deﬁnition
+A new career path for
+experienced engineers.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Opportunity
+
+      Software Engineer                                 FDE                                                                          Value
+
+       AI / ML Engineer                                 SENIOR FDE                                                                                                                                            Progression
+       Solutions Engineer                       SOLUTIONS / DEPLOYMENT LEAD
+
+
+
+       Solution Architect                                 AI SOLUTIONS LEADERSHIP                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Credibility
+
+    From building components to owning outcomes.                                                                                                                                                                                                                                                                                              Differentiation
+
+
+
+  WHAT CHANGES ON THE WAY UP
+                                                                                                                                                                                                                                                                                                                                                                                                                               Overview
+
+  Ownership               Vocabulary                    Visibility                                                                                                   Structure
+  From shipping a feature to       From technical language        From working
+  owning whether the client's       alone to technical depth            in a sprint queue to
+  outcome is real.                   paired with business             working daily with client
+                                     framing.                           decision makers.                                                                                            Culmination
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      Evaluation
+
+                                                                                                                                                                                                                                                                   Proof
+
+--- Página 6 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Deﬁnition
+Built where technology, AI, and
+industry converge.                                                                                                                                                                                                                                                                                                                            Opportunity
+
+                                                                                                                                                                                                                                                              Value
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Progression
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Credibility
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Differentiation    Depth in AI &                        Legacy in AI & ML01                          04    Computer Science                     Executive Education
+     Dedicated expertise across AI,                A decade-plus legacy of building AI
+     Data Science, Computer Science                    talent through executive education
+     and Software Engineering,                           in Data Science, Machine Learning                                                                                                                                                                                                                                                                                                                                                                                                                       Overview     backed by specialised departments,             and Artiﬁcial Intelligence.
+      centres and labs.
+
+
+    Technology-ﬁrst                      Strong industry                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Structure02                           05     institution                        engagement
+      Established in 1998 with a singular             A long-standing ecosystem of
+      focus on IT education, research,                     industry partnerships across
+     entrepreneurship and                               research, innovation and
+      innovation.                                       technology.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Culmination
+
+    Research                           Bengaluru technology
+03                         06     expertise                           ecosystem
+     Research spanning Machine                     Located in Electronics City,      Intelligence, Robotics, Data                      Bengaluru - at the heart of India's                                                                       Evaluation
+     Science & AI, Multimodal                         technology ecosystem.
+     Perception and Software
+                                                                                                                                                                                                                                                              Proof
+
+--- Página 7 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            Deﬁnition
+The model is only
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Opportunity
+
+                                                                                                                                                                                                                                                       Value
+
+CONVENTIONAL AI PROGRAMME
+
+
+   Model                    Train                  Evaluate                    Project
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Progression
+
+
+FORWARD DEPLOYED AI ENGINEERING
+  Client Problem              Architect              Build               Integrate                                                                                        Credibility
+
+
+              Deploy             Evaluate             Operate
+
+
+                                 Business Impact                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Differentiation
+
+                                                                                                                                                                                                                                                                                                                                                                                                           Overview
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            Structure
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Culmination
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Evaluation
+
+                                                                                                                                                                                                                                                       Proof
+
+--- Página 8 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Deﬁnition
+ The Programme,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Opportunity at a Glance.
+
+                                                                                                                                                                                                                                                             Value
+       ~120
+                             learning Hours                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Progression
+  6        24                                         Weeks       Months
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Credibility
+            1
+                               Live Capstone    5             1
+       Project deliverables                 Campus Immersion                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Differentiation
+                     IIIT-B
+                         Alumni status                                                                                                                                                                                               OverviewOnline
+
+Online - Live, Recorded, hands-on labs, Campus Immersion
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Structure
+                            IIIT-B
+
+                                   Credential, awarded on completion
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Culmination
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Evaluation
+
+                                                                                                                                                                                                                                                             Proof
+
+--- Página 9 ---
+
+Program Completion Certificate
+
+
+
+
+
+            Executive Post Graduate Certificate in
+            Forward Deployed AI Engineering
+
+
+
+
+
+                                                ...................................          ...................................           ...................................
+                                Debabrata Das       Cmde (Retd.) S R Sridhar           Madhav Rao
+                                            Director                        Registrar                Dean (Academics)
+
+
+
+
+
+Earn valuable credentials with from an institute accredited
+                 with NAAC A+ (2021).
+
+--- Página 10 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Deﬁnition
+From engineer to
+Forward Deployed Engineer.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Opportunity
+
+     Build
+               Discover                                                                                                                                                                                           Value
+
+                             Architect
+
+                                     Deploy
+
+                                                         Deliver                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Progression
+                                               Own
+
+
+
+            M1                M2                  M3                 M4                  M5                  M6
+The curriculum builds the AI and production core ﬁrst, then moves into client discovery,                                                                                            Credibility
+enterprise deployment, and delivery - because an engineer can't scope an AI solution well until
+they know what the technology can and cannot do.
+
+
+
+
+FIVE COURSES + CAPSTONE, 24 WEEKS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Differentiation
+
+
+
+Wk 1-3      Production Engineering Foundations                                                                                                                                                                                                                                                                                                                                                                                                                      Overview
+
+
+Wk 4-9     The AI Build Core - RAG, Agents, Evaluation
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Structure
+Wk 10-13     Client Discovery & Solution Architecture
+
+
+Wk 14-19     Enterprise Deployment, Security & Regulated-Industry Operations
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Culmination
+Wk 20-23    Solution Demonstration, Adoption & Client Delivery
+
+
+          Capstone and 1-day IIIT-B campus immersionWk 24 - 25                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Evaluation
+
+                                                                                                                                                                                                                                                              Proof
+
+--- Página 11 ---
+
+ MODULE 01 · WEEKSWEEKS 1–31–3 · 15 HOURS · FOUNDATIONS
+
+ Course: Production Engineering Foundations
+From code-first to client-first.
+   Your PM asks for an AI feature. You call an API. It works in Postman, fails silently in front of the                                                Structure
+    client, and there is no log to explain why.
+
+
+
+Wk 01   The FDE mandate, the client-ﬁrst mindset,                CODE
+       and the 90-second explain                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Groundwork
+                                                                     TEST
+Wk 02   Production Python - async patterns,
+        FastAPI, Pydantic, secrets, retries, structured
+        logging                                             CONTAINER
+
+Wk 03    Testing, continuous integration, Docker, and              DEPLOY
+         observability instrumentation
+
+                                                          OBSERVE
+
+
+
+      Production Python         Fastapi + Pydantic
+
+      Docker        CI/CD        Observability
+
+
+
+
+
+   MODULE OUTCOME
+   Build software that survives real customer environments
+
+   Readable, production-grade Python with error handling, retries, and graceful degradation -
+   instrumented, tested, and containerised for deployment.
+
+--- Página 12 ---
+
+MODULE 02 · WEEKSWEEKS 4–94–9 · 25 HOURS · SPRINT 1
+
+Course: The AI Build Core - RAG, agents, evaluation
+Build the intelligence enterprises                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Structure
+actually deploy.
+
+  The RAG demo impressed everyone in the room. On production data, faithfulness drops to 40%
+    - and nobody measured it, so nobody knows why.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Engineering
+
+Wk 04   The production LLM stack - context
+       windows, model routing across Claude/
+       Gemini/open-weight, cost & latency
+        tradeoffs                                     MODEL LAYER
+
+Wk 05   Retrieval-augmented generation - the
+      prompt vs. retrieve vs. ﬁne-tune decision,                                                           RETRIEVAL LAYER
+       embeddings, chunking, reranking
+
+Wk 06   Agentic systems and orchestration -
+       graph-based execution, human-in-the-        AGENT / ORCHESTRATION LAYER
+       loop checkpoints
+
+Wk 07   Tool calling and the Model Context
+                                                    EVALUATION & COST LAYER
+        Protocol - building and securing
+     MCP servers
+
+Wk 08   Evaluation, cost, and safety - ﬁxed
+       budget/latency envelopes · Sprint 1
+
+Wk 09   Applied Build Laboratory: Constructing
+      and Evaluating a Production AI Service
+
+
+
+   LLMs     RAG       Agentic AI     MCP        Evaluation      COST
+
+
+
+   SPRINT 1 DELIVERABLE
+  A build under constraint
+
+  Assessed on correctness, robustness, logs, and cost against a ﬁxed budget and service-level
+  agreement.
+
+--- Página 13 ---
+
+ MODULE 03 · WEEKSWEEKS 10–1310–13 · 20 HOURS · SPRINT 2
+
+ Course: Client Discovery & Solution Architecture
+The client's stated problem is
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Structurerarely the real problem.
+
+
+   "Add an AI feature to the product" is not a problem statement. It is the beginning of a discovery
+   conversation most engineers never learn to run.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Translation
+Wk 10    Structured client discovery - a repeatable
+                                               UNSTRUCTURED
+        question framework, real-time synthesis
+                                                   INPUT
+
+Wk 11    Stakeholder mapping - decision-makers,
+        inﬂuencers, blockers, and Indian enterprise       stakeholders · assumptions ·
+                                                                  noise        hierarchy
+
+Wk 12   From problem to solution architecture -
+         constraint-ﬁrst design, the v0 principle
+
+Wk 13    Scoping, Statements of Work, and value               SCOPED BRIEF
+       hypotheses · Sprint 2
+
+
+
+       Discovery          Stakeholder Mapping            Constraint-First Architecture
+
+     Statement of Work
+
+
+
+
+
+    SPRINT 2 DELIVERABLE
+   Discovery and scoping on a deliberately vague brief
+
+   Scored on the questions asked - turning an ambiguous enterprise ask into a one-page solution
+    brief and a Statement of Work.
+
+--- Página 14 ---
+
+ MODULE 04 · WEEKSWEEKS 14–1914–19 · 20 HOURS
+
+ Course: Enterprise Deployment, Security & Regulated-Industry Operations
+A prototype becomes valuable                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      Structure
+only when it survives production.
+
+
+   The feature shipped Friday. Monday, a customer's personal data showed up in a response.
+   There is no audit trail.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      Hardening
+
+Wk 14    Deploying into constrained environments -
+        cloud, on-premise, IAM, staged rollback
+
+                                                 CLOUD     ON-PREMISE
+Wk 15    Production operations - drift detection,
+       nested tracing, incident response with
+         clients in the loop                                 SECURITY / GOVERNANCE /
+                                                     COMPLIANCE BOUNDARY
+
+Wk 16    AI security - prompt injection, poisoned
+          retrieval, tool misuse, red-teaming before go-live
+
+Wk 17   The India regulatory layer - DPDP Act, RBI/
+        IRDAI/TRAI overlays, data sovereignty
+
+Wk 18     Reliability, capacity, and AI FinOps; incident
+       response and post-incident governance
+
+Wk 19   Compliance evidence workshop: building the
+        data-protection readiness assessment
+
+
+       AI Security           Observability         Governance        DPDP ACT
+
+         Reliability
+
+
+
+
+    INDIA DIFFERENTIATOR
+   Regulation taught as design constraint
+
+  DPDP consent and erasure architecture, sectoral overlays, and data residency - built into the
+   deployment, not bolted on afterward.
+
+--- Página 15 ---
+
+MODULE 05 · WEEKSWEEKS 20–2320–23 · 20 HOURS
+
+Course: Solution Demonstration & Client Delivery
+Technical credibility earns attention.
+Business impact earns trust.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Structure
+  The system works. The CFO doesn't trust it, the IT lead won't grant credentials, and the room is
+   losing patience.
+
+
+
+Wk 20  Demo engineering - what to skip, what to mock, what to polish; narrating                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       Persuasion
+        deliberate imperfection
+
+Wk 21   Executive communication - the 90-second explain, non-determinism to a
+        non-technical audience
+
+Wk 22   Objection handling - adversarial questions on cost, risk, and IT approval,
+       without losing trust
+
+Wk 23   Ownership and handover - runbooks, product feedback loop, full FDE
+        interview simulation
+
+
+
+   Demo Engineering      Executive Communication
+
+    Objection Handling     Handover
+
+
+
+
+ MODULE OUTCOME
+ Demonstrate, defend, and deliver
+
+ Present an unﬁnished system credibly to non-technical executives, hand over a working
+ runbook, and perform under the conditions of a real FDE hiring loop.
+
+--- Página 16 ---
+
+ Projects
+
+
+ 01   Enterprise AI Requirement Engineering
+      A mid-sized enterprise asks for "AI to improve operations" and says nothing
+        more. Interview ﬁve stakeholders with competing agendas, separate what
+        they say they want from what they actually need, and turn it into a brief a
+         build team can start from.
+
+
+                Skills - Client Discovery       Stakeholder Mapping      Problem Decomposition
+
+
+             Solution Scoping
+
+
+ 02   AI Readiness & Data Maturity Assessment
+        Before a rupee is spent on building, answer the harder question: can this
+         organisation even support AI? Score seven readiness dimensions against a
+         deliberately messy evidence pack and hand leadership a remediation
+       roadmap they can fund.
+
+
+                Skills -Readiness Assessment      Data Governance       Risk Register
+
+
+         DPDP Act
+
+
+ 03   Production LLM Service Development
+       Prompt it, retrieve it, ﬁne-tune it, or use a classical model? Choose your
+        approach against real latency, cost and data-residency limits, build the
+         service behind a clean API, and evaluate it honestly enough to show where it
+             fails.
+
+
+                Skills -RAG     LLM Engineering      FastAPI      Evaluation Harness
+
+
+             Guardrails
+
+
+ 04  LLMOps, Observability & AI Security Hardening
+       You inherit a working service with no CI/CD, no monitoring, secrets sitting in
+       conﬁg ﬁles and no defence against prompt injection. Make it something a
+        regulated client can actually run in production - and prove it with
+        dashboards.
+
+
+                Skills -CI/CD      Kubernetes      Observability     Prompt Injection
+
+
+           Defence Incident Response
+
+
+ 05   Solution Scoping, Costing & Executive Demo
+      A working service is not a signed engagement. Scope the SOW, cost it in
+         rupees, engineer a demo that survives adversarial questions on risk and IT
+         approval, and hand over something the client team can run after you leave.
+
+
+                Skills -Statement of Work    Demo Engineering      Executive Communication
+
+
+            Objection Handling
+
+
+
+  Disclaimer: These projects are indicative samples.
+ Tools
+
+
+
+
+
+                                                                                       Snyk
+
+
+
+
+
+                                                                                     Pinecone             LangChain
+
+
+
+
+
+ LangGraph             CrewAI            Hugging Face          LangSmith
+
+
+
+     LaunchDarkly        Arize AI (Phoenix)        HashiCorp Vault       Auth0       k6       Postman        Postman
+
+
+     OWASP (GenAI Top 10)
+
+
+
+
+Note: All product and company names are trademarks or registered trademarks of their respective holders; use of them does not imply any afﬁliation
+
+with or endorsement by them.
+
+--- Página 17 ---
+
+C A P S T O N E
+
+The Live Client Engagement & Demo Day - incl. 1-day
+IIIT-B campus immersion
+The Forward
+Deployed Engagement                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Structure
+
+ WEEKSWEEKS 23–2423–24 ·
+
+ A REAL CLIENT BRIEF, OR HIGH-FIDELITY EQUIVALENT, RUN END TO END
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Culmination01  DISCOVER
+      Understand the real problem
+
+02  ARCHITECT
+      Design around enterprise constraints
+
+    BUILD03
+      Develop the AI solution
+
+04 INTEGRATE
+      Connect enterprise data and applications
+
+05  DEPLOY
+       Ship into a realistic environment
+
+06 EVALUATE
+      Measure accuracy, latency, cost, and reliability
+
+07  Number correction
+       Explain architecture, economics, security, and business impact
+
+08 DEMO DAY
+       Present to an expert panel
+
+--- Página 18 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Deﬁnition
+What gets delivered.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              OpportunityWhat gets defended.
+
+
+ CAPSTONE DELIVERABLES                        EVALUATED ON                                                                                                                                                                                                                                                              Value
+
+
+                                                                     Client Problem Accuracy
+      A discovery brief from a live session
+       with a client stakeholder - graded on01                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Progression       the questions asked    25%
+
+02   A solution brief and Statement of                 Solution Quality & Feasibility                                                   Credibility       Work, scoped against real constraints
+        25%
+
+      A working prototype - documented
+03    repository, architecture diagram,                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Differentiation
+       demonstration video
+                                                       Working Prototype
+        30%                                                Overview       Data-Protection compliance audit04
+      and a cost model in rupees
+
+
+
+                                             Q&A & Objection Handling                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Structure
+05   AadversarialDemo DayQ&Apresentation with  20%
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Culmination
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Evaluation
+
+                                                                                                                                                                                                                                                              Proof
+
+--- Página 19 ---
+
+Campus Immersion From deployment to
+demo day at IIIT Bangalore
+
+
+
+
+
+ Campus Immersion     Expert Interaction    Cohort Experience   Demo Day     IIIT-B Credential
+
+
+One day, on campus at IIIT-B: present your capstone, network with faculty and industry panels,
+and run real client discovery - hands-on, start to ﬁnish
+
+Build the system. Own the deployment.
+Lead the outcome.
+
+
+
+  Apply to the Executive Post Graduate Programme in Forward Deployed AI Engineering
+
+
+
+Travel and accommodation for the campus immersion are the learner's responsibility.
+Tools, model families, and case studies are reviewed each cohort; named technologies
+are illustrative and may be updated without changing learning outcomes.
+
+--- Página 20 ---
+
+Faculty
+
+
+
+
+                     Chandrashekar Ramanathan
+                          Professor, IIIT Bangalore
+
+
+                               Prof. Chandrashekar is a faculty member at IIIT Bangalore
+                           since 2007 serving as professor, researcher and administrator.
+                    He has been working in the ﬁeld of Computing for over 25
+                           years in various capacities across industry and academia.
+
+
+
+
+                 V Sridhar
+                          Professor, IIIT Bangalore
+
+
+                             Dr. V. Sridhar, a professor at IIIT Bangalore's CITAPP, specializes
+                              in telecommunicatiaons technology, management, and
+                            regulation. He has co-authored two books, published numerous
+                               articles in leading journals, and written about 300 articles on
+                       Telecom and IT in major business newspapers and magazines.
+
+
+
+
+                      Vivek Yadav
+                      Technology Ofﬁcer & Adjunct faculty,
+                                   IIIT Bangalore
+
+                          Vivek Yadav is currently the Technology Ofﬁcer at IIIT
+                          Bangalore. Vivek Yadav is also Adjunct Faculty at IIIT
+                        Bangalore since August 2017.
+
+
+
+
+Industry Experts
+
+
+                    Shashank Srivastava
+                          Principal Forward Deployed Engineer (AI)
+
+
+                    An IIM Lucknow alumnus with 14+ years of experience in
+                        product leadership, enterprise AI, and Agentic AI, having
+                      worked with Adobe and Wells Fargo.
+
+
+
+
+                           Indrajit S.
+                     Co-Founder & CTO
+
+
+                            13+ years of experience in data engineering and AI, specializing
+                              in Generative AI, AI agents, and production-ready enterprise AI
+                            solutions as Co-Founder and CTO of CellStrat.
+
+--- Página 21 ---
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                           Deﬁnition
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Opportunity
+
+                                                                                                                                                                                                                                                      ValueGraduate with
+evidence - not just
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Progressionknowledge.
+
+
+Production                  Enterprise                  AgenticAI Application           RAG System             Workﬂow                                                                                                          Credibility
+
+
+
+
+Solution                              Client                     Statement
+Architecture                           Discovery Brief                of Work                                                                                                                                                                 Differentiation
+
+Evaluation               Deployment                Cost                                                                                                      Overview
+Framework                 Architecture              Model
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                           Structure
+Executive Demo
+
+
+ Ten artefacts. One question every hiring manager will ask:                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Culmination
+  can you actually do this? The portfolio answers it.
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Evaluation
+
+                                                                                                                                                                                                                                                      Proof
+
+--- Página 22 ---
+
+Career Support
+
+
+         Placement Support
+            Career and interview preparation content.
+           AI-powered resume & LinkedIn builder.
+
+
+                          Job portal Access
+                                     Explore relevant career opportunities
+                                 through a dedicated job portal helping you
+                                    take the next step in your career journey.
+
+
+
+
+
+                                                     1:1 Career Coaching
+                                         Receive end-to-end guidance from career
+                                       coaches on self-assessment, goal setting,
+                                    resume building, LinkedIn optimisation,
+                                               strategic job search, interview preparation
+                                   and conﬁdence boosting.
+
+
+
+
+                               Just-in-Time (JIT)
+                       Mock Interview Support
+                                    Learners will receive 1 mock interview
+                                   support before their actual interview.
+
+
+
+
+           Ofﬂine Networking Events
+            Learners will gain access to industry expert webinars,
+            panel discussions, and alumni networking
+             events.
+
+--- Página 23 ---
+
+       About IIITB
+             The International Institute of
+         Information Technology Bangalore (IIITB)
+Established in 1998, IIITB is a premier institute known for its interdisciplinary
+  approach, integrating technology with social sciences. Supported by the
+    Government of Karnataka and the IT industry, IIITB fosters strong
+ academic-industry partnerships and attracts top talent from across India
+        and abroad through its merit-based selection process.
+
+  The institute has graduated over 3,500 students, many of whom work at
+ leading IT companies globally. With a focus on research and development
+  in ﬁelds like Artiﬁcial Intelligence (AI) and Machine Learning (ML), IIITB is
+                 recognised as a leader in AI education.
+
+   Ranked 69th in the Engineering category of the National Institutional
+  Ranking Framework (NIRF) in 2025, IIITB continues to excel in education
+ and research, making it a preferred destination for aspiring technologists
+                      and future leaders.
+
+
+
+
+
+                AICTE         UGC
+
+--- Página 24 ---
+
+ABOUT
+
+
+
+
+“upGrad is a leading global
+learning and workforce
+development company. We’re
+on a single-minded mission of
+powering career success for
+every member of the global              GSV EDTECH 150
+                                          Top 150 Most Transformative
+workforce as their trusted                 Growth Companies
+lifelong learning partner.
+Established in 2015, we have                                     BRANDON HALL
+over 10 million learners who              GOLD AWARDS
+                                                    15+ awards across 2 years
+have upskilled in a range of
+online and ofﬂine programs
+from top universities in India           PROMISING BRAND 2022
+and the world.”                            The Economic Times
+
+
+                                       EDUCATION COMPANY
+                                         OF THE YEAR
+                                          VC Circle, 2022
+
+
+
+                                                    Entrepreneur India
+                                          EDUCATION INNOVATION
+                                        AWARDS 2020
+                                                   Best Communication &
+                                                    Teaching Platform
+
+
+
+
+
+Ronnie Screwvala
+Co-founder & Executive Chairman
+
+--- Página 25 ---
+
+Enrol in 4 small steps,
+Then take a giant leap.
+
+
+
+
+  STEP 1                       Submit Your
+                                     Application
+
+
+
+
+
+  STEP 2                        Get
+                                       Shortlisted
+
+
+
+
+  STEP 3                          Receive
+                                  Your Offer
+
+
+
+
+
+  STEP 4                         Block
+                                  Your Seat
+
+--- Página 26 ---
+
+ Write to us:
+ admissions@upgrad.com
+
+  Visit us at:
+ www.upgrad.com
+
+  Call: 1800-210-2020
+
+
+LET’S TALK

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "feature": "003-painel-cursos",
+  "findings": [],
+  "tasks": "7/7",
+  "tests": {
+    "integrated": 65,
+    "failed": 0,
+    "contractLocks": [
+      "001",
+      "002",
+      "003"
+    ],
+    "browser": "passed; isolated writes and real read-only collection"
+  },
+  "requirements": {
+    "FR-001": "service.getDashboard; app search/quality/manual filters",
+    "FR-002": "editorial review linked by runId; separate awaitingReview count",
+    "FR-003": "pendingFor aggregates attempts/current curriculum gaps, document diagnostics notice",
+    "FR-004": "registered syllabus derivative; originals with source/date/method/hash and verified downloads",
+    "FR-005": "addProgram uses recordSearch, insufficient reputation and immutable snapshots",
+    "FR-006": "importFile preserves bytes, max25MiB, no arbitrary client file path or auto verification",
+    "FR-007": "loopback server, exact host/origin, attachment-only registered material endpoints",
+    "FR-008": "core locks/snapshots, byte/hash verification, recovery E2E,190+119 preserved hashes",
+    "FR-009": "inline forms, status messages, guide and recovery after initial/empty failure"
+  },
+  "manualLimitations": [
+    "Chromium headless only, no physical mobile device or screen reader",
+    "Manual upload awaits later curricular review; no extraction/OCR",
+    "No deployment or external collection changed"
+  ],
+  "taskFileSha256": "19ab22804dc0ddc4f87010be932cbfe5df127802010c6af5408bd8243df31ea5"
+}

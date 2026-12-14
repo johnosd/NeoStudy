@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "revision": 7,
+  "projectId": "515f6538-0448-4efa-b57f-1b47efc2ed6e",
+  "writtenAt": "2026-12-02T20:54:48.189Z",
+  "searches": [
+    {
+      "id": "25144c1f-3deb-4427-93cc-1ab8a5f87a08",
+      "createdAt": "2026-12-02T20:54:48.188Z",
+      "topic": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "queries": [
+        "\"forward deployed engineer\" AI course training academy bootcamp ...",
+        "\"forward deployed engineer\" AI course training academy bootcamp",
+        "\"forward deployed engineering\" AI training course certification customer deployment",
+        "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft",
+        "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+      ],
+      "limitations": [
+        "A pesquisa consultou páginas públicas dos provedores. A qualidade do ensino, o reconhecimento das credenciais e os resultados profissionais não foram verificados de forma independente.",
+        "A Emergera e a Krish Naik anunciam turmas iniciadas em outubro de 2026. A pesquisa não confirmou datas de novas turmas. A residência da Anthropic exige indicação pela organização do participante.",
+        "Para o bootcamp da Krish Naik, a página de inscrição informa cinco meses, enquanto o roteiro público do mesmo provedor descreve seis. A duração apresentada abaixo segue a página de inscrição.",
+        "Pesquisa inicial de referências. Originais e conteúdos programáticos ainda precisam de coleta e avaliação; resultados não comprovam reputação."
+      ],
+      "references": [
+        "research-2ea1f687448da8f5f292edb0",
+        "research-bfc4355d370530a85bd88314",
+        "research-496efc7bac557e63ac207066",
+        "research-4704112dfea965992a6f7b94",
+        "research-446f6f25613d871b3b73da7d",
+        "research-0ec426b1543fc3454bf836af",
+        "research-ff69a15428bdf97c6dbf3c55"
+      ],
+      "referenceVersions": [
+        {
+          "id": "research-2ea1f687448da8f5f292edb0",
+          "name": "Post Graduate Program in Forward Deployed Engineering & Applied AI Solutions",
+          "provider": "FDE Academy (Futurense)",
+          "url": "https://fde.academy/",
+          "language": "Inglês",
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "direct",
+          "relevance": "Formação de 32 semanas que combina engenharia de IA aplicada com descoberta de necessidades, definição de escopo, comunicação com partes interessadas e transferência da solução. Inclui LLMs, RAG, agentes, avaliação e implantação em produção. A página anuncia uma turma com início em 14 de dezembro de 2026.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        },
+        {
+          "id": "research-bfc4355d370530a85bd88314",
+          "name": "Frontier Deployed Engineer Residency",
+          "provider": "Anthropic — Claude Frontier Academy",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "language": null,
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "direct",
+          "relevance": "A etapa presencial simula uma implantação empresarial, da escolha do caso de uso à revisão de segurança e à transferência da solução. Após avaliação, os participantes aprovados passam a uma residência de 12 semanas, na qual lideram um projeto real com Claude na própria organização.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        },
+        {
+          "id": "research-496efc7bac557e63ac207066",
+          "name": "Forward Deployed Engineer Bootcamp",
+          "provider": "Emergera",
+          "url": "https://emergera.ai/fde-bootcamp",
+          "language": "Inglês",
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "direct",
+          "relevance": "Bootcamp intermediário de quatro semanas e 32 horas ao vivo. Percorre o trabalho com o cliente da descoberta à entrega em produção, incluindo integração com APIs, bancos de dados e identidade corporativa, prototipagem, RAG e requisitos de segurança, confiabilidade e custo.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        },
+        {
+          "id": "research-4704112dfea965992a6f7b94",
+          "name": "AI Forward Deployed Engineer Bootcamp",
+          "provider": "Krish Naik",
+          "url": "https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14",
+          "language": null,
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "direct",
+          "relevance": "Bootcamp anunciado como formação de cinco meses, com dois projetos finais que simulam entregas para clientes. Combina implantação na AWS, integração com sistemas legados e observabilidade com descoberta técnica, definição do escopo, apresentação de retorno sobre investimento, testes de aceitação e transferência operacional.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        },
+        {
+          "id": "research-446f6f25613d871b3b73da7d",
+          "name": "Certified Forward Deployed Engineer",
+          "provider": "Global Skill Development Council (GSDC)",
+          "url": "https://www.gsdcouncil.org/certification-program/forward-deployed-engineer-certificate-program",
+          "language": null,
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "direct",
+          "relevance": "Programa de 90 dias com instrução ao vivo, atividades práticas e exame. Combina Python, APIs, RAG e agentes com descoberta do problema e relacionamento com o cliente. O projeto final percorre as etapas de prova de conceito, produto mínimo viável e produção.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        },
+        {
+          "id": "research-0ec426b1543fc3454bf836af",
+          "name": "Generative AI Engineering with Databricks",
+          "provider": "Databricks Academy",
+          "url": "https://partner-academy.databricks.com/learn/courses/1980/generative-ai-engineering-with-databricks",
+          "language": "Inglês",
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "adjacent",
+          "relevance": "Treinamento com instrutor em quatro módulos de quatro horas. Os laboratórios cobrem criação de agentes com RAG, avaliação, implantação e monitoramento em produção no Databricks. Complementa a formação em FDE na operação de soluções de IA para clientes que usam a plataforma.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        },
+        {
+          "id": "research-ff69a15428bdf97c6dbf3c55",
+          "name": "AI Engineering: Building and Deploying AI Applications Series",
+          "provider": "Coursera, com conteúdo de DeepLearning.AI, IBM, Vanderbilt University e outros",
+          "url": "https://www.coursera.org/series/ai-engineering-building-deploying-ai-applications",
+          "language": null,
+          "consultedAt": "2026-12-02T20:54:48.177Z",
+          "relationship": "adjacent",
+          "relevance": "Trilha autodirigida de 29 cursos para desenvolvedores e profissionais de dados. Cobre aplicações com LLMs, RAG, sistemas multiagentes, avaliação e implantação. Serve para aprofundar a engenharia de aplicações de IA que sustenta a entrega técnica a clientes.",
+          "reputation": {
+            "state": "insufficient",
+            "evidence": [],
+            "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+          },
+          "prioritized": false,
+          "links": []
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "research-2ea1f687448da8f5f292edb0",
+      "name": "Post Graduate Program in Forward Deployed Engineering & Applied AI Solutions",
+      "provider": "FDE Academy (Futurense)",
+      "url": "https://fde.academy/",
+      "language": "Inglês",
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "direct",
+      "relevance": "Formação de 32 semanas que combina engenharia de IA aplicada com descoberta de necessidades, definição de escopo, comunicação com partes interessadas e transferência da solução. Inclui LLMs, RAG, agentes, avaliação e implantação em produção. A página anuncia uma turma com início em 14 de dezembro de 2026.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    },
+    {
+      "id": "research-bfc4355d370530a85bd88314",
+      "name": "Frontier Deployed Engineer Residency",
+      "provider": "Anthropic — Claude Frontier Academy",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "language": null,
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "direct",
+      "relevance": "A etapa presencial simula uma implantação empresarial, da escolha do caso de uso à revisão de segurança e à transferência da solução. Após avaliação, os participantes aprovados passam a uma residência de 12 semanas, na qual lideram um projeto real com Claude na própria organização.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    },
+    {
+      "id": "research-496efc7bac557e63ac207066",
+      "name": "Forward Deployed Engineer Bootcamp",
+      "provider": "Emergera",
+      "url": "https://emergera.ai/fde-bootcamp",
+      "language": "Inglês",
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "direct",
+      "relevance": "Bootcamp intermediário de quatro semanas e 32 horas ao vivo. Percorre o trabalho com o cliente da descoberta à entrega em produção, incluindo integração com APIs, bancos de dados e identidade corporativa, prototipagem, RAG e requisitos de segurança, confiabilidade e custo.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    },
+    {
+      "id": "research-4704112dfea965992a6f7b94",
+      "name": "AI Forward Deployed Engineer Bootcamp",
+      "provider": "Krish Naik",
+      "url": "https://www.krishnaik.in/liveclass2/Forward_Deployed_Engineer?id=14",
+      "language": null,
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "direct",
+      "relevance": "Bootcamp anunciado como formação de cinco meses, com dois projetos finais que simulam entregas para clientes. Combina implantação na AWS, integração com sistemas legados e observabilidade com descoberta técnica, definição do escopo, apresentação de retorno sobre investimento, testes de aceitação e transferência operacional.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    },
+    {
+      "id": "research-446f6f25613d871b3b73da7d",
+      "name": "Certified Forward Deployed Engineer",
+      "provider": "Global Skill Development Council (GSDC)",
+      "url": "https://www.gsdcouncil.org/certification-program/forward-deployed-engineer-certificate-program",
+      "language": null,
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "direct",
+      "relevance": "Programa de 90 dias com instrução ao vivo, atividades práticas e exame. Combina Python, APIs, RAG e agentes com descoberta do problema e relacionamento com o cliente. O projeto final percorre as etapas de prova de conceito, produto mínimo viável e produção.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    },
+    {
+      "id": "research-0ec426b1543fc3454bf836af",
+      "name": "Generative AI Engineering with Databricks",
+      "provider": "Databricks Academy",
+      "url": "https://partner-academy.databricks.com/learn/courses/1980/generative-ai-engineering-with-databricks",
+      "language": "Inglês",
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "adjacent",
+      "relevance": "Treinamento com instrutor em quatro módulos de quatro horas. Os laboratórios cobrem criação de agentes com RAG, avaliação, implantação e monitoramento em produção no Databricks. Complementa a formação em FDE na operação de soluções de IA para clientes que usam a plataforma.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    },
+    {
+      "id": "research-ff69a15428bdf97c6dbf3c55",
+      "name": "AI Engineering: Building and Deploying AI Applications Series",
+      "provider": "Coursera, com conteúdo de DeepLearning.AI, IBM, Vanderbilt University e outros",
+      "url": "https://www.coursera.org/series/ai-engineering-building-deploying-ai-applications",
+      "language": null,
+      "consultedAt": "2026-12-02T20:54:48.177Z",
+      "relationship": "adjacent",
+      "relevance": "Trilha autodirigida de 29 cursos para desenvolvedores e profissionais de dados. Cobre aplicações com LLMs, RAG, sistemas multiagentes, avaliação e implantação. Serve para aprofundar a engenharia de aplicações de IA que sustenta a entrega técnica a clientes.",
+      "reputation": {
+        "state": "insufficient",
+        "evidence": [],
+        "explanation": "Pesquisa inicial; reputação independente, ementa e superioridade comparativa ainda não verificadas."
+      },
+      "prioritized": false,
+      "links": []
+    }
+  ],
+  "materials": [],
+  "attempts": [],
+  "collections": [],
+  "learningProgram": {
+    "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+    "createdAt": "2026-12-02T20:54:06.723Z"
+  },
+  "researchRuns": [
+    {
+      "id": "c1800519-2813-4781-81a3-6c53dbf4c88b",
+      "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "status": "completed",
+      "createdAt": "2026-12-02T20:54:06.723Z",
+      "queries": [
+        "\"forward deployed engineer\" AI course training academy bootcamp ...",
+        "\"forward deployed engineer\" AI course training academy bootcamp",
+        "\"forward deployed engineering\" AI training course certification customer deployment",
+        "AI solutions engineer customer deployment generative AI course AI agents production academy DeepLearning.AI Databricks Microsoft",
+        "Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+      ],
+      "referenceIds": [
+        "research-2ea1f687448da8f5f292edb0",
+        "research-bfc4355d370530a85bd88314",
+        "research-496efc7bac557e63ac207066",
+        "research-4704112dfea965992a6f7b94",
+        "research-446f6f25613d871b3b73da7d",
+        "research-0ec426b1543fc3454bf836af",
+        "research-ff69a15428bdf97c6dbf3c55"
+      ],
+      "limitations": [
+        "A pesquisa consultou páginas públicas dos provedores. A qualidade do ensino, o reconhecimento das credenciais e os resultados profissionais não foram verificados de forma independente.",
+        "A Emergera e a Krish Naik anunciam turmas iniciadas em outubro de 2026. A pesquisa não confirmou datas de novas turmas. A residência da Anthropic exige indicação pela organização do participante.",
+        "Para o bootcamp da Krish Naik, a página de inscrição informa cinco meses, enquanto o roteiro público do mesmo provedor descreve seis. A duração apresentada abaixo segue a página de inscrição.",
+        "Pesquisa inicial de referências. Originais e conteúdos programáticos ainda precisam de coleta e avaliação; resultados não comprovam reputação."
+      ],
+      "progress": [
+        {
+          "at": "2026-12-02T20:54:06.741Z",
+          "message": "Iniciando pesquisa de referências na web."
+        },
+        {
+          "at": "2026-12-02T20:54:18.103Z",
+          "message": "Consulta: \"forward deployed engineer\" AI course training academy bootcamp ..."
+        },
+        {
+          "at": "2026-12-02T20:54:23.142Z",
+          "message": "Consulta: Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+        }
+      ],
+      "startedAt": "2026-12-02T20:54:06.734Z",
+      "evidence": {
+        "id": "334f2ab7-d450-4296-85cd-eeacb3fd48e2",
+        "relativePath": "data/pesquisas/334f2ab7-d450-4296-85cd-eeacb3fd48e2-pesquisa.json",
+        "sha256": "634c86f2f551a4b985d1051d920a8805e4f488c9642ad0a09ea09dfa477b736b",
+        "byteLength": 19900,
+        "obtainedAt": "2026-12-02T20:54:48.188Z",
+        "mediaType": "application/json"
+      },
+      "finishedAt": "2026-12-02T20:54:48.189Z"
+    }
+  ]
+}

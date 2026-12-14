@@ -1,0 +1,53 @@
+{
+  "runId": "e46b7d2e-6856-4770-b45c-995d038bb834",
+  "status": "verified",
+  "baselinePreserved": 24,
+  "allHashesVerified": 119,
+  "pages": 6,
+  "sections": 77,
+  "items": 1729,
+  "courses": [
+    {
+      "title": "Inteligência Aumentada com RAG, GraphRAG e Agentic RAG",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\ae3064d3-ed6b-43fb-aa00-800d30d7698b-dsa-curso-1-e46b7d2e-6856-4770-b45c-995d038bb834.md",
+      "status": "verified",
+      "sections": 17,
+      "items": 412
+    },
+    {
+      "title": "Construção e Deploy de Agentes de IA",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\b5b72910-29f8-4ead-8b83-1a876e6b14b5-dsa-curso-2-e46b7d2e-6856-4770-b45c-995d038bb834.md",
+      "status": "verified",
+      "sections": 23,
+      "items": 534
+    },
+    {
+      "title": "Arquitetura de Sistemas com Agentes de IA: Design Patterns, Context Engineering e Engenharia de Confiabilidade",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\bd97cb4d-a8a3-48b0-90f7-a3403f45bf1b-dsa-curso-3-e46b7d2e-6856-4770-b45c-995d038bb834.md",
+      "status": "verified",
+      "sections": 18,
+      "items": 348
+    },
+    {
+      "title": "Integração de Sistemas, Model Serving, Design e Deploy de APIs Para Aplicações de IA",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\1509cd29-ffa0-4042-8e10-535427836ee8-dsa-curso-4-e46b7d2e-6856-4770-b45c-995d038bb834.md",
+      "status": "verified",
+      "sections": 19,
+      "items": 435
+    }
+  ],
+  "indexPath": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\dsa-ementas.md",
+  "unreviewed": [
+    "iiitb",
+    "gsdc",
+    "data-school",
+    "alura",
+    "platzi",
+    "datacamp",
+    "aiu",
+    "iit-patna",
+    "fdengineer",
+    "coderhouse",
+    "infinity"
+  ]
+}

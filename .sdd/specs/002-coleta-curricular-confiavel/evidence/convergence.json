@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02T17:52:39.713Z",
+  "findings": [],
+  "checks": [
+    {
+      "origin": "FR-001/002",
+      "evidence": "evaluateCurriculum; DOM scope, topics and raw evidence; C01/C02"
+    },
+    {
+      "origin": "FR-003/006 SC-002/005",
+      "evidence": "persistMaterial and panel materialId; baseline 24/24; all 119 hashes"
+    },
+    {
+      "origin": "FR-004/007/008 SC-003",
+      "evidence": "BFS, links, limits and aggregate; C03/C04"
+    },
+    {
+      "origin": "FR-005/010 SC-004",
+      "evidence": "captureBrowserPage; real DSA 4/4, 77 sections, 1729 items"
+    },
+    {
+      "origin": "FR-009/011",
+      "evidence": "curriculum-report, report.curriculum, CLI test; old references not_evaluated"
+    },
+    {
+      "origin": "FR-012",
+      "evidence": "PDF preserved and pending extraction; curriculum.test PDF case"
+    },
+    {
+      "origin": "SC-001/006",
+      "evidence": "54/54 final suite; fixture browser and real-validation.md distinct"
+    }
+  ],
+  "contractsPassed": 10,
+  "tasksSha256": "97551d4ccb9f2aa313d5412ab825ca4c0519315dd06eb052798932bc6b7000a2",
+  "readme": "Já atualizado na execução; nenhuma edição adicional necessária."
+}

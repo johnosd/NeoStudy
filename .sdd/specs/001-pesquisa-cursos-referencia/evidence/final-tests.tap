@@ -1,0 +1,220 @@
+TAP version 13
+# Subtest: data da pasta respeita meia-noite no fuso de São Paulo
+ok 1 - data da pasta respeita meia-noite no fuso de São Paulo
+  ---
+  duration_ms: 17.048
+  type: 'test'
+  ...
+# Subtest: links válidos são normalizados e URLs externas ou sem ID são rejeitadas
+ok 2 - links válidos são normalizados e URLs externas ou sem ID são rejeitadas
+  ---
+  duration_ms: 0.7928
+  type: 'test'
+  ...
+# Subtest: descrição extensa é expandida e extraída até o fim; anúncio encerrado é rejeitado
+ok 3 - descrição extensa é expandida e extraída até o fim; anúncio encerrado é rejeitado
+  ---
+  duration_ms: 584.1269
+  type: 'test'
+  ...
+# Subtest: C01 FR-001 FR-002 SC-001 US1: cria projetos distintos e ambas as pastas
+ok 4 - C01 FR-001 FR-002 SC-001 US1: cria projetos distintos e ambas as pastas
+  ---
+  duration_ms: 47.5249
+  type: 'test'
+  ...
+# Subtest: C02 FR-003 US1/AC3 Constitution IV: retoma por identidade e rejeita saída da raiz
+ok 5 - C02 FR-003 US1/AC3 Constitution IV: retoma por identidade e rejeita saída da raiz
+  ---
+  duration_ms: 24.2218
+  type: 'test'
+  ...
+# Subtest: C03 FR-009 FR-010 FR-011 FR-013 FR-016 SC-004: conserva bytes e continua após pendência e falha
+ok 6 - C03 FR-009 FR-010 FR-011 FR-013 FR-016 SC-004: conserva bytes e continua após pendência e falha
+  ---
+  duration_ms: 75.5839
+  type: 'test'
+  ...
+# Subtest: C04 FR-012 FR-015 SC-006 Constitution II: resumo nunca conta como integral e pendências são explícitas
+ok 7 - C04 FR-012 FR-015 SC-006 Constitution II: resumo nunca conta como integral e pendências são explícitas
+  ---
+  duration_ms: 54.5368
+  type: 'test'
+  ...
+# Subtest: C05 FR-014 SC-003 SC-005 Constitution I IV: arquivo manual exige verificação e preserva versões
+ok 8 - C05 FR-014 SC-003 SC-005 Constitution I IV: arquivo manual exige verificação e preserva versões
+  ---
+  duration_ms: 97.6666
+  type: 'test'
+  ...
+# Subtest: HTTP público preserva bytes sem truncar e identifica original
+ok 9 - HTTP público preserva bytes sem truncar e identifica original
+  ---
+  duration_ms: 33.5202
+  type: 'test'
+  ...
+# Subtest: destinos locais/privados/reservados e credenciais são recusados, inclusive em redirects
+ok 10 - destinos locais/privados/reservados e credenciais são recusados, inclusive em redirects
+  ---
+  duration_ms: 3.2564
+  type: 'test'
+  ...
+# Subtest: cadastro e restrição geram pendência; remoção é distinta de falha e PDF inválido é rejeitado
+ok 11 - cadastro e restrição geram pendência; remoção é distinta de falha e PDF inválido é rejeitado
+  ---
+  duration_ms: 3.0198
+  type: 'test'
+  ...
+# Subtest: limite de tamanho, resposta parcial e loops de redirect não são materiais integrais
+ok 12 - limite de tamanho, resposta parcial e loops de redirect não são materiais integrais
+  ---
+  duration_ms: 1.6689
+  type: 'test'
+  ...
+# Subtest: timeout aborta o transporte e não retorna bytes incompletos
+ok 13 - timeout aborta o transporte e não retorna bytes incompletos
+  ---
+  duration_ms: 11.0017
+  type: 'test'
+  ...
+# Subtest: captura mantém DOM exportado e recusa truncamento declarado
+ok 14 - captura mantém DOM exportado e recusa truncamento declarado
+  ---
+  duration_ms: 37.9209
+  type: 'test'
+  ...
+# Subtest: formulário auxiliar não descarta currículo público; brochure restrita fica separada
+ok 15 - formulário auxiliar não descarta currículo público; brochure restrita fica separada
+  ---
+  duration_ms: 1.8517
+  type: 'test'
+  ...
+# Subtest: login auxiliar em formação pública sem a palavra syllabus não bloqueia a página
+ok 16 - login auxiliar em formação pública sem a palavra syllabus não bloqueia a página
+  ---
+  duration_ms: 1.4311
+  type: 'test'
+  ...
+# Subtest: blocos especiais não bloqueiam faixas públicas vizinhas por engano
+ok 17 - blocos especiais não bloqueiam faixas públicas vizinhas por engano
+  ---
+  duration_ms: 0.3928
+  type: 'test'
+  ...
+# Subtest: CLI exige raiz e aceita criar/retomar sem projeto implícito
+ok 18 - CLI exige raiz e aceita criar/retomar sem projeto implícito
+  ---
+  duration_ms: 4260.942
+  type: 'test'
+  ...
+# Subtest: CLI report gera JSON/Markdown e códigos distinguem lacuna de erro de entrada
+ok 19 - CLI report gera JSON/Markdown e códigos distinguem lacuna de erro de entrada
+  ---
+  duration_ms: 1402.7445
+  type: 'test'
+  ...
+# Subtest: E2E local fictício: pesquisa, captura, falha, relatório e importação manual em nova sessão
+ok 20 - E2E local fictício: pesquisa, captura, falha, relatório e importação manual em nova sessão
+  ---
+  duration_ms: 4573.7018
+  type: 'test'
+  ...
+# Subtest: nomes inseguros não escapam do projeto e versões preservam bytes anteriores
+ok 21 - nomes inseguros não escapam do projeto e versões preservam bytes anteriores
+  ---
+  duration_ms: 99.5555
+  type: 'test'
+  ...
+# Subtest: falha externa nova não apaga cobertura anterior e erro não expõe segredos
+ok 22 - falha externa nova não apaga cobertura anterior e erro não expõe segredos
+  ---
+  duration_ms: 77.8352
+  type: 'test'
+  ...
+# Subtest: falha de publicação interrompe lote, conserva revisão e deixa bytes órfãos recuperáveis
+ok 23 - falha de publicação interrompe lote, conserva revisão e deixa bytes órfãos recuperáveis
+  ---
+  duration_ms: 78.9428
+  type: 'test'
+  ...
+# Subtest: dados manuais sem origem não resolvem pendência e arquivo não verificado a mantém
+ok 24 - dados manuais sem origem não resolvem pendência e arquivo não verificado a mantém
+  ---
+  duration_ms: 66.6612
+  type: 'test'
+  ...
+# Subtest: alteração posterior de bytes é detectada pelo relatório
+ok 25 - alteração posterior de bytes é detectada pelo relatório
+  ---
+  duration_ms: 63.4419
+  type: 'test'
+  ...
+# Subtest: acesso público revisto resolve falso bloqueio sem alegar integralidade; brochure continua pendente
+ok 26 - acesso público revisto resolve falso bloqueio sem alegar integralidade; brochure continua pendente
+  ---
+  duration_ms: 95.764
+  type: 'test'
+  ...
+# Subtest: importação manual sem verificação permanece parcial mesmo sem pendência anterior
+ok 27 - importação manual sem verificação permanece parcial mesmo sem pendência anterior
+  ---
+  duration_ms: 82.4147
+  type: 'test'
+  ...
+# Subtest: nome vazio é rejeitado e nomes Windows/caminhos são normalizados dentro da raiz
+ok 28 - nome vazio é rejeitado e nomes Windows/caminhos são normalizados dentro da raiz
+  ---
+  duration_ms: 61.3146
+  type: 'test'
+  ...
+# Subtest: colisão de GUID preserva o projeto existente e tenta outro identificador
+ok 29 - colisão de GUID preserva o projeto existente e tenta outro identificador
+  ---
+  duration_ms: 37.2613
+  type: 'test'
+  ...
+# Subtest: lock ocupado é explícito; mutação serializada conserva revisões anteriores
+ok 30 - lock ocupado é explícito; mutação serializada conserva revisões anteriores
+  ---
+  duration_ms: 36.0787
+  type: 'test'
+  ...
+# Subtest: revisão publicada corrompida não retorna silenciosamente à anterior
+ok 31 - revisão publicada corrompida não retorna silenciosamente à anterior
+  ---
+  duration_ms: 34.1486
+  type: 'test'
+  ...
+# Subtest: junction de projeto ou de dados é rejeitada sem modificar destino externo
+ok 32 - junction de projeto ou de dados é rejeitada sem modificar destino externo
+  ---
+  duration_ms: 32.9574
+  type: 'test'
+  ...
+# Subtest: valida metadados e exige fonte para reputação documentada antes de persistir
+ok 33 - valida metadados e exige fonte para reputação documentada antes de persistir
+  ---
+  duration_ms: 33.4511
+  type: 'test'
+  ...
+# Subtest: idioma original, aliases e histórico persistem em nova sessão
+ok 34 - idioma original, aliases e histórico persistem em nova sessão
+  ---
+  duration_ms: 53.773
+  type: 'test'
+  ...
+# Subtest: busca vazia é explícita; seleção vazia não significa todas e ID ausente é rejeitado
+ok 35 - busca vazia é explícita; seleção vazia não significa todas e ID ausente é rejeitado
+  ---
+  duration_ms: 47.3382
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9301.4707

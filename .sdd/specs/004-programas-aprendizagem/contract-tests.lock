@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "runner": "node:test",
+  "count": 5,
+  "files": [
+    {
+      "path": "tests/contracts/004-programas-aprendizagem.test.cjs",
+      "sha256": "cb2324643bc54973da9a6c4ee7c394782c32e7a008f49f38334ffc08490b2019"
+    }
+  ]
+}

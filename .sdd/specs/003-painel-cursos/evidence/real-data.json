@@ -1,0 +1,163 @@
+{
+  "at": "2026-12-02T21:08:32.184Z",
+  "projectId": "3e99d41a-40da-450a-af6d-1ef59ce34d9d",
+  "revision": 162,
+  "dataWrittenAt": "2026-12-02T18:27:18.685Z",
+  "counts": {
+    "total": 20,
+    "materials": 190,
+    "pendingPrograms": 13,
+    "awaitingReview": 0,
+    "verified": 7,
+    "documento_conferido": 2,
+    "partial": 8,
+    "insufficient": 0,
+    "acesso_pendente": 3,
+    "not_evaluated": 0
+  },
+  "registeredHashesVerified": 190,
+  "historicalBaselineVerified": 119,
+  "details": [
+    {
+      "id": "iiitb",
+      "status": "documento_conferido",
+      "hasSyllabus": true,
+      "materials": 10,
+      "pending": 15
+    },
+    {
+      "id": "gsdc",
+      "status": "documento_conferido",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 3
+    },
+    {
+      "id": "data-school",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 1
+    },
+    {
+      "id": "dsa",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 84,
+      "pending": 0
+    },
+    {
+      "id": "alura",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 9,
+      "pending": 0
+    },
+    {
+      "id": "platzi",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 0
+    },
+    {
+      "id": "datacamp",
+      "status": "acesso_pendente",
+      "hasSyllabus": false,
+      "materials": 0,
+      "pending": 3
+    },
+    {
+      "id": "aiu",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 2
+    },
+    {
+      "id": "iit-patna",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 2
+    },
+    {
+      "id": "fdengineer",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 0
+    },
+    {
+      "id": "coderhouse",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 8,
+      "pending": 12
+    },
+    {
+      "id": "infinity",
+      "status": "acesso_pendente",
+      "hasSyllabus": false,
+      "materials": 0,
+      "pending": 3
+    },
+    {
+      "id": "emergera",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 8,
+      "pending": 0
+    },
+    {
+      "id": "traversaal",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 6,
+      "pending": 1
+    },
+    {
+      "id": "deployed-standard",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 1
+    },
+    {
+      "id": "devoteam",
+      "status": "acesso_pendente",
+      "hasSyllabus": false,
+      "materials": 0,
+      "pending": 3
+    },
+    {
+      "id": "edversity",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 7,
+      "pending": 8
+    },
+    {
+      "id": "5minutes",
+      "status": "partial",
+      "hasSyllabus": true,
+      "materials": 4,
+      "pending": 2
+    },
+    {
+      "id": "nobleprog",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 14,
+      "pending": 0
+    },
+    {
+      "id": "masai",
+      "status": "verified",
+      "hasSyllabus": true,
+      "materials": 12,
+      "pending": 0
+    }
+  ],
+  "mode": "read-only; no new collection or modifications to real projects"
+}

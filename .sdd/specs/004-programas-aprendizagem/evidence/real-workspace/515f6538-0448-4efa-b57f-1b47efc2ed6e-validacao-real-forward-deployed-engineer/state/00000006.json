@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "revision": 6,
+  "projectId": "515f6538-0448-4efa-b57f-1b47efc2ed6e",
+  "writtenAt": "2026-12-02T20:54:23.142Z",
+  "searches": [],
+  "references": [],
+  "materials": [],
+  "attempts": [],
+  "collections": [],
+  "learningProgram": {
+    "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+    "createdAt": "2026-12-02T20:54:06.723Z"
+  },
+  "researchRuns": [
+    {
+      "id": "c1800519-2813-4781-81a3-6c53dbf4c88b",
+      "prompt": "Cursos e formações existentes de Forward Deployed Engineer, com foco em IA e implantação de soluções para clientes.",
+      "status": "running",
+      "createdAt": "2026-12-02T20:54:06.723Z",
+      "queries": [],
+      "referenceIds": [],
+      "limitations": [],
+      "progress": [
+        {
+          "at": "2026-12-02T20:54:06.741Z",
+          "message": "Iniciando pesquisa de referências na web."
+        },
+        {
+          "at": "2026-12-02T20:54:18.103Z",
+          "message": "Consulta: \"forward deployed engineer\" AI course training academy bootcamp ..."
+        },
+        {
+          "at": "2026-12-02T20:54:23.142Z",
+          "message": "Consulta: Claude Frontier Academy Frontier Deployed Engineer Residency site:anthropic.com OR Krish Naik AI Forward Deployed Engineer Bootcamp site:krishnaik.in"
+        }
+      ],
+      "startedAt": "2026-12-02T20:54:06.734Z"
+    }
+  ]
+}

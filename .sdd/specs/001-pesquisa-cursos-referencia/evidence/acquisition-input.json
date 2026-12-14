@@ -1,0 +1,70 @@
+{
+  "sources": [
+    {
+      "referenceId": "iiitb",
+      "mode": "http",
+      "url": "https://www.iiitb.ac.in/includefiles/userfiles/images/pdf/IIIT_Bangalore_%20FDE_Program_Brochure_Oct_26.pdf",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "gsdc",
+      "mode": "http",
+      "url": "https://gsdcdata.gsdcouncil.org/gsdc/pdf/GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "data-school",
+      "mode": "http",
+      "url": "https://www.thedataschool.online/forward-deployed-engineer",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "dsa",
+      "mode": "http",
+      "url": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "alura",
+      "mode": "http",
+      "url": "https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "platzi",
+      "mode": "http",
+      "url": "https://platzi.com/cursos/intro-fde/",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "datacamp",
+      "mode": "http",
+      "url": "https://www.datacamp.com/es/tracks/forward-deployed-engineer",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "aiu",
+      "mode": "http",
+      "url": "https://aiu.ac/training/cfde-associate/",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "iit-patna",
+      "mode": "http",
+      "url": "https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "fdengineer",
+      "mode": "http",
+      "url": "https://fdengineer.org/program/",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "coderhouse",
+      "mode": "http",
+      "url": "https://www.coderhouse.com/cursos/forward-deployed-engineer",
+      "timeoutMs": 20000
+    }
+  ]
+}

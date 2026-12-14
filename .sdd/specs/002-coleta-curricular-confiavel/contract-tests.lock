@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "runner": "node:test",
+  "count": 5,
+  "files": [
+    {
+      "path": "tests/contracts/002-coleta-curricular-confiavel.test.cjs",
+      "sha256": "7aeee3035244a13b45a89a70f8f0f3592daedc82703a003856252c1d95e3fe3f"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "referenceIds": [
+    "dsa",
+    "alura",
+    "iit-patna",
+    "coderhouse"
+  ],
+  "sources": [
+    {
+      "referenceId": "dsa",
+      "mode": "http",
+      "url": "https://www.datascienceacademy.com.br/program/formacao-forward-deployed-engineer-4",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "alura",
+      "mode": "http",
+      "url": "https://www.alura.com.br/curso-online-forward-deployed-engineer-da-descoberta-a-entrega-de-valor",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "iit-patna",
+      "mode": "http",
+      "url": "https://iitpatnaihub.emeritus.org/professional-certificate-program-in-applied-forward-deployed-engineering-with-ai",
+      "timeoutMs": 20000
+    },
+    {
+      "referenceId": "coderhouse",
+      "mode": "http",
+      "url": "https://www.coderhouse.com/cursos/forward-deployed-engineer",
+      "timeoutMs": 20000
+    }
+  ]
+}

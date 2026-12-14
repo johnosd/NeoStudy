@@ -1,0 +1,176 @@
+Forward Deployed Engineer FDE Course: CFDE Associate
+Home
+Training
+CFDE
+CFDE Associate
+CFDE Professional
+Certification
+CFDE
+Apply
+Research
+About
+Blog
+Certified Forward Deployed Engineer (CFDE)™ Associate
+A practical, career-focused course for engineers seeking to take responsibility for AI deployments from beginning to end. Delivered over 18 weeks in a structured online cohort, it comprises 15 weekly modules and a three-week capstone. Tested through 15 module quizzes, each passed before the next module unlocks, a 30-question Final Exam on completion of all 15 modules, two marked assignments and a capstone assessed by industry practitioner reviewers.
+Cohort
+January 2027 (2027-C1-CFDE-A)
+Commences
+Monday 4 January 2027
+Enrolment closes
+Sunday 20 December 2026
+Duration
+18 weeks
+Structure
+15 weekly modules and a three-week capstone
+Format
+Online, structured cohort
+Weekly study commitment
+Approximately 8 hours per week
+Evaluation
+15 module quizzes, a Final Exam, two marked assignments and a capstone
+Apply now →
+View the CFDE Prospectus →
+AIU.ac›Training›CFDE Associate
+Stage
+CFDE Associate, the first course of the pathway
+Cohort
+January 2027 (2027-C1-CFDE-A)
+Commences
+Monday 4 January 2027
+Enrolment closes
+Sunday 20 December 2026
+Duration
+18 weeks
+Structure
+15 modules and a three-week capstone
+Format
+Online, structured cohort
+Weekly study commitment
+Approximately 8 hours per week
+Fee
+£1,199
+No VAT is charged.
+The course fee does not include a CFDE certification examination, which costs £499. Completing the course does not award the certification.
+Apply now →
+What you will study on CFDE Associate
+The CFDE Associate course prepares you for Forward Deployed Engineer roles, in which you take responsibility for an AI deployment from initial discovery through to hand-back.
+In this course, the role encompasses the entire engagement: customer discovery, solution architecture, developing solutions within poorly structured client codebases, integrating APIs and data pipelines, selecting and configuring LLMs, building RAG systems and agents, deploying to production, and handing back to the client team. Throughout, you must also communicate with non-technical stakeholders.
+These areas are covered over 18 weeks, comprising 15 weekly modules followed by a three-week capstone.
+Dates, fees, the AIU Access Scholarship and employer funding are set out on the Admissions and Scholarship page and under Employer funding.
+Course delivery and learning format
+The course is delivered online through the AIU learning platform as a structured cohort. Learning combines recorded lectures and course materials with instructor-led discussions and feedback, alongside module quizzes, marked assignments and a capstone. You should allow approximately eight hours of study per week.
+A continuing case study involving a UK facilities-maintenance company runs through the course, from discovery to hand-back. For the capstone, you will undertake a case of your own.
+Introductions to the course and individual modules are available on our YouTube channel, Artificial Intelligence Uni (AIU.ac). CFDE Associate runs in English, Spanish, Portuguese and Turkish from the second half of 2027.
+Who should consider this course
+This course is intended for engineers and technical professionals seeking either to move into Forward Deployed Engineering or to develop further in an existing role. It is relevant to software engineers, data engineers, machine learning engineers, solutions engineers and technical consultants.
+Entry requirements and progression
+Entry requirements
+Before commencing the course, you should be able to:
+write and execute a short Python script;
+use a terminal to navigate between folders and execute commands;
+create basic Git commits;
+read a JSON file and interpret its structure;
+write a straightforward SQL query.
+No coding is required in Modules 1 to 3; practical coding begins in Module 4. Before the course starts, Week 0 provides an opportunity to check your existing skills and directs you to a free learning resource for each one.
+Progression
+Completion of the CFDE Associate course is a prerequisite for entry to the CFDE Professional course. CFDE Associate certification is also required before you can obtain CFDE Professional certification.
+Course syllabus
+The syllabus comprises 15 modules, studied one per week, followed by a three-week capstone. Its progression reflects the embedded-engineer model and the successive stages of the deployment lifecycle: post-sale handoff, discovery, scoping, build, deployment, iteration and hand-back.
+Module 1Forward Deployed Engineering: Role, Model, and Career+
+You can explain the Forward Deployed Engineer role, how it differs from related roles, and how success is measured.
+Module 2Customer Discovery and Problem Framing+
+You can plan and run discovery, separate evidence from assumption, and turn it into a clear, testable problem statement.
+Module 3Solution Architecture and Technical Documentation+
+You can turn a scoped problem into testable requirements, a reviewable architecture document and a clear record of design decisions.
+Module 4Client Codebases and Legacy Systems Navigation+
+You can find your way around an unfamiliar codebase and its data, and propose safe changes backed by evidence.
+Module 5APIs, Databases, and Data Pipelines+
+You can connect systems through APIs, choose where data should live, and build a reliable data pipeline.
+Module 6Large Language Models: Providers, Selection, and Trade-offs+
+You can compare language model providers on cost, speed, capability and data handling, and recommend one you can later replace.
+Module 7Prompt Architecture for Production Systems+
+You can design prompts with checked, structured output, keep safety controls outside the model, and test every prompt change.
+Module 8Retrieval-Augmented Generation Systems+
+You can build an assistant that answers questions from a client’s own documents and shows the sources behind each answer.
+Module 9AI Evaluation and Testing Frameworks+
+You can build an evaluation set and choose measures that show whether an AI system is reliable and fit for purpose.
+Module 10Agent Development and Orchestration+
+You can judge when an agent is the right design and build one that asks for human approval before consequential actions.
+Module 11AI Operations and Deployment Infrastructure+
+You can deploy an AI application with automated testing, monitoring and alerts, and keep its running cost under control.
+Module 12Model Customisation and Fine-Tuning+
+You can decide whether fine-tuning or better prompting suits a client’s need, and make a clear technical and commercial case for that choice.
+Module 13Production Deployment and Client Adoption+
+You can plan adoption around real workflows, measure whether it is working, and deliver a documented handover that supports continued use.
+Module 14Technical Communication and Stakeholder Management+
+You can explain technical systems to non-technical people, run productive client meetings and handle scope changes constructively.
+Module 15Rapid Delivery and Field Execution+
+You can break a large, ambiguous problem into one-week milestones, prioritise under pressure and deliver a working first version early.
+Capstone, weeks 16 to 18End-to-End Client Engagement Simulation+
+You take a case of your own through a full client engagement, delivering a capstone report, a working proof and a product-feedback note, assessed by industry practitioner reviewers.
+How you are evaluated
+Each module ends with a quiz of ten questions; eight correct is a pass. Multiple attempts are allowed, with a thirty-minute gap between attempts. Each quiz must be passed; the next module unlocks only then.
+On completion of all fifteen modules you sit the Final Exam: thirty questions covering the fifteen modules, with a pass mark of 70 per cent. Passing the Final Exam is required to pass the course.
+Two assignments are each marked out of 100, with equal weight. Sixty is a pass. One resubmission is allowed on each assignment, and the later mark replaces the first. Work is accepted up to seven days after the deadline, with one further seven-day extension on request.
+All assessed work is built on fictitious cases. No deployment for a real organisation is part of assessed work.
+To pass the course, you must pass the Final Exam, both assignments must reach 60 or above, and the capstone must be passed. You then receive a certificate of completion and a course pass record showing each assignment mark, the course mark and the capstone result.
+Any use of AI tools in your submitted work must be declared. The full rules, including appeals, are issued on enrolment.
+How we train
+“Evaluated throughout the course, at every module and at its end”
+Learners are evaluated throughout the course, at every module and at its end: fifteen quizzes, a Final Exam, two assignments and the capstone report. We have adopted proven training methodologies, a learning platform and a delivery mechanism built for this. Instead of taking an MCQ quiz at the completion of a course and calling it a day, and calling it a certification, the progress and success in the role and career are the outcome and impact of the training and learning you went through. The certificate of completion and the certifications are pieces of evidence and endorsement of what you have achieved. If your goal is to skip the learning and skill building and just obtain the credential, we assure you it is going to be very difficult, unless you are already well equipped and skilled, in which case you should take the certification examinations and not the training.
+15module quizzes
+2marked assignments and a capstone
+Apply now →
+Develop expertise in AI deployment and practical solution engineering
+The eighteen-week course brings together the following elements:
+Comprehensive coverage of the deployment lifecycle
+Fifteen weekly modules and a three-week capstone span the complete deployment lifecycle, from post-sale handoff to hand-back. The material draws on engagements across regulated and general industries, while online delivery provides flexibility for practising engineers.
+Weekly lessons, practice and evaluation
+Each week includes a short introductory video, three or four written lessons with worked examples, ‘Try it’ exercises using the case company’s materials, a discussion question and a short quiz.
+Guidance from practitioners
+You will have access to weekly instructor-led discussions and feedback, as well as direct email contact with the admissions and course team throughout the eighteen weeks.
+Learning within an international cohort
+You will study alongside engineers from a range of countries and sectors, form study groups, and complete the course with a portfolio that your fellow cohort members have seen take shape.
+Questions about CFDE Associate
+Which programming languages and tools will I use?+
+Python is the principal programming language, alongside SQL (SQLite), JSON, terminal commands and Git. No practical exercise or assignment requires a paid account or service.
+Employers’ interest in CFDE, their enrolment of engineers on CFDE Training, and their funding of places through AIU’s employer funding demonstrate endorsement and recognition by independent organisations and industry.
+Apply to join the January 2027 CFDE Associate cohort (2027-C1-CFDE-A)
+Enrolment closes on Sunday 20 December 2026.
+Apply now →
+View the CFDE Prospectus →
+UKPRN 10095512 · Company No. 14543918
+CERTIFIED FORWARD DEPLOYED ENGINEER CFDE MMXXV® is a registered trade mark of Artificial Intelligence Uni Ltd in the United Kingdom (UK00004415657).
+About AIU
+Artificial Intelligence Uni Ltd (AIU.ac) is a private training provider, registered in England & Wales.
+Company No. 14543918 · ICO ZB687489
+UKPRN 10095512, UK Register of Learning Providers
+BCS Approved Centre B03525009851
+Crown House, 27 Old Gloucester Street, London WC1N 3AX, United Kingdom
+Certified Forward Deployed Engineer (CFDE)™ is a trade mark of Artificial Intelligence Uni Ltd.
+© 2026 Artificial Intelligence Uni Ltd. All rights reserved. Course descriptions, curricula and materials on this site are protected by copyright and may not be reproduced or adapted without written permission.
+Explore
+Training
+Certification
+Accreditation
+Research & Publications
+Sovereign AI Lab
+Blog
+YouTube
+Commitments & Memberships
+Menopause Workplace Pledge
+AIU has signed the Wellbeing of Women Menopause Workplace Pledge, committing to recognise menopause as a workplace issue and to support colleagues experiencing it.
+Age-friendly Employer Pledge
+AIU has joined the Centre for Ageing Better Age-friendly Employer Pledge, committing to improve recruitment, retention, and development of workers over 50.
+SME Climate Hub
+AIU has made the SME Climate Commitment — to halve greenhouse-gas emissions by 2030 and reach net zero by 2050 — as part of the UN Race to Zero.
+Legal & Policies
+Privacy Policy
+Terms & Conditions
+Refund & Returns
+Cookies Policy
+Accessibility Statement
+Non-Discrimination Policy
+Complaints Procedure
+Environmental Policy
+Whistleblowing & Grievance

@@ -1,0 +1,1 @@
+const fs=require('node:fs');for(const [p,a,b] of [[".sdd/specs/002-coleta-curricular-confiavel/evidence/debug-browser.cjs","keys:(r.postData()||'').slice(0,200).replace(/=.*/g,'=<redacted>')","keys:(()=>{try{return Object.keys(JSON.parse(r.postData()||'{}'));}catch{return ['non-json'];}})()"]]){const t=fs.readFileSync(p,'utf8');fs.writeFileSync(p,t.replace(a,b));}

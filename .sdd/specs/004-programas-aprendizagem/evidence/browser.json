@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-02T21:08:30.729Z",
+  "mode": "isolated fixture; no external search",
+  "accessibleResearchName": true,
+  "retryErrorPreservesPanel": true,
+  "creation": true,
+  "naturalTextPreserved": true,
+  "autoSearchOnce": true,
+  "reload": true,
+  "projectList": true,
+  "projectSearch": true,
+  "openRelatedResearch": true,
+  "failure": true,
+  "desktop": true,
+  "mobile": true,
+  "noHorizontalOverflow": true,
+  "pageErrors": []
+}

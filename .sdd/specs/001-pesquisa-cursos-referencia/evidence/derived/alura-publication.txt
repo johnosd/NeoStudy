@@ -1,0 +1,409 @@
+Forward Deployed Engineer: da descoberta à entrega de valor | Alura
+Última chance de 2026
+0%
+00DIAS
+:
+00HORAS
+:
+00MIN
+:
+00SEG
+Compre com desconto
+Home
+Cursos
+Área de Interesse
+Carreiras
+Senioridade
+Escolha seu Plano
+Back-end
+Dados
+Inteligência Artificial
+Front-end
+DevOps (Infra, Cloud e Segurança)
+UX & Design
+Gestão & Negócios
+Mobile
+Carreiras Alura
+Evolua com profundidade técnica, direção clara e aplicação prática.
+Jornadas guiadas do básico ao avançado com checkpoints práticos, desenhadas para quem busca profundidade e protagonismo técnico.
+Iniciante
+Comece do zero com uma trilha clara e progressiva.
+Fundamentos práticos para dar os primeiros passos com segurança e construir uma base sólida.
+Intermediário
+Continue sua evolução com cursos que conectam fundamentos, ferramentas e prática profissional. Ganhe autonomia, e avance para projetos mais completos.
+Avançado
+Aprofunde temas técnicos e estratégicos para enfrentar desafios mais complexos. Explore boas práticas, arquitetura, performance com visão profissional.
+Iniciante
+Intermediário
+Avançado
+Cursos
+Ver mais cursos de Back-end
+Pensamento computacional: fundamentos da computação e lógica de programação
+Lógica de programação: mergulhe em programação com JavaScript
+DDD: fundamentos do design orientado a domínio
+ASP.NET: autenticação e autorização em APIs e aplicações web
+Microsserviços: migração de monólitos e modularização
+Cursos
+Ver mais cursos de Dados
+Python para Dados: primeiros passos
+Excel: domine o editor de planilhas
+Engenharia de Dados: Orquestração de Pipelines com Apache Airflow
+Power BI Desktop: construindo meu primeiro dashboard
+Governança e Arquitetura de Dados
+Cursos
+Ver mais cursos de Inteligência Artificial
+Engenharia de Prompt: Criando Prompts Eficazes para IA Generativa
+Claude para Análise de Dados: prompts, integrações e automações
+Agno: criando agentes e sistemas multiagente
+Engenharia de software na era da IA: segurança de aplicações com agentes, MCPs e código gerado por IA
+Cursos
+Ver mais cursos de Front-end
+HTML e CSS: ambiente, estrutura e estilo
+React: realizando testes avançados com Jest e Testing Library
+React: integrando TypeScript em projetos
+JavaScript: aprendendo a programar
+React: aplicando arquiteturas de Micro frontends
+Cursos
+Ver mais cursos de DevOps
+Sistema Operacional Linux: fundamentos e administração prática
+Containers e Docker: empacotamento, isolamento e gestão
+Redes: dos conceitos iniciais à criação de uma intranet
+Linux: gerenciando diretórios, arquivos, permissões e processos
+Cibersegurança: Fundamentos e práticas integradas
+Cursos
+Ver mais cursos de UX & Design
+UX Research: mapeando a experiência da pessoa usuária
+UX/UI Design: Entregando produtos digitais com IA
+UI Design: Prototipação e animações interativas
+Figma: Conhecendo o programa
+Product Design: métricas e ciclo de vida do produto
+Cursos
+Ver mais cursos de Gestão & Negócios
+Canva: Criação de landing pages e e-mail marketing
+Agilidade: como ela pode ajudar a criar um time de alta performance
+Google Analytics 4: Extrair insights e configurar eventos
+Management 3.0: gerencie o ambiente, não as pessoas
+Automação de processos com n8n: Inteligência de dados para Marketing
+Cursos
+Ver mais cursos de Mobile
+React Native: Estilização e Layouts com Flexbox e StyleSheet
+Flutter: Graphql e suporte offline
+Android com Gemini: Trabalhando com textos e imagens na IA
+Dart: trabalhando com orientação a objetos
+React Native: Dominando Listas com FlatList e ScrollView
+Carreiras
+Ver mais carreiras
+Especialista em IA
+Engenharia de IA
+Ai native software engineering
+Arquitetura de Soluções com IA
+AI Product Design
+Engenharia de Machine Learning
+Desenvolvimento Front-End React
+Engenharia de Dados
+Cloud Security
+Social Media Marketing
+Engenharia de Agentes de IA
+Cursos
+Engenharia de Prompt: Prompts Eficazes para IA Generativa
+Claude Code: Criando sua Primeira Aplicação
+Python: Crie sua Primeira Aplicação
+Git e GitHub: Compartilhando e Colaborando
+N8N: Fluxos de Trabalho Avançados
+Cursos
+Copilot Studio: Solução Multiagentes
+Padrões de API HTTP e Modelagem de APIs
+Python para Análise de Dados com SQL
+Docker: Criando e Gerenciando Containers
+Design com IA: Otimizando o Processo Criativo
+Cursos
+Model Context Protocol (MCP)
+Spec-Driven Development: Dev Assistido por Agentes
+Arquitetura de Sistemas Distribuídos com Java
+Governança de Modelos e Reprodutibilidade
+Pentest: Vulnerabilidades em Aplicações Web
+Aulas ao vivo
+Aulas ao vivo
+Escolha seu Plano
+Skills & Go
+O Skills & Go é para Tech Leads, Product Managers, estrategistas e early adopters que transformam ideias em soluções de alto impacto. Em cursos ao vivo e 100% online, você domina a nova era da IA em tempo real.
+Aulas ao vivo
+Saiba mais
+Agentic Engineering: orquestre múltiplos agentes com confiabilidade
+Building AI Products: transforme ideias em produtos reais com IA
+AI Data Strategy: transforme dados em decisões estratégicas com IA
+EmpregabilidadeNOVO
+Empregabilidade
+Escolha seu Plano
+Alura Empregabilidade
+Alura Empregabilidade é o hub que prepara e conecta você às vagas em tecnologia.
+Nele, você resolve desafios de código e system design, treina para entrevistas e tem acesso a vagas de grandes empresas, selecionadas por nossos especialistas.
+Prepare-se para as oportunidades do mercado e alcance o próximo nível na sua carreira em tecnologia.
+Prática com feedback
+Desafios técnicos
+Acesso a vagas
+Acesse
+Alura EmpregabilidadeNOVO
+Talent Lab
+IA
+Conteúdos
+Conteúdos
+Escolha seu Plano
+Conteúdos gratuitos
+Explore conteúdos gratuitos para aprender tecnologia no seu ritmo. Encontre artigos com conteúdos técnicos para aprender na prática, notícias para acompanhar as principais tendências do mercado e o Alura Labs, com análises e reflexões de especialistas sobre tecnologia, IA e carreira.
+Conteúdos gratuitos
+Artigos
+Notícias
+Alura Labs
+Para Empresas
+Ver planos
+Links principais
+Planos e Promoções
+Carreiras
+Área de Interesse
+Aulas ao Vivo
+EmpregabilidadeNOVO
+Senioridade
+Eventos
+Conteúdos
+Links complementares do menu mobile
+Inteligência Artificial
+Pós Graduações
+Para Empresas
+Sobre a Alura
+Grupo Alun
+Entrar
+Busca:
+Home
+Carreiras
+Skills & Go
+EmpregabilidadeNOVO
+Talent Lab
+Inteligência Artificial
+Pós Graduações
+Artigos
+Sobre a Alura
+Grupo Alun
+LoginContato
+Busca:
+LinkedIn
+Instagram
+YouTube
+Back-end
+Forward Deployed Engineer: da descoberta à entrega de valor
+Estudar na Alura
+8hCarga horária
+36Atividades
+142Estudantes
+8,4Avaliação média
+01Certificado
+8hCarga horária
+36Atividades
+142Estudantes
+8,4Avaliação média
+01Certificado
+8hCarga horária
+36Atividades
+142Estudantes
+8,4Avaliação média
+01Certificado
+O que você vai aprender
+Identifique se um problema demanda atuação de um Forward Deployed Engineer usando o checklist de quatro perguntas.
+Conduza processos de discovery para mapear stakeholders, hipóteses e critérios de sucesso.
+Formule soluções e esboce protótipos alinhados às necessidades levantadas.
+Desenvolva Proofs of Concept e planeje testes baratos e testes caros para validar hipóteses.
+Analise resultados de testes (incluindo testes A/B) e defina ajustes para amadurecer a solução.
+Realize a entrega e o handoff do protótipo, comunicando valor, riscos e próximos passos para stakeholders e times de TI.
+Público alvo
+Profissionais de engenharia, product managers, consultores e estudantes interessados em validar ideias com PoCs, realizar discovery com stakeholders e fazer handoffs eficientes para transformar protótipos em soluções de valor.
+Iniciar curso
+Curso atualizado em 18/11/2026
+Ementa
+O papel do FDE e a tese do curso
+O que é um FDE?
+Pedido vago, problema construível
+Discovery, da hipótese às quatro respostas
+Formulação e o teste barato
+Construindo a PoC e o teste caro
+Entrega e handoff para o time de tecnologia
+Descubra se esse curso é pra você!
+Ler as primeiras aulas
+Certificado reconhecido pelas maiores
+empresas do Brasil e do mundo.
+Aprenda com
+quem está
+construindo
+o mercado
+Rodrigo Pires Santos
+Head de IA, ML e Data Science na MadeinWeb, lidera projetos de IA generativa para grandes empresas, da concepção à produção. Colocou em operação sistemas RAG, agentes que processam mais de 100 mil conversas por dia, pipelines de documentos e sistemas de recomendação. No Grupo Boticário, gerenciou times de IA e modelos de previsão de demanda. Também forma profissionais e compartilha aprendizados sobre levar IA à produção, desenvolver carreira e construir projetos para processos seletivos.
+Rodrigo Pires Santos
+Head de IA, ML e Data Science na MadeinWeb, lidera projetos de IA generativa para grandes empresas, da concepção à produção. Colocou em operação sistemas RAG, agentes que processam mais de 100 mil conversas por dia, pipelines de documentos e sistemas de recomendação. No Grupo Boticário, gerenciou times de IA e modelos de previsão de demanda. Também forma profissionais e compartilha aprendizados sobre levar IA à produção, desenvolver carreira e construir projetos para processos seletivos.
+Back-end
+Explore conteúdos
+Inicie sua jornada agora.
+Quem aprende junto,
+avança mais rápido.
+Conheça as pessoas que estão aprendendo com esse curso agora:
+GP
+Gabriel Pedrão Catapane
+PR
+Paulo Rocha dos Santos
+TS
+Thiago Sudré Cezarino
+SD
+Sergio Doni Junior
+IS
+Iago Silva da Cruz
+GP
+Gabriel Pedrão Catapane
+PR
+Paulo Rocha dos Santos
+TS
+Thiago Sudré Cezarino
+SD
+Sergio Doni Junior
+Escolha o plano certo para seu
+momento de carreira.
+1 Ano2 Anos
+Plus 24
+Todos os cursos, trilhas e certificados para evoluir.
+Carregando precos do plano
+7 dias para cancelar com reembolso
+✓Alura EmpregabilidadeNOVO
+Acesso ao maior portal de vagas tech do BrasilExclusivo na Cyber
+Modo entrevista técnica e comportamental
+2.351 Cursos e 37 Carreiras
+Certificados reconhecidos pelo mercado
+Luri: nossa IA exclusiva, que acelera e personaliza seu aprendizado
+Pro 24
+Aprenda mais rápido com IA, idiomas e imersões.
+Carregando precos do plano
+7 dias para cancelar com reembolso
+TUDO DO PLUS, MAIS:
+✓Alura EmpregabilidadeNOVO
+Acesso ao maior portal de vagas tech do Brasil
+Modo entrevista técnica e comportamental
+Desafios de código
+System design
+Luri Vision: a versão mais completa da nossa IA, que permite envio de imagens
+Livros da Casa do código: Acesso ao acervo de livros da maior editora tech do país
+Alura Língua: cursos de inglês e espanhol com foco na área tech
+Ultra Lab 24
+Aceleração de carreira: mentoria, vagas e prática guiada.
+Carregando precos do plano
+7 dias para cancelar com reembolso
+TUDO DO PRO, MAIS:
+✓Alura EmpregabilidadeNOVO
+Acesso ao maior portal de vagas tech do Brasil
+Modo entrevista técnica e comportamental
+Desafios de código
+System design
+2 mentorias individuais com foco na sua carreira
+Luri Vision Ilimitada: a versão mais completa da nossa IA
+Lives CareerUp: eventos exclusivos com foco em empregabilidade e carreira
+Melhor opção para a sua carreira
+Pague no cartão de crédito ou PayPal em até 12x sem juros,
+no NuPay em até 24x ou no Pix à vista com 5% OFF.
+Garantimos cancelamento gratuito em até 7 dias.
+Conheça os Planos para Empresas
+Institucional
+Sobre nós
+Trabalhe Conosco
+Para Empresas
+Para Escolas
+Política de Privacidade
+Compromisso de Integridade
+Termos de Uso
+Canal de Ética
+Código de Ética
+Fale Conosco
+Documentos Institucionais
+Status
+Institucional
+Sobre nós
+Trabalhe Conosco
+Para Empresas
+Para Escolas
+Política de Privacidade
+Compromisso de Integridade
+Termos de Uso
+Canal de Ética
+Código de Ética
+Fale Conosco
+Documentos Institucionais
+Status
+A Alura
+Como Funciona
+Inteligência Artificial
+Plataforma
+Depoimentos
+Instrutores(as)
+Dev em <T>
+Luri, a Inteligência Artificial da Alura
+IA Conference
+Cursos Imersivos
+Perguntas Frequentes
+A Alura
+Como Funciona
+Inteligência Artificial
+Plataforma
+Depoimentos
+Instrutores(as)
+Dev em <T>
+Luri, a Inteligência Artificial da Alura
+IA Conference
+Cursos Imersivos
+Perguntas Frequentes
+Conteúdos
+Alura Cases
+Imersões
+Artigos
+Podcasts
+Artigos de educação corporativa
+Conteúdos
+Alura Cases
+Imersões
+Artigos
+Podcasts
+Artigos de educação corporativa
+Uma Empresa do Grupo
+Outras empresas do Grupo Alun
+FIAP
+STARTSE
+PM3
+LUMINA
+Novidades e lançamentos
+Enviar
+Ao submeter seu e-mail, você concorda com a política de privacidade da Alura.
+Redes Sociais & Apps
+Uma Empresa do Grupo
+Outras empresas do Grupo Alun
+FIAP
+STARTSE
+PM3
+LUMINA
+Novidades e lançamentos
+Enviar
+Ao submeter seu e-mail, você concorda com a política de privacidade da Alura.
+Redes Sociais & Apps
+Cursos relacionados em Arquitetura de Software
+Domain-Driven Design:
+modelagem tática e arquitetura orientada a negócio
+10h
+Ver mais em Back-endCertificado Alura
+Decisões arquiteturais:
+ADRs, trade-offs e governança técnica
+16h
+Ver mais em Back-endCertificado Alura
+Sistemas legados:
+modernização arquitetural orientada ao negócio
+10h
+Ver mais em Back-endCertificado Alura
+Arquitetura de IA:
+LLMs, RAG e práticas de MLOps
+10h
+Ver mais em Back-endCertificado Alura
+Novidades e lançamentos
+Enviar
+Novidades e lançamentos
+Enviar

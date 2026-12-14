@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "runner": "node:test",
+  "count": 5,
+  "files": [
+    {
+      "path": "tests/contracts/003-painel-cursos.test.cjs",
+      "sha256": "ca5c7087edfd9e8f8d4de1f5c160aea30cb77c64578bb51a0007bfbc293d6afb"
+    }
+  ]
+}

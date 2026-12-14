@@ -1,0 +1,334 @@
+TAP version 13
+# Subtest: data da pasta respeita meia-noite no fuso de São Paulo
+ok 1 - data da pasta respeita meia-noite no fuso de São Paulo
+  ---
+  duration_ms: 27.9142
+  type: 'test'
+  ...
+# Subtest: links válidos são normalizados e URLs externas ou sem ID são rejeitadas
+ok 2 - links válidos são normalizados e URLs externas ou sem ID são rejeitadas
+  ---
+  duration_ms: 1.3044
+  type: 'test'
+  ...
+# Subtest: descrição extensa é expandida e extraída até o fim; anúncio encerrado é rejeitado
+ok 3 - descrição extensa é expandida e extraída até o fim; anúncio encerrado é rejeitado
+  ---
+  duration_ms: 1012.7198
+  type: 'test'
+  ...
+# Subtest: C01 FR-001 FR-002 SC-001 US1: cria projetos distintos e ambas as pastas
+ok 4 - C01 FR-001 FR-002 SC-001 US1: cria projetos distintos e ambas as pastas
+  ---
+  duration_ms: 77.3569
+  type: 'test'
+  ...
+# Subtest: C02 FR-003 US1/AC3 Constitution IV: retoma por identidade e rejeita saída da raiz
+ok 5 - C02 FR-003 US1/AC3 Constitution IV: retoma por identidade e rejeita saída da raiz
+  ---
+  duration_ms: 48.0256
+  type: 'test'
+  ...
+# Subtest: C03 FR-009 FR-010 FR-011 FR-013 FR-016 SC-004: conserva bytes e continua após pendência e falha
+ok 6 - C03 FR-009 FR-010 FR-011 FR-013 FR-016 SC-004: conserva bytes e continua após pendência e falha
+  ---
+  duration_ms: 137.0226
+  type: 'test'
+  ...
+# Subtest: C04 FR-012 FR-015 SC-006 Constitution II: resumo nunca conta como integral e pendências são explícitas
+ok 7 - C04 FR-012 FR-015 SC-006 Constitution II: resumo nunca conta como integral e pendências são explícitas
+  ---
+  duration_ms: 83.5886
+  type: 'test'
+  ...
+# Subtest: C05 FR-014 SC-003 SC-005 Constitution I IV: arquivo manual exige verificação e preserva versões
+ok 8 - C05 FR-014 SC-003 SC-005 Constitution I IV: arquivo manual exige verificação e preserva versões
+  ---
+  duration_ms: 142.7696
+  type: 'test'
+  ...
+# Subtest: C01 FR-001/002: marketing, navegação e ementa vazia não comprovam currículo
+ok 9 - C01 FR-001/002: marketing, navegação e ementa vazia não comprovam currículo
+  ---
+  duration_ms: 4.0574
+  type: 'test'
+  ...
+# Subtest: C02 FR-003/005: itens exigem evidência e enumeração incompleta impede verificação
+ok 10 - C02 FR-003/005: itens exigem evidência e enumeração incompleta impede verificação
+  ---
+  duration_ms: 0.9411
+  type: 'test'
+  ...
+# Subtest: C03 FR-004/008: descoberta deduplica fragmentos e registra links não percorridos
+ok 11 - C03 FR-004/008: descoberta deduplica fragmentos e registra links não percorridos
+  ---
+  duration_ms: 257.1792
+  type: 'test'
+  ...
+# Subtest: C04 FR-006/007 SC-005: componentes agregados, falha explícita e retomada sem perda
+ok 12 - C04 FR-006/007 SC-005: componentes agregados, falha explícita e retomada sem perda
+  ---
+  duration_ms: 177.6895
+  type: 'test'
+  ...
+# Subtest: C05 FR-009/011: legado sem avaliação explícita, depois leitura útil e proveniência
+ok 13 - C05 FR-009/011: legado sem avaliação explícita, depois leitura útil e proveniência
+  ---
+  duration_ms: 121.5055
+  type: 'test'
+  ...
+# Subtest: HTTP público preserva bytes sem truncar e identifica original
+ok 14 - HTTP público preserva bytes sem truncar e identifica original
+  ---
+  duration_ms: 51.8563
+  type: 'test'
+  ...
+# Subtest: destinos locais/privados/reservados e credenciais são recusados, inclusive em redirects
+ok 15 - destinos locais/privados/reservados e credenciais são recusados, inclusive em redirects
+  ---
+  duration_ms: 4.3962
+  type: 'test'
+  ...
+# Subtest: cadastro e restrição geram pendência; remoção é distinta de falha e PDF inválido é rejeitado
+ok 16 - cadastro e restrição geram pendência; remoção é distinta de falha e PDF inválido é rejeitado
+  ---
+  duration_ms: 7.4576
+  type: 'test'
+  ...
+# Subtest: limite de tamanho, resposta parcial e loops de redirect não são materiais integrais
+ok 17 - limite de tamanho, resposta parcial e loops de redirect não são materiais integrais
+  ---
+  duration_ms: 4.758
+  type: 'test'
+  ...
+# Subtest: timeout aborta o transporte e não retorna bytes incompletos
+ok 18 - timeout aborta o transporte e não retorna bytes incompletos
+  ---
+  duration_ms: 13.435
+  type: 'test'
+  ...
+# Subtest: captura mantém DOM exportado e recusa truncamento declarado
+ok 19 - captura mantém DOM exportado e recusa truncamento declarado
+  ---
+  duration_ms: 68.2635
+  type: 'test'
+  ...
+# Subtest: formulário auxiliar não descarta currículo público; brochure restrita fica separada
+ok 20 - formulário auxiliar não descarta currículo público; brochure restrita fica separada
+  ---
+  duration_ms: 3.5578
+  type: 'test'
+  ...
+# Subtest: login auxiliar em formação pública sem a palavra syllabus não bloqueia a página
+ok 21 - login auxiliar em formação pública sem a palavra syllabus não bloqueia a página
+  ---
+  duration_ms: 2.575
+  type: 'test'
+  ...
+# Subtest: blocos especiais não bloqueiam faixas públicas vizinhas por engano
+ok 22 - blocos especiais não bloqueiam faixas públicas vizinhas por engano
+  ---
+  duration_ms: 0.5364
+  type: 'test'
+  ...
+# Subtest: CLI exige raiz e aceita criar/retomar sem projeto implícito
+ok 23 - CLI exige raiz e aceita criar/retomar sem projeto implícito
+  ---
+  duration_ms: 1022.3197
+  type: 'test'
+  ...
+# Subtest: CLI report gera JSON/Markdown e códigos distinguem lacuna de erro de entrada
+ok 24 - CLI report gera JSON/Markdown e códigos distinguem lacuna de erro de entrada
+  ---
+  duration_ms: 783.6341
+  type: 'test'
+  ...
+# Subtest: DOM: menu, países e propaganda são excluídos; link curricular mantido
+ok 25 - DOM: menu, países e propaganda são excluídos; link curricular mantido
+  ---
+  duration_ms: 772.8246
+  type: 'test'
+  ...
+# Subtest: DOM: ementa semântica inclui somente módulos/tópicos e rejeita título vazio
+ok 26 - DOM: ementa semântica inclui somente módulos/tópicos e rejeita título vazio
+  ---
+  duration_ms: 905.2314
+  type: 'test'
+  ...
+# Subtest: E2E navegador fictício: acordeão fecha anterior; cada painel preserva evidência e CLI retoma
+ok 27 - E2E navegador fictício: acordeão fecha anterior; cada painel preserva evidência e CLI retoma
+  ---
+  duration_ms: 1027.5832
+  type: 'test'
+  ...
+# Subtest: limite de expansões deixa lacuna, sem converter seções fechadas em verificadas
+ok 28 - limite de expansões deixa lacuna, sem converter seções fechadas em verificadas
+  ---
+  duration_ms: 561.0189
+  type: 'test'
+  ...
+# Subtest: trilha ignora cursos opcionais e declara os componentes obrigatórios
+ok 29 - trilha ignora cursos opcionais e declara os componentes obrigatórios
+  ---
+  duration_ms: 432.0565
+  type: 'test'
+  ...
+# Subtest: consulta pública de catálogo aceita apenas o schema de leitura e host autorizado
+ok 30 - consulta pública de catálogo aceita apenas o schema de leitura e host autorizado
+  ---
+  duration_ms: 2.2586
+  type: 'test'
+  ...
+# Subtest: currículo rejeita tópicos inventados e enumeração não comprovada
+ok 31 - currículo rejeita tópicos inventados e enumeração não comprovada
+  ---
+  duration_ms: 3.5161
+  type: 'test'
+  ...
+# Subtest: evidência de painel distinto e caracteres escapados são verificáveis
+ok 32 - evidência de painel distinto e caracteres escapados são verificáveis
+  ---
+  duration_ms: 0.3784
+  type: 'test'
+  ...
+# Subtest: formação sem total conhecido continua parcial apesar de um curso completo
+ok 33 - formação sem total conhecido continua parcial apesar de um curso completo
+  ---
+  duration_ms: 203.8433
+  type: 'test'
+  ...
+# Subtest: reexecução conserva originais e nova avaliação não herda verificação
+ok 34 - reexecução conserva originais e nova avaliação não herda verificação
+  ---
+  duration_ms: 222.8031
+  type: 'test'
+  ...
+# Subtest: evidência curricular alterada é detectada na retomada
+ok 35 - evidência curricular alterada é detectada na retomada
+  ---
+  duration_ms: 116.9382
+  type: 'test'
+  ...
+# Subtest: falha de fonte, host e profundidade resultam em diagnósticos acionáveis
+ok 36 - falha de fonte, host e profundidade resultam em diagnósticos acionáveis
+  ---
+  duration_ms: 122.0533
+  type: 'test'
+  ...
+# Subtest: PDF sem extração mantém bytes e informa pendência sem afirmar ausência de currículo
+ok 37 - PDF sem extração mantém bytes e informa pendência sem afirmar ausência de currículo
+  ---
+  duration_ms: 138.2827
+  type: 'test'
+  ...
+# Subtest: opções inválidas são rejeitadas antes de aquisição
+ok 38 - opções inválidas são rejeitadas antes de aquisição
+  ---
+  duration_ms: 57.8088
+  type: 'test'
+  ...
+# Subtest: E2E local fictício: pesquisa, captura, falha, relatório e importação manual em nova sessão
+ok 39 - E2E local fictício: pesquisa, captura, falha, relatório e importação manual em nova sessão
+  ---
+  duration_ms: 1453.7898
+  type: 'test'
+  ...
+# Subtest: nomes inseguros não escapam do projeto e versões preservam bytes anteriores
+ok 40 - nomes inseguros não escapam do projeto e versões preservam bytes anteriores
+  ---
+  duration_ms: 157.6514
+  type: 'test'
+  ...
+# Subtest: falha externa nova não apaga cobertura anterior e erro não expõe segredos
+ok 41 - falha externa nova não apaga cobertura anterior e erro não expõe segredos
+  ---
+  duration_ms: 101.7772
+  type: 'test'
+  ...
+# Subtest: falha de publicação interrompe lote, conserva revisão e deixa bytes órfãos recuperáveis
+ok 42 - falha de publicação interrompe lote, conserva revisão e deixa bytes órfãos recuperáveis
+  ---
+  duration_ms: 107.315
+  type: 'test'
+  ...
+# Subtest: dados manuais sem origem não resolvem pendência e arquivo não verificado a mantém
+ok 43 - dados manuais sem origem não resolvem pendência e arquivo não verificado a mantém
+  ---
+  duration_ms: 83.8821
+  type: 'test'
+  ...
+# Subtest: alteração posterior de bytes é detectada pelo relatório
+ok 44 - alteração posterior de bytes é detectada pelo relatório
+  ---
+  duration_ms: 73.8366
+  type: 'test'
+  ...
+# Subtest: acesso público revisto resolve falso bloqueio sem alegar integralidade; brochure continua pendente
+ok 45 - acesso público revisto resolve falso bloqueio sem alegar integralidade; brochure continua pendente
+  ---
+  duration_ms: 121.2354
+  type: 'test'
+  ...
+# Subtest: importação manual sem verificação permanece parcial mesmo sem pendência anterior
+ok 46 - importação manual sem verificação permanece parcial mesmo sem pendência anterior
+  ---
+  duration_ms: 129.1398
+  type: 'test'
+  ...
+# Subtest: nome vazio é rejeitado e nomes Windows/caminhos são normalizados dentro da raiz
+ok 47 - nome vazio é rejeitado e nomes Windows/caminhos são normalizados dentro da raiz
+  ---
+  duration_ms: 101.1983
+  type: 'test'
+  ...
+# Subtest: colisão de GUID preserva o projeto existente e tenta outro identificador
+ok 48 - colisão de GUID preserva o projeto existente e tenta outro identificador
+  ---
+  duration_ms: 50.3254
+  type: 'test'
+  ...
+# Subtest: lock ocupado é explícito; mutação serializada conserva revisões anteriores
+ok 49 - lock ocupado é explícito; mutação serializada conserva revisões anteriores
+  ---
+  duration_ms: 52.1705
+  type: 'test'
+  ...
+# Subtest: revisão publicada corrompida não retorna silenciosamente à anterior
+ok 50 - revisão publicada corrompida não retorna silenciosamente à anterior
+  ---
+  duration_ms: 32.7047
+  type: 'test'
+  ...
+# Subtest: junction de projeto ou de dados é rejeitada sem modificar destino externo
+ok 51 - junction de projeto ou de dados é rejeitada sem modificar destino externo
+  ---
+  duration_ms: 34.0288
+  type: 'test'
+  ...
+# Subtest: valida metadados e exige fonte para reputação documentada antes de persistir
+ok 52 - valida metadados e exige fonte para reputação documentada antes de persistir
+  ---
+  duration_ms: 48.5314
+  type: 'test'
+  ...
+# Subtest: idioma original, aliases e histórico persistem em nova sessão
+ok 53 - idioma original, aliases e histórico persistem em nova sessão
+  ---
+  duration_ms: 76.2976
+  type: 'test'
+  ...
+# Subtest: busca vazia é explícita; seleção vazia não significa todas e ID ausente é rejeitado
+ok 54 - busca vazia é explícita; seleção vazia não significa todas e ID ausente é rejeitado
+  ---
+  duration_ms: 64.5377
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4585.9121

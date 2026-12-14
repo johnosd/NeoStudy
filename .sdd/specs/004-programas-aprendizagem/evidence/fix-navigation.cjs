@@ -1,0 +1,15 @@
+const fs=require('node:fs');
+let p='web/painel/app.js',s=fs.readFileSync(p,'utf8');
+s=s.replace("function announce(text,kind='success'){notice($('global-message'),text,kind);}","function announce(text,kind='success'){notice($('project-view').hidden?$('learning-feedback'):$('global-message'),text,kind);}");
+s=s.replace("$('guide-button').disabled=false;clearTimeout", "$('guide-button').disabled=false;$('guide-button').hidden=false;document.title='NeoStudy — Cursos de referência';clearTimeout");
+fs.writeFileSync(p,s);
+p='web/painel/learning.js';s=fs.readFileSync(p,'utf8');
+s=s.replace("$('guide-button').disabled=true;","$('guide-button').disabled=true;$('guide-button').hidden=true;document.title='NeoStudy — Programas de aprendizagem';");
+s=s.replace("state.researchAvailable=data.researchAvailable===true;renderHomeProjects();","state.researchAvailable=data.researchAvailable===true;renderHomeProjects();\n $('project').replaceChildren();for(const p of state.projects){const o=el('option','',p.name+' · '+p.id.slice(0,8)+(p.historical?' · histórica':'')+' · '+p.referenceCount+' referências');o.value=p.id;$('project').append(o);}");
+fs.writeFileSync(p,s);
+p='scripts/test-painel-browser.cjs';s=fs.readFileSync(p,'utf8');
+s=s.replaceAll('await page.goto(origin);',"await page.goto(origin+'/?project='+project.id);");
+s=s.replaceAll('await page.goto(actualOrigin);',"await page.goto(actualOrigin+'/?project='+(await service.listProjects(path.resolve(__dirname,'..'))).defaultProjectId);");
+s=s.replace("await emptyPage.getByText(/Nenhuma coleção válida encontrada/).waitFor();","await emptyPage.getByText(/Você ainda não criou um programa/).waitFor();");
+s=s.replace("await emptyPage.getByRole('button',{name:'Atualizar dados',exact:true}).click();","await emptyPage.getByRole('button',{name:'Atualizar programas',exact:true}).click();\n   await emptyPage.getByRole('button',{name:'Abrir programa',exact:true}).click();");
+fs.writeFileSync(p,s);

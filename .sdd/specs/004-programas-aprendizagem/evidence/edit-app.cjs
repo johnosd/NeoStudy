@@ -1,0 +1,11 @@
+const fs=require('node:fs');const p='web/painel/app.js';let s=fs.readFileSync(p,'utf8');
+s=s.replace("async function loadProject(id){\n state.projectId", "async function loadProject(id){\n state.isHome=false;$('home-view').hidden=true;$('project-view').hidden=false;$('guide-button').disabled=false;clearTimeout(state.researchTimer);\n state.projectId");
+s=s.replace("state.dashboard=dashboard;renderOverview();renderList();$('add-button').disabled=false;","state.dashboard=dashboard;$('project-name').textContent=dashboard.project.name;renderOverview();renderList();$('add-button').disabled=false;await loadResearch();");
+s=s.replace("const data=await api('/api/projects');state.projects=data.projects;\n const q=", "const data=await api('/api/projects');state.projects=data.projects;renderHome(data);\n const q=");
+s=s.replace("const q=new URLSearchParams(location.search);\n if(!state.projectId)", "const q=new URLSearchParams(location.search);\n if(!q.has('project')){showHome(false);return;}\n if(!state.projectId)");
+s=s.replace("if(!data.projects.length){\n  state.projectId", "if(!data.projects.length){\n  showHome(false);\n  state.projectId");
+s=s.replace("const requested=data.projects.some(p=>p.id===state.projectId)?state.projectId:data.projects.some(p=>p.id===q.get('project'))?q.get('project'):data.defaultProjectId;","const requested=data.projects.some(p=>p.id===q.get('project'))?q.get('project'):data.projects.some(p=>p.id===state.projectId)?state.projectId:data.defaultProjectId;");
+s=s.replace("+' programas');option.value", "+' referências');option.value");
+fs.writeFileSync(p,s);
+const h='web/painel/index.html';s=fs.readFileSync(h,'utf8').replace('<script src="/app.js" defer></script>','<script src="/app.js" defer></script><script src="/learning.js" defer></script>');fs.writeFileSync(h,s);
+const server='lib/painel/server.cjs';s=fs.readFileSync(server,'utf8').replace("'/learning.css'","'/learning.css','/learning.js'").replace("'learning.css':'text/css; charset=utf-8'","'learning.css':'text/css; charset=utf-8','learning.js':'text/javascript; charset=utf-8'");fs.writeFileSync(server,s);

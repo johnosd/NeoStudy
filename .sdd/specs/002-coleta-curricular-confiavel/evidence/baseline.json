@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-02T17:38:41.114Z",
+  "project": {
+    "id": "be57a0ac-343b-4044-be66-f7d9b09cc1cb",
+    "name": "Forward Deployed Engineer",
+    "directory": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer",
+    "root": "J:\\NeoStudy"
+  },
+  "materials": [
+    {
+      "id": "673fba72-7181-4144-aeb2-1b31bc71e560",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\673fba72-7181-4144-aeb2-1b31bc71e560-IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf",
+      "sha256": "3d8fa59f86c0eeeadc1dc32e8a48f2d51389632f6fe25157953064927ca22d22"
+    },
+    {
+      "id": "e064614e-eecd-45b3-a640-fc8beeccfc46",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\e064614e-eecd-45b3-a640-fc8beeccfc46-GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "sha256": "6332af24e266becbc23cdb82e0fe935e509a919ca55881f39a81d913ef831f6f"
+    },
+    {
+      "id": "9affba6d-938b-4269-a98e-e7eb0623a9f1",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\9affba6d-938b-4269-a98e-e7eb0623a9f1-source.html",
+      "sha256": "686ae9578e2eaba82c0621bec05ae9bb01eb1482503e112e3a64fe6bacac2f5a"
+    },
+    {
+      "id": "91cee5d3-409c-42a4-86b1-e446ee54647d",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\91cee5d3-409c-42a4-86b1-e446ee54647d-source.html",
+      "sha256": "5a8e1af55db64d8d0d1770f4532e617d9c9a20796427cc0bdc1409d5773fc374"
+    },
+    {
+      "id": "283fc909-21c9-42af-ad21-df652e28b751",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\283fc909-21c9-42af-ad21-df652e28b751-source.html",
+      "sha256": "f3928a60a2da059023f67932a20d48b037d4b3ca7a7d554f3efe0c2d92e8c152"
+    },
+    {
+      "id": "3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a-source.html",
+      "sha256": "6f595342c13d3308687bbbec828887ed75e9d1c7f80ba0e96e0e64d423864896"
+    },
+    {
+      "id": "ca541bb3-5875-4944-b836-09577c0e9027",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\ca541bb3-5875-4944-b836-09577c0e9027-source.html",
+      "sha256": "30222bbefdeb1904be5cf2d8de1466c5cb6ad9801b3635bd03417ddeedb06378"
+    },
+    {
+      "id": "86404321-4a0f-416f-98fd-92c0987be43f",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\86404321-4a0f-416f-98fd-92c0987be43f-source.html",
+      "sha256": "aae0a12f5a382bc23c55d14b124f57f0306ab9db5d3c645aead47b94cd11d35e"
+    },
+    {
+      "id": "9f91b016-9dec-4b7f-906a-184b5cc677d1",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\9f91b016-9dec-4b7f-906a-184b5cc677d1-source.html",
+      "sha256": "02fd26f91a56cbc7b5d2995676e38f6e56eea0b8eceb3f80f8b2e7abdc0f03c8"
+    },
+    {
+      "id": "4c3e56cc-5585-4464-8a4f-c477d61f49e1",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\4c3e56cc-5585-4464-8a4f-c477d61f49e1-source.html",
+      "sha256": "216a3fdd4ba34a62f92d43d986517c97c9f080ec1696a27a8d1530eb7c6d4190"
+    },
+    {
+      "id": "da2a541a-d3fd-467e-859f-f62cb6d1d247",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\da2a541a-d3fd-467e-859f-f62cb6d1d247-673fba72-7181-4144-aeb2-1b31bc71e560-IIIT_Bangalore_ FDE_Program_Brochure_Oct_26.pdf",
+      "sha256": "3d8fa59f86c0eeeadc1dc32e8a48f2d51389632f6fe25157953064927ca22d22"
+    },
+    {
+      "id": "f29c78e8-ee55-489a-8c0f-4a120ff07b93",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\f29c78e8-ee55-489a-8c0f-4a120ff07b93-e064614e-eecd-45b3-a640-fc8beeccfc46-GSDC-Forward-Deployed-Engineer-certificate-Exam-syllabus.pdf",
+      "sha256": "6332af24e266becbc23cdb82e0fe935e509a919ca55881f39a81d913ef831f6f"
+    },
+    {
+      "id": "ce8711db-2990-4723-89f9-d2be263244d7",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\ce8711db-2990-4723-89f9-d2be263244d7-9affba6d-938b-4269-a98e-e7eb0623a9f1-source.html",
+      "sha256": "686ae9578e2eaba82c0621bec05ae9bb01eb1482503e112e3a64fe6bacac2f5a"
+    },
+    {
+      "id": "8d7abf90-e054-472f-8b92-e8f5d2fbbb5e",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\8d7abf90-e054-472f-8b92-e8f5d2fbbb5e-3087fc6a-0d91-48f3-b57d-ae7bcb7cac2a-source.html",
+      "sha256": "6f595342c13d3308687bbbec828887ed75e9d1c7f80ba0e96e0e64d423864896"
+    },
+    {
+      "id": "997acdcf-2349-49cb-85ae-4db736b89ed7",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\997acdcf-2349-49cb-85ae-4db736b89ed7-iiitb-publication.txt",
+      "sha256": "bfb6ecd6224e4b00271be682382012a249dc11731e455b6506f319c685148faf"
+    },
+    {
+      "id": "b455f298-1265-48a0-96f6-44db2b075eab",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\b455f298-1265-48a0-96f6-44db2b075eab-gsdc-publication.txt",
+      "sha256": "0a0ae6bc815a3901d19282fbb7066e1d3a6033b3acb41d0f170b2b0237f942db"
+    },
+    {
+      "id": "2b40af72-306b-4f2c-b849-c9525145c348",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\2b40af72-306b-4f2c-b849-c9525145c348-data-school-publication.txt",
+      "sha256": "72536e725f3b1e2bd5000ab65a6ee7552a7340361ff0e9b129e3cce167d092df"
+    },
+    {
+      "id": "c2e13af0-05f0-407d-9c4b-27c6e8212fc8",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\c2e13af0-05f0-407d-9c4b-27c6e8212fc8-platzi-publication.txt",
+      "sha256": "17e403474dbcecc279a1a19f7bf31ed5f98d0653a5f8f6594c8e794a1afaeb21"
+    },
+    {
+      "id": "8682ee17-4f88-4036-a658-adf156fb7888",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\8682ee17-4f88-4036-a658-adf156fb7888-aiu-publication.txt",
+      "sha256": "bf6db53b8f6ffc39c92c24e5274b8171090c24e730b33d417b2f1989ceb28c2d"
+    },
+    {
+      "id": "ae6d367b-9017-40d7-a54c-58021301b287",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\ae6d367b-9017-40d7-a54c-58021301b287-fdengineer-publication.txt",
+      "sha256": "c3dee1743e5f47c799522123432e8a1dce445e761590fc1912cbdcab28917ea2"
+    },
+    {
+      "id": "a07d55ff-9d5b-43f0-9199-3fbdec4d6afd",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\a07d55ff-9d5b-43f0-9199-3fbdec4d6afd-alura-publication.txt",
+      "sha256": "096c2b4ad908c112b439e9513e45d0060f75e4417811d4345de268fa92505527"
+    },
+    {
+      "id": "3cbb52a8-f2d9-4491-81ca-4980aea3fb6d",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\3cbb52a8-f2d9-4491-81ca-4980aea3fb6d-iit-patna-publication.txt",
+      "sha256": "d3ad7e4c897b752b0a21ca7577b2cb466234b632df5f2550c4b9ce1b21666b6f"
+    },
+    {
+      "id": "20e12e91-d515-49e2-a159-75d2c9a0954f",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\20e12e91-d515-49e2-a159-75d2c9a0954f-coderhouse-publication.txt",
+      "sha256": "7c7e4ffce909f2b5a8daeb54811d02f6362d07b010fc99d74acd054929d53e6d"
+    },
+    {
+      "id": "295c4326-1040-4805-9d2c-791f528e28bf",
+      "path": "J:\\NeoStudy\\be57a0ac-343b-4044-be66-f7d9b09cc1cb-forward-deployed-engineer\\data\\cursos\\295c4326-1040-4805-9d2c-791f528e28bf-dsa-publication.txt",
+      "sha256": "69c6015530ea562db567840ab032918598be4527369d4e6912f131616c5819b2"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+Curso de Introducción al Rol de Forward Deployed Engineer
+search
+menu
+CursosEmpresasBlogLiveConfEventosPrecios
+Acceder
+Curso de Introducción al Rol de Forward Deployed Engineer
+4.7
+102 opiniones
+Nivel Básico
+4 clases
+1 hora de contenido
+2 horas de práctica
+Aprende qué hace un Forward Deployed Engineer y por qué este rol tiene que saber programar y también vender. Vas a ver cómo un pedido del cliente se convierte en una solución clara e identificar qué habilidades del rol ya tienes y cuáles te faltan.
+Empieza ya sin costoarrow_forward
+Conoce el rol de un FDE
+1
+Qué es un Forward Deploy Engineer
+04:00 min
+2
+Discovery: cómo hallar el problema real antes de construir
+03:24 min
+3
+Las 6 habilidades técnicas y comerciales de un FDE
+04:03 min
+4
+Cómo recorrer la ruta FDE en Platzi
+02:39 min
+schoolTomar examen
+Profes del curso
+Conoce quién enseña el curso
+Wilson Pulido
+Ingeniero de Sistemas con más de 13 años de experiencia, experto en aprendizaje, desarrollo de talento y gestión de proyectos
+Ingeniero de Sistemas con más de 13 años de experiencia, experto en aprendizaje, desarrollo de talento y gestión de proyectos
+Empieza ya sin costo
+Opiniones del curso
+4.7 · 102 opiniones
+0
+Carlos Daniel Mendoza Castillo
+@icarlosdan8·
+Introducción interesante para este nuevo rol en las empresas
+0
+Juan Camilo Díaz Sandoval
+@juankmilo2090·
+Sencillo de seguir e iniciar un plan de estudio concreto
+0
+Edward Alexander Arroyave Arroyave Agudelo
+@edward.arroyave·
+bien es corto pero deja claro que funcionalidades cumple este nuevo rol
+0
+David Andres Carrera Pineda
+@brimo·
+Muy bueno para iniciar en este rol
+Ver las 102 opiniones
+Comunidad
+La comunidad es nuestro super poder
+Contenido adicional creado por la comunidad que nunca para de aprender
+Escuelas
+Desarrollo Web
+Fundamentos del Desarrollo Web Profesional
+Diseño y Desarrollo Frontend
+Desarrollo Frontend con JavaScript
+Desarrollo Frontend con Vue.js
+Desarrollo Frontend con Angular
+Desarrollo Frontend con React.js
+Desarrollo Backend con Node.js
+Desarrollo Backend con Python
+Desarrollo Backend con Java
+Desarrollo Backend con PHP
+Desarrollo Backend con Ruby
+Bases de Datos para Web
+Seguridad Web & API
+Testing Automatizado y QA para Web
+Arquitecturas Web Modernas y Escalabilidad
+DevOps y Cloud para Desarrolladores Web
+English Academy
+Inglés Básico A1
+Inglés Básico A2
+Inglés Intermedio B1
+Inglés Intermedio Alto B2
+Inglés Avanzado C1
+Inglés para Propósitos Específicos
+Inglés de Negocios
+Marketing Digital
+Fundamentos de Marketing Digital
+Marketing de Contenidos y Redacción Persuasiva
+SEO y Posicionamiento Web
+Social Media Marketing y Community Management
+Publicidad Digital y Paid Media
+Analítica Digital y Optimización (CRO)
+Estrategia de Marketing y Growth
+Marketing de Marca y Comunicación Estratégica
+Marketing para E-commerce
+Marketing B2B
+Inteligencia Artificial Aplicada al Marketing
+Automatización del Marketing
+Marca Personal y Marketing Freelance
+Ventas y Experiencia del Cliente
+Creación de Contenido para Redes Sociales
+Inteligencia Artificial y Data Science
+Fundamentos de Data Science y AI
+Análisis y Visualización de Datos
+Machine Learning y Deep Learning
+Data Engineer
+Inteligencia Artificial para la Productividad
+Desarrollo de Aplicaciones con IA
+AI Software Engineer
+Ciberseguridad
+Fundamentos de Ciberseguridad
+Hacking Ético y Pentesting (Red Team)
+Análisis de Malware e Ingeniería Forense
+Seguridad Defensiva y Cumplimiento (Blue Team)
+Ciberseguridad Estratégica
+Liderazgo y Habilidades Blandas
+Fundamentos de Habilidades Profesionales
+Liderazgo y Gestión de Equipos
+Comunicación Avanzada y Oratoria
+Negociación y Resolución de Conflictos
+Inteligencia Emocional y Autogestión
+Productividad y Herramientas Digitales
+Gestión de Proyectos y Metodologías Ágiles
+Desarrollo de Carrera y Marca Personal
+Diversidad, Inclusión y Entorno Laboral Saludable
+Filosofía y Estrategia para Líderes
+Diseño de Producto y UX
+Fundamentos de Diseño UX/UI
+Investigación de Usuarios (UX Research)
+Arquitectura de Información y Usabilidad
+Diseño de Interfaces y Prototipado (UI Design)
+Sistemas de Diseño y DesignOps
+Redacción UX (UX Writing)
+Creatividad e Innovación en Diseño
+Diseño Accesible e Inclusivo
+Diseño Asistido por Inteligencia Artificial
+Gestión de Producto y Liderazgo en Diseño
+Diseño de Interacciones Emergentes (VUI/VR)
+Desarrollo Web para Diseñadores
+Diseño y Prototipado No-Code
+Contenido Audiovisual
+Fundamentos de Producción Audiovisual
+Producción de Video para Plataformas Digitales
+Producción de Audio y Podcast
+Fotografía y Diseño Gráfico para Contenido Digital
+Motion Graphics y Animación
+Contenido Interactivo y Realidad Aumentada
+Estrategia, Marketing y Monetización de Contenidos
+Desarrollo Móvil
+Fundamentos de Desarrollo Móvil
+Desarrollo Nativo Android con Kotlin
+Desarrollo Nativo iOS con Swift
+Desarrollo Multiplataforma con React Native
+Desarrollo Multiplataforma con Flutter
+Arquitectura y Patrones de Diseño Móvil
+Integración de APIs y Persistencia Móvil
+Testing y Despliegue en Móvil
+Diseño UX/UI para Móviles
+Diseño Gráfico y Arte Digital
+Fundamentos del Diseño Gráfico y Digital
+Diseño de Identidad Visual y Branding
+Ilustración Digital y Arte Conceptual
+Diseño Editorial y de Empaques
+Motion Graphics y Animación 3D
+Diseño Gráfico Asistido por Inteligencia Artificial
+Creatividad e Innovación en Diseño
+Programación
+Fundamentos de Programación e Ingeniería de Software
+Herramientas de IA para el trabajo
+Matemáticas para Programación
+Programación con Python
+Programación con JavaScript
+Programación con TypeScript
+Programación Orientada a Objetos con Java
+Desarrollo con C# y .NET
+Programación con PHP
+Programación con Go y Rust
+Programación Móvil con Swift y Kotlin
+Programación con C y C++
+Administración Básica de Servidores Linux
+Negocios
+Fundamentos de Negocios y Emprendimiento
+Estrategia y Crecimiento Empresarial
+Finanzas Personales y Corporativas
+Inversión en Mercados Financieros
+Ventas, CRM y Experiencia del Cliente
+Operaciones, Logística y E-commerce
+Gestión de Proyectos y Metodologías Ágiles
+Aspectos Legales y Cumplimiento
+Habilidades Directivas y Crecimiento Profesional
+Diversidad e Inclusión en el Entorno Laboral
+Herramientas Digitales y Automatización para Negocios
+Blockchain y Web3
+Fundamentos de Blockchain y Web3
+Desarrollo de Smart Contracts y dApps
+Finanzas Descentralizadas (DeFi)
+NFTs y Economía de Creadores
+Seguridad Blockchain
+Ecosistemas Blockchain Alternativos (No-EVM)
+Producto, Marketing y Legal en Web3
+Recursos Humanos
+Fundamentos y Cultura Organizacional en RRHH
+Atracción y Selección de Talento
+Cultura y Employee Experience
+Gestión y Desarrollo de Talento
+Desarrollo y Evaluación de Liderazgo
+Diversidad, Equidad e Inclusión
+AI y Automatización en Recursos Humanos
+Tecnología y Automatización en RRHH
+Finanzas e Inversiones
+Fundamentos de Finanzas Personales y Corporativas
+Análisis y Valoración Financiera
+Inversión y Mercados de Capitales
+Finanzas Descentralizadas (DeFi) y Criptoactivos
+Finanzas y Estrategia para Startups
+Inteligencia Artificial Aplicada a Finanzas
+Domina Excel
+Financial Analyst
+Conseguir trabajo en Finanzas e Inversiones
+Startups
+Fundamentos y Validación de Ideas
+Estrategia de Negocio y Product-Market Fit
+Desarrollo de Producto y Operaciones Lean
+Finanzas, Legal y Fundraising
+Marketing, Ventas y Growth para Startups
+Cultura, Talento y Liderazgo
+Finanzas y Operaciones en Ecommerce
+Startups Web3 y Blockchain
+Startups con Impacto Social
+Expansión y Ecosistema Startup
+Cloud Computing y DevOps
+Fundamentos de Cloud y DevOps
+Administración de Servidores Linux
+Contenerización y Orquestación
+Infraestructura como Código (IaC) y CI/CD
+Amazon Web Services
+Microsoft Azure
+Serverless y Observabilidad
+Certificaciones Cloud (Preparación)
+Plataforma Cloud GCP
+Platzi y comunidad
+Platzi Business
+Live Classes
+Lanzamientos
+Executive Program
+Trabaja con nosotros
+Podcast
+Recursos
+Manual de Marca
+Soporte
+Preguntas Frecuentes
+Contáctanos
+Legal
+Términos y Condiciones
+Privacidad
+Tyc promociones
+Reconocimientos
+Reconocimientos
+Top 40 Mejores EdTech del mundo · 2024
+Primera Startup Latina admitida en YC · 2014
+Primera Startup EdTech · 2018
+CEO Ganador Medalla por la Educación T4 & HP · 2024
+CEO Mejor Emprendedor del año · 2024
+De LATAM conpara el mundo
+YoutubeInstagramLinkedInTikTokFacebookX (Twitter)Threads
+Haz que tu próximo año valga más
+$199
+Ahorras $50
+Suscríbete hoytimer
+El precio especial termina en
+07d:14h:29m:41s
+Eleva tu aprendizaje
+Este curso es parte de estas rutas de aprendizaje
+Ruta
+22 Cursos
+Forward Deployed Engineer
+52 horas15 Profes
+Conviértete en Forward Deployed Engineer y aprende a construir soluciones con inteligencia artificial e integrarlas en los sistemas de una empresa. En esta ruta programarás en Python con Git y testing, crearás APIs con FastAPI, bases de datos SQL y autenticación con OAuth, y desarrollarás agentes de IA con Claude API, RAG y MCP. Después los desplegarás en la nube con Docker, los monitorearás con LangSmith y aprenderás a comunicar y negociar con clientes corporativos.
+Ver ruta
